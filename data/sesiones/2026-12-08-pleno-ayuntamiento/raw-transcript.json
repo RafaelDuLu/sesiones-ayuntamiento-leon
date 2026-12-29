@@ -1,0 +1,5222 @@
+{
+  "slug": "2026-12-08-pleno-ayuntamiento",
+  "extraidoEn": "2026-12-29T03:17:18.462Z",
+  "clasificacion": {
+    "organoTipo": "pleno",
+    "organoPrincipalId": "pleno",
+    "comisionesIds": [
+      "pleno"
+    ],
+    "esComisionesUnidas": false,
+    "requiereRevisionTitulo": false,
+    "fecha": "2026-12-08",
+    "tipoSesion": "Sesión Ordinaria",
+    "slugSugerido": "2026-12-08-pleno-ayuntamiento"
+  },
+  "videoId": "iq_Owu59-yM",
+  "url": "https://www.youtube.com/watch?v=iq_Owu59-yM",
+  "shortUrl": "https://youtu.be/iq_Owu59-yM",
+  "titulo": "Sesión de Ayuntamiento | 8 de diciembre de 2026",
+  "descripcion": "#EnVivo sigue la transmisión de nuestra Sesión Ordinaria del H. Ayuntamiento.",
+  "canal": "Secretaría del Ayuntamiento León",
+  "channelId": "UCJY_a0e60Gb_k2BMjfqYbiA",
+  "uploadDate": "20261209",
+  "releaseTimestamp": 1796742077,
+  "duracionSegundos": 2540,
+  "liveStatus": "was_live",
+  "thumbnail": "https://i.ytimg.com/vi/iq_Owu59-yM/maxresdefault.jpg",
+  "transcripcion": {
+    "disponible": true,
+    "fuente": "youtube_auto",
+    "idioma": "es",
+    "error": null,
+    "totalSegmentos": 1037,
+    "segmentos": [
+      {
+        "start": 1.4,
+        "duration": 5,
+        "text": "Con gran pasión,"
+      },
+      {
+        "start": 3,
+        "duration": 6.5,
+        "text": "todo vencimos. [música] La libertad, la"
+      },
+      {
+        "start": 6.4,
+        "duration": 5.39,
+        "text": "defendimos. Nos transformamos, nos"
+      },
+      {
+        "start": 9.5,
+        "duration": 3.1,
+        "text": "reinventamos. Somos muy grandes,"
+      },
+      {
+        "start": 11.79,
+        "duration": 6.01,
+        "text": "[música]"
+      },
+      {
+        "start": 12.6,
+        "duration": 8,
+        "text": "somos León. Una historia me antecede. El"
+      },
+      {
+        "start": 17.8,
+        "duration": 7.4,
+        "text": "trabajo todo lo vence. [música]"
+      },
+      {
+        "start": 20.6,
+        "duration": 4.6,
+        "text": "Este es el lema de mi ciudad."
+      },
+      {
+        "start": 26.2,
+        "duration": 4.8,
+        "text": "Somos fuertes, [música]"
+      },
+      {
+        "start": 27.8,
+        "duration": 6.4,
+        "text": "resilientes, emprendedores,"
+      },
+      {
+        "start": 31,
+        "duration": 4.6,
+        "text": "soñadores, conspiradores,"
+      },
+      {
+        "start": 34.2,
+        "duration": 3.2,
+        "text": "resistentes, [música]"
+      },
+      {
+        "start": 35.6,
+        "duration": 5.4,
+        "text": "trabajadores,"
+      },
+      {
+        "start": 37.4,
+        "duration": 4.6,
+        "text": "luchadores. Somos ejemplo, somos"
+      },
+      {
+        "start": 41,
+        "duration": 4.8,
+        "text": "honestos, [música]"
+      },
+      {
+        "start": 42,
+        "duration": 5,
+        "text": "somos campeones, somos amigos, somos"
+      },
+      {
+        "start": 45.8,
+        "duration": 2.8,
+        "text": "familia. [música]"
+      },
+      {
+        "start": 47,
+        "duration": 5.2,
+        "text": "Resistentes,"
+      },
+      {
+        "start": 48.6,
+        "duration": 5.82,
+        "text": "somos grandes, somos fuertes, somos"
+      },
+      {
+        "start": 52.2,
+        "duration": 2.22,
+        "text": "León. [música]"
+      },
+      {
+        "start": 55.9,
+        "duration": 5.5,
+        "text": "Es historia y valor. Nada fue sencillo,"
+      },
+      {
+        "start": 59.8,
+        "duration": 5.2,
+        "text": "pero aquí [música] estoy."
+      },
+      {
+        "start": 61.4,
+        "duration": 6.2,
+        "text": "Al pie de lucha y sin temor. Yo soy"
+      },
+      {
+        "start": 65,
+        "duration": 2.6,
+        "text": "León."
+      },
+      {
+        "start": 68.6,
+        "duration": 5,
+        "text": "Somos [música]"
+      },
+      {
+        "start": 69.4,
+        "duration": 7.6,
+        "text": "todos uno mismo. Mano a mano, con"
+      },
+      {
+        "start": 73.6,
+        "duration": 5.71,
+        "text": "optimismo. [música] Todos juntos somos"
+      },
+      {
+        "start": 77,
+        "duration": 2.31,
+        "text": "León. [canto]"
+      },
+      {
+        "start": 80.5,
+        "duration": 4.9,
+        "text": "Somos fuertes, [música]"
+      },
+      {
+        "start": 82.2,
+        "duration": 4.5,
+        "text": "resilientes, emprendedores,"
+      },
+      {
+        "start": 85.4,
+        "duration": 3.2,
+        "text": "soñadores, [música]"
+      },
+      {
+        "start": 86.7,
+        "duration": 5.1,
+        "text": "conspiradores,"
+      },
+      {
+        "start": 88.6,
+        "duration": 6.2,
+        "text": "resistentes, trabajadores,"
+      },
+      {
+        "start": 91.8,
+        "duration": 6.8,
+        "text": "luchadores. [música] Somos ejemplo,"
+      },
+      {
+        "start": 94.8,
+        "duration": 6.6,
+        "text": "somos honestos, somos campeones, somos"
+      },
+      {
+        "start": 98.6,
+        "duration": 4.4,
+        "text": "amigos, somos familia. [música]"
+      },
+      {
+        "start": 101.4,
+        "duration": 5.2,
+        "text": "Resistentes,"
+      },
+      {
+        "start": 103,
+        "duration": 4.5,
+        "text": "somos grandes, somos fuertes, somos"
+      },
+      {
+        "start": 106.6,
+        "duration": 4.75,
+        "text": "ejemplo, [música]"
+      },
+      {
+        "start": 107.5,
+        "duration": 6.6,
+        "text": "somos honestos, somos campeones, somos"
+      },
+      {
+        "start": 111.35,
+        "duration": 4.45,
+        "text": "[música] amigos, somos familia."
+      },
+      {
+        "start": 114.1,
+        "duration": 5.3,
+        "text": "Resistentes,"
+      },
+      {
+        "start": 115.8,
+        "duration": 6.3,
+        "text": "somos grandes, somos fuertes, somos"
+      },
+      {
+        "start": 119.4,
+        "duration": 2.7,
+        "text": "León."
+      },
+      {
+        "start": 137.89,
+        "duration": 4.7,
+        "text": "Todo cambió, [música] el viento sopló,"
+      },
+      {
+        "start": 140.79,
+        "duration": 8.1,
+        "text": "la lluvia llegó"
+      },
+      {
+        "start": 142.59,
+        "duration": 6.3,
+        "text": "y no puedo más que afrontarlo con valor."
+      },
+      {
+        "start": 150.59,
+        "duration": 3.1,
+        "text": "Puedo sentir"
+      },
+      {
+        "start": 151.99,
+        "duration": 5,
+        "text": "que el miedo se [canto] va, [música] un"
+      },
+      {
+        "start": 153.69,
+        "duration": 4.8,
+        "text": "nuevo comienzo está por llegar,"
+      },
+      {
+        "start": 156.99,
+        "duration": 4.3,
+        "text": "cosas muy buenas [música]"
+      },
+      {
+        "start": 158.49,
+        "duration": 2.8,
+        "text": "sucederán."
+      },
+      {
+        "start": 162.59,
+        "duration": 4.8,
+        "text": "Con gran pasión"
+      },
+      {
+        "start": 164.19,
+        "duration": 6.5,
+        "text": "todo vencimos, la [música] libertad"
+      },
+      {
+        "start": 167.39,
+        "duration": 5.53,
+        "text": "la defendimos, nos transformamos, nos"
+      },
+      {
+        "start": 170.69,
+        "duration": 3.1,
+        "text": "reinventamos, somos muy grandes,"
+      },
+      {
+        "start": 172.92,
+        "duration": 2.47,
+        "text": "[música]"
+      },
+      {
+        "start": 173.79,
+        "duration": 5.1,
+        "text": "somos león."
+      },
+      {
+        "start": 175.39,
+        "duration": 7.9,
+        "text": "Una historia me antecede, [música] el"
+      },
+      {
+        "start": 178.89,
+        "duration": 7.2,
+        "text": "trabajo todo lo vence, este es el lema"
+      },
+      {
+        "start": 183.29,
+        "duration": 2.8,
+        "text": "de mi ciudad."
+      },
+      {
+        "start": 187.49,
+        "duration": 4.8,
+        "text": "Somos fuertes, resilientes,"
+      },
+      {
+        "start": 190.29,
+        "duration": 3.2,
+        "text": "emprendedores,"
+      },
+      {
+        "start": 192.29,
+        "duration": 3.1,
+        "text": "soñadores, [música]"
+      },
+      {
+        "start": 193.49,
+        "duration": 5,
+        "text": "conspiradores,"
+      },
+      {
+        "start": 195.39,
+        "duration": 6.1,
+        "text": "resistentes, trabajadores,"
+      },
+      {
+        "start": 198.49,
+        "duration": 6.9,
+        "text": "luchadores. [música] Somos ejemplo,"
+      },
+      {
+        "start": 201.49,
+        "duration": 6.7,
+        "text": "somos honestos, somos campeones, somos"
+      },
+      {
+        "start": 205.39,
+        "duration": 4.4,
+        "text": "amigos, somos familia, [música]"
+      },
+      {
+        "start": 208.19,
+        "duration": 5.1,
+        "text": "resistentes,"
+      },
+      {
+        "start": 209.79,
+        "duration": 5.05,
+        "text": "somos grandes, somos fuertes, somos"
+      },
+      {
+        "start": 213.29,
+        "duration": 3.57,
+        "text": "león."
+      },
+      {
+        "start": 214.84,
+        "duration": 2.02,
+        "text": "[música]"
+      },
+      {
+        "start": 217.49,
+        "duration": 5,
+        "text": "Es historia y valor, nada fue sencillo,"
+      },
+      {
+        "start": 220.89,
+        "duration": 4.8,
+        "text": "pero aquí estoy"
+      },
+      {
+        "start": 222.49,
+        "duration": 6.1,
+        "text": "al pie de lucha y sin temor."
+      },
+      {
+        "start": 225.69,
+        "duration": 2.9,
+        "text": "Yo soy [música] león."
+      },
+      {
+        "start": 229.79,
+        "duration": 6.4,
+        "text": "Somos todos [música]"
+      },
+      {
+        "start": 231.29,
+        "duration": 6.4,
+        "text": "uno mismo, mano a mano con optimismo,"
+      },
+      {
+        "start": 236.19,
+        "duration": 4.2,
+        "text": "todos juntos [música]"
+      },
+      {
+        "start": 237.69,
+        "duration": 2.7,
+        "text": "somos león."
+      },
+      {
+        "start": 241.89,
+        "duration": 4.8,
+        "text": "Somos fuertes, [música]"
+      },
+      {
+        "start": 243.49,
+        "duration": 6.6,
+        "text": "resilientes, emprendedores,"
+      },
+      {
+        "start": 246.69,
+        "duration": 6.3,
+        "text": "soñadores, conspiradores,"
+      },
+      {
+        "start": 250.09,
+        "duration": 4.2,
+        "text": "resistentes, trabajadores,"
+      },
+      {
+        "start": 252.99,
+        "duration": 5.08,
+        "text": "luchadores. [música]"
+      },
+      {
+        "start": 254.29,
+        "duration": 7,
+        "text": "Somos ejemplo, somos honestos, somos"
+      },
+      {
+        "start": 258.07,
+        "duration": 6.12,
+        "text": "[música] campeones, somos amigos, somos"
+      },
+      {
+        "start": 261.29,
+        "duration": 6.5,
+        "text": "familia, resistentes, [música]"
+      },
+      {
+        "start": 264.19,
+        "duration": 4.5,
+        "text": "somos grandes, somos fuertes. Somos"
+      },
+      {
+        "start": 267.79,
+        "duration": 4.8,
+        "text": "ejemplo, [música]"
+      },
+      {
+        "start": 268.69,
+        "duration": 8.2,
+        "text": "somos honestos, somos campeones, somos"
+      },
+      {
+        "start": 272.59,
+        "duration": 6,
+        "text": "amigos, somos familia, resistentes,"
+      },
+      {
+        "start": 276.89,
+        "duration": 6.4,
+        "text": "somos grandes, [música]"
+      },
+      {
+        "start": 278.59,
+        "duration": 4.7,
+        "text": "somos fuertes. ¡Somos León!"
+      },
+      {
+        "start": 294.1,
+        "duration": 2.02,
+        "text": "[música]"
+      },
+      {
+        "start": 298.19,
+        "duration": 3.7,
+        "text": "Hoy"
+      },
+      {
+        "start": 298.89,
+        "duration": 4.9,
+        "text": "todo cambió, el viento sopló, [música]"
+      },
+      {
+        "start": 301.89,
+        "duration": 6.61,
+        "text": "la lluvia llegó"
+      },
+      {
+        "start": 303.79,
+        "duration": 6.73,
+        "text": "y no puedo más que afrontarlo con valor."
+      },
+      {
+        "start": 308.51,
+        "duration": 2.02,
+        "text": "[música]"
+      },
+      {
+        "start": 310.89,
+        "duration": 3.51,
+        "text": "Ya"
+      },
+      {
+        "start": 311.69,
+        "duration": 5.2,
+        "text": "puedo sentir que el miedo se va,"
+      },
+      {
+        "start": 314.4,
+        "duration": 5.29,
+        "text": "[música] un nuevo comienzo está por"
+      },
+      {
+        "start": 316.89,
+        "duration": 5.8,
+        "text": "llegar, cosas muy buenas [música]"
+      },
+      {
+        "start": 319.69,
+        "duration": 3,
+        "text": "sucederán."
+      },
+      {
+        "start": 323.79,
+        "duration": 3.1,
+        "text": "Con gran pasión"
+      },
+      {
+        "start": 325.29,
+        "duration": 3.2,
+        "text": "todo vencimos, [música]"
+      },
+      {
+        "start": 326.89,
+        "duration": 5,
+        "text": "la libertad"
+      },
+      {
+        "start": 328.49,
+        "duration": 5.56,
+        "text": "la defendimos, nos transformamos, nos"
+      },
+      {
+        "start": 331.89,
+        "duration": 3,
+        "text": "reinventamos, somos muy grandes,"
+      },
+      {
+        "start": 334.05,
+        "duration": 6.04,
+        "text": "[música]"
+      },
+      {
+        "start": 334.89,
+        "duration": 8,
+        "text": "somos León. Una historia me antecede, el"
+      },
+      {
+        "start": 340.09,
+        "duration": 7.5,
+        "text": "trabajo todo lo vence, [música]"
+      },
+      {
+        "start": 342.89,
+        "duration": 4.7,
+        "text": "este es el lema de mi ciudad."
+      },
+      {
+        "start": 348.49,
+        "duration": 4.8,
+        "text": "Somos fuertes, resilientes,"
+      },
+      {
+        "start": 351.49,
+        "duration": 5,
+        "text": "emprendedores, [música]"
+      },
+      {
+        "start": 353.29,
+        "duration": 6.4,
+        "text": "soñadores, conspiradores,"
+      },
+      {
+        "start": 356.49,
+        "duration": 6.2,
+        "text": "resistentes, trabajadores,"
+      },
+      {
+        "start": 359.69,
+        "duration": 5.8,
+        "text": "luchadores, [música] somos ejemplo,"
+      },
+      {
+        "start": 362.69,
+        "duration": 7.1,
+        "text": "somos honestos, somos campeones,"
+      },
+      {
+        "start": 365.49,
+        "duration": 4.3,
+        "text": "[música] somos amigos, somos"
+      },
+      {
+        "start": 370.08,
+        "duration": 2.02,
+        "text": "[música]"
+      },
+      {
+        "start": 375.32,
+        "duration": 2.02,
+        "text": "[música]"
+      },
+      {
+        "start": 386.45,
+        "duration": 2.02,
+        "text": "[música]"
+      },
+      {
+        "start": 391.69,
+        "duration": 2.02,
+        "text": "[música]"
+      },
+      {
+        "start": 394.31,
+        "duration": 2.02,
+        "text": "[canto]"
+      },
+      {
+        "start": 396.93,
+        "duration": 2.02,
+        "text": "[música]"
+      },
+      {
+        "start": 399.55,
+        "duration": 2.02,
+        "text": "[canto]"
+      },
+      {
+        "start": 403.48,
+        "duration": 2.02,
+        "text": "[música]"
+      },
+      {
+        "start": 414.62,
+        "duration": 2.02,
+        "text": "[música]"
+      },
+      {
+        "start": 419.86,
+        "duration": 2.02,
+        "text": "[música]"
+      },
+      {
+        "start": 429.68,
+        "duration": 2.02,
+        "text": "[música]"
+      },
+      {
+        "start": 450.6,
+        "duration": 4.7,
+        "text": "Buenos"
+      },
+      {
+        "start": 451.8,
+        "duration": 6,
+        "text": "Buenos días a todos. Damos inicio a la"
+      },
+      {
+        "start": 455.3,
+        "duration": 4.1,
+        "text": "sesión de Ayuntamiento y le solicito al"
+      },
+      {
+        "start": 457.8,
+        "duration": 3.5,
+        "text": "licenciado Víctor pueda tomar lista de"
+      },
+      {
+        "start": 459.39,
+        "duration": 4.2,
+        "text": "asistencia."
+      },
+      {
+        "start": 461.3,
+        "duration": 5.1,
+        "text": "Con todo gusto, presidenta. Buenos días."
+      },
+      {
+        "start": 463.6,
+        "duration": 3.9,
+        "text": "Lista de asistencia. Síndico, Román"
+      },
+      {
+        "start": 466.39,
+        "duration": 2.4,
+        "text": "Cifuentes Negrete."
+      },
+      {
+        "start": 467.5,
+        "duration": 4.2,
+        "text": "Presente."
+      },
+      {
+        "start": 468.8,
+        "duration": 4.2,
+        "text": "Síndica, María Esther Santos de Anda."
+      },
+      {
+        "start": 471.69,
+        "duration": 3.8,
+        "text": "Presente. Buenos días."
+      },
+      {
+        "start": 473,
+        "duration": 3.1,
+        "text": "Personas regidoras. Hildeberto Moreno"
+      },
+      {
+        "start": 475.5,
+        "duration": 2.4,
+        "text": "Faba."
+      },
+      {
+        "start": 476.1,
+        "duration": 3.8,
+        "text": "Buenos días, presente."
+      },
+      {
+        "start": 477.89,
+        "duration": 4.2,
+        "text": "María Valeria Aurelio Vázquez."
+      },
+      {
+        "start": 479.89,
+        "duration": 4.2,
+        "text": "Presente. Buenos días a todos."
+      },
+      {
+        "start": 482.1,
+        "duration": 3.6,
+        "text": "Luis Gerardo González García."
+      },
+      {
+        "start": 484.1,
+        "duration": 3,
+        "text": "Hola, muy buenos días a todos y a a"
+      },
+      {
+        "start": 485.69,
+        "duration": 2.2,
+        "text": "presente."
+      },
+      {
+        "start": 487.1,
+        "duration": 2.3,
+        "text": "Luz Graciela"
+      },
+      {
+        "start": 487.9,
+        "duration": 3.5,
+        "text": "Rodríguez Martínez."
+      },
+      {
+        "start": 489.4,
+        "duration": 3.9,
+        "text": "Presente, buenos días."
+      },
+      {
+        "start": 491.4,
+        "duration": 3.5,
+        "text": "J. Ramón Hernández Hernández."
+      },
+      {
+        "start": 493.3,
+        "duration": 4.1,
+        "text": "Presente, buenos días."
+      },
+      {
+        "start": 494.9,
+        "duration": 5.4,
+        "text": "Luz Karen Irazú Anguiano Gutiérrez."
+      },
+      {
+        "start": 497.4,
+        "duration": 4.5,
+        "text": "Presente, buenos días."
+      },
+      {
+        "start": 500.3,
+        "duration": 4.2,
+        "text": "Javier González Saavedra."
+      },
+      {
+        "start": 501.9,
+        "duration": 4.5,
+        "text": "Presente, buen día."
+      },
+      {
+        "start": 504.5,
+        "duration": 3.4,
+        "text": "Guillermo Medina Placencia."
+      },
+      {
+        "start": 506.4,
+        "duration": 3.4,
+        "text": "Presente, buenos días."
+      },
+      {
+        "start": 507.9,
+        "duration": 4.1,
+        "text": "Vanessa Montes de Oca Mayagoitia."
+      },
+      {
+        "start": 509.8,
+        "duration": 4,
+        "text": "Presente, buen día a todas y a todos."
+      },
+      {
+        "start": 512,
+        "duration": 3.4,
+        "text": "Gabriel Durán Ortiz."
+      },
+      {
+        "start": 513.8,
+        "duration": 3.2,
+        "text": "Presente, buenos días."
+      },
+      {
+        "start": 515.4,
+        "duration": 2.8,
+        "text": "Desiré Ángel Rocha."
+      },
+      {
+        "start": 517,
+        "duration": 3,
+        "text": "Presente, buenos días."
+      },
+      {
+        "start": 518.2,
+        "duration": 3.2,
+        "text": "Norma Patricia López Zúñiga."
+      },
+      {
+        "start": 520,
+        "duration": 3.2,
+        "text": "Presente, buenos días."
+      },
+      {
+        "start": 521.4,
+        "duration": 4.4,
+        "text": "Hay quórum, presidenta."
+      },
+      {
+        "start": 523.2,
+        "duration": 5.1,
+        "text": "Muchas gracias. Ahora le solicito dé"
+      },
+      {
+        "start": 525.8,
+        "duration": 5.7,
+        "text": "lectura a la propuesta de orden del día."
+      },
+      {
+        "start": 528.3,
+        "duration": 6.2,
+        "text": "Orden del día. Uno, lista de presentes y"
+      },
+      {
+        "start": 531.5,
+        "duration": 5.9,
+        "text": "declaración de quórum. Dos, orden del"
+      },
+      {
+        "start": 534.5,
+        "duration": 4,
+        "text": "día y aprobación."
+      },
+      {
+        "start": 537.4,
+        "duration": 2.9,
+        "text": "Tres,"
+      },
+      {
+        "start": 538.5,
+        "duration": 4.4,
+        "text": "aprobación de las actas de sesión"
+      },
+      {
+        "start": 540.3,
+        "duration": 5.9,
+        "text": "ordinaria de 26 de noviembre y"
+      },
+      {
+        "start": 542.9,
+        "duration": 6.3,
+        "text": "extraordinaria de 4 de diciembre, ambas"
+      },
+      {
+        "start": 546.2,
+        "duration": 5.6,
+        "text": "del año 2026."
+      },
+      {
+        "start": 549.2,
+        "duration": 4.9,
+        "text": "Cuatro, presentación de la propuesta y,"
+      },
+      {
+        "start": 551.8,
+        "duration": 5,
+        "text": "en su caso, aprobación del calendario de"
+      },
+      {
+        "start": 554.1,
+        "duration": 4.4,
+        "text": "sesiones ordinarias de ayuntamiento para"
+      },
+      {
+        "start": 556.8,
+        "duration": 4.7,
+        "text": "el 2027."
+      },
+      {
+        "start": 558.5,
+        "duration": 5.7,
+        "text": "Cinco, discusión y, en su caso,"
+      },
+      {
+        "start": 561.5,
+        "duration": 5.5,
+        "text": "aprobación del dictamen que aprueba los"
+      },
+      {
+        "start": 564.2,
+        "duration": 5.2,
+        "text": "límites y montos máximos para los"
+      },
+      {
+        "start": 567,
+        "duration": 3.9,
+        "text": "procedimientos de asignación de los"
+      },
+      {
+        "start": 569.4,
+        "duration": 3.7,
+        "text": "contratos de adquisiciones,"
+      },
+      {
+        "start": 570.9,
+        "duration": 3.9,
+        "text": "arrendamientos y contratación de"
+      },
+      {
+        "start": 573.1,
+        "duration": 5.3,
+        "text": "servicios aplicables para el ejercicio"
+      },
+      {
+        "start": 574.8,
+        "duration": 8.3,
+        "text": "fiscal 2027. Seis, informe de"
+      },
+      {
+        "start": 578.4,
+        "duration": 6.3,
+        "text": "comisiones. Siete, asuntos generales."
+      },
+      {
+        "start": 583.1,
+        "duration": 2.7,
+        "text": "Gracias. La propuesta de orden del día"
+      },
+      {
+        "start": 584.7,
+        "duration": 3,
+        "text": "queda a su consideración. Si alguien"
+      },
+      {
+        "start": 585.8,
+        "duration": 3.3,
+        "text": "tuviera algún comentario."
+      },
+      {
+        "start": 587.7,
+        "duration": 2.9,
+        "text": "No habiendo comentarios, quien esté por"
+      },
+      {
+        "start": 589.1,
+        "duration": 3.8,
+        "text": "la afirmativa sírvase manifestarlo"
+      },
+      {
+        "start": 590.6,
+        "duration": 3.5,
+        "text": "levantando su mano."
+      },
+      {
+        "start": 592.9,
+        "duration": 3.1,
+        "text": "Podría dar cuenta."
+      },
+      {
+        "start": 594.1,
+        "duration": 3,
+        "text": "El orden del día queda aprobada por"
+      },
+      {
+        "start": 596,
+        "duration": 2.4,
+        "text": "unanimidad."
+      },
+      {
+        "start": 597.1,
+        "duration": 2.5,
+        "text": "Muchas gracias. Ahora empezamos por mi"
+      },
+      {
+        "start": 598.4,
+        "duration": 3.2,
+        "text": "lado izquierdo. Si alguien tuviera algún"
+      },
+      {
+        "start": 599.6,
+        "duration": 5.1,
+        "text": "asunto general que"
+      },
+      {
+        "start": 601.6,
+        "duration": 4.5,
+        "text": "María Esther Santos de Anda, sin asunto."
+      },
+      {
+        "start": 604.7,
+        "duration": 2.5,
+        "text": "Luz Graciela Rodríguez Martínez, sin"
+      },
+      {
+        "start": 606.1,
+        "duration": 3.8,
+        "text": "asunto."
+      },
+      {
+        "start": 607.2,
+        "duration": 2.9,
+        "text": "Irazú Anguiano Gutiérrez, sin asunto."
+      },
+      {
+        "start": 609.9,
+        "duration": 2.5,
+        "text": "Javier"
+      },
+      {
+        "start": 610.1,
+        "duration": 6,
+        "text": "González, sin asunto."
+      },
+      {
+        "start": 612.4,
+        "duration": 5.4,
+        "text": "Guillermo Medina Plasencia, sin asunto."
+      },
+      {
+        "start": 616.1,
+        "duration": 5.9,
+        "text": "Vanessa Montes de Oca Mayagoitia, con un"
+      },
+      {
+        "start": 617.8,
+        "duration": 4.2,
+        "text": "asunto relacionado con licitaciones."
+      },
+      {
+        "start": 623.5,
+        "duration": 3.7,
+        "text": "Durán, sin asunto."
+      },
+      {
+        "start": 625.4,
+        "duration": 2.7,
+        "text": "López Zúñiga, sin asunto."
+      },
+      {
+        "start": 627.2,
+        "duration": 3.1,
+        "text": "Ángel, sin asunto."
+      },
+      {
+        "start": 628.1,
+        "duration": 3.6,
+        "text": "Ramón Hernández Hernández, sin asunto."
+      },
+      {
+        "start": 630.3,
+        "duration": 5.5,
+        "text": "Luis Gerardo González García, con un"
+      },
+      {
+        "start": 631.7,
+        "duration": 5.8,
+        "text": "asunto. Eh, comentario sobre la"
+      },
+      {
+        "start": 635.8,
+        "duration": 4.2,
+        "text": "la aprobación del salario mínimo nuevo y"
+      },
+      {
+        "start": 637.5,
+        "duration": 5.1,
+        "text": "la jornada de 46 horas laboral a partir"
+      },
+      {
+        "start": 640,
+        "duration": 2.6,
+        "text": "del año que entra."
+      },
+      {
+        "start": 643.5,
+        "duration": 4.4,
+        "text": "Aurelio, sin asunto."
+      },
+      {
+        "start": 646.5,
+        "duration": 2.8,
+        "text": "Moreno, sin asunto."
+      },
+      {
+        "start": 647.9,
+        "duration": 3.18,
+        "text": "Cifuentes, sin asunto."
+      },
+      {
+        "start": 649.3,
+        "duration": 2.3,
+        "text": "Alejandra Gutiérrez, sin asunto."
+      },
+      {
+        "start": 651.08,
+        "duration": 2.32,
+        "text": "[se aclara la garganta]"
+      },
+      {
+        "start": 651.6,
+        "duration": 3.3,
+        "text": "Eh, da cuenta, por favor, de los asuntos"
+      },
+      {
+        "start": 653.4,
+        "duration": 3.6,
+        "text": "generales."
+      },
+      {
+        "start": 654.9,
+        "duration": 4.5,
+        "text": "Con fundamento en el artículo 26 del"
+      },
+      {
+        "start": 657,
+        "duration": 4.5,
+        "text": "reglamento interior del honorable"
+      },
+      {
+        "start": 659.4,
+        "duration": 5,
+        "text": "Ayuntamiento de León, Guanajuato,"
+      },
+      {
+        "start": 661.5,
+        "duration": 5.7,
+        "text": "habiéndose dado lectura de los puntos"
+      },
+      {
+        "start": 664.4,
+        "duration": 5.4,
+        "text": "específicos de la orden del día, se pone"
+      },
+      {
+        "start": 667.2,
+        "duration": 4.1,
+        "text": "en conocimiento de ustedes los asuntos"
+      },
+      {
+        "start": 669.8,
+        "duration": 4.3,
+        "text": "generales"
+      },
+      {
+        "start": 671.3,
+        "duration": 4.7,
+        "text": "que fueron enlistados. Por parte de la"
+      },
+      {
+        "start": 674.1,
+        "duration": 4,
+        "text": "regidora Vanessa Montes de Oca"
+      },
+      {
+        "start": 676,
+        "duration": 3.5,
+        "text": "Mayagoitia, uno relacionado con"
+      },
+      {
+        "start": 678.1,
+        "duration": 4,
+        "text": "licitaciones."
+      },
+      {
+        "start": 679.5,
+        "duration": 5,
+        "text": "En relación con el regidor Luis Gerardo"
+      },
+      {
+        "start": 682.1,
+        "duration": 4.8,
+        "text": "González García, comentario sobre"
+      },
+      {
+        "start": 684.5,
+        "duration": 4.9,
+        "text": "aprobación del salario mínimo y"
+      },
+      {
+        "start": 686.9,
+        "duration": 3.3,
+        "text": "aprobación de la jornada laboral. Sería"
+      },
+      {
+        "start": 689.4,
+        "duration": 2.5,
+        "text": "cuanto."
+      },
+      {
+        "start": 690.2,
+        "duration": 3,
+        "text": "Muchas gracias. En el punto número"
+      },
+      {
+        "start": 691.9,
+        "duration": 2.5,
+        "text": "tercero, someto a su consideración la"
+      },
+      {
+        "start": 693.2,
+        "duration": 3.4,
+        "text": "aprobación del acta de la sesión"
+      },
+      {
+        "start": 694.4,
+        "duration": 4.2,
+        "text": "ordinaria de fecha 26 de noviembre y"
+      },
+      {
+        "start": 696.6,
+        "duration": 3.5,
+        "text": "extraordinaria del 4 de diciembre, ambas"
+      },
+      {
+        "start": 698.6,
+        "duration": 2.9,
+        "text": "de 2026. ¿Si alguien tuviera algún"
+      },
+      {
+        "start": 700.1,
+        "duration": 2.8,
+        "text": "comentario?"
+      },
+      {
+        "start": 701.5,
+        "duration": 2.9,
+        "text": "No habiendo comentarios, quien esté por"
+      },
+      {
+        "start": 702.9,
+        "duration": 3.7,
+        "text": "la afirmativa, sírvase manifestarlo"
+      },
+      {
+        "start": 704.4,
+        "duration": 3.2,
+        "text": "levantando su mano."
+      },
+      {
+        "start": 706.6,
+        "duration": 4.5,
+        "text": "Podría dar cuenta."
+      },
+      {
+        "start": 707.6,
+        "duration": 4.6,
+        "text": "Las actas son aprobadas por unanimidad."
+      },
+      {
+        "start": 711.1,
+        "duration": 2.5,
+        "text": "Muchas gracias. En el punto número"
+      },
+      {
+        "start": 712.2,
+        "duration": 2.9,
+        "text": "cuarto, presento la propuesta de"
+      },
+      {
+        "start": 713.6,
+        "duration": 3.2,
+        "text": "calendario de sesiones de Ayuntamiento"
+      },
+      {
+        "start": 715.1,
+        "duration": 3.1,
+        "text": "para el año 2027, por lo cual le pido al"
+      },
+      {
+        "start": 716.8,
+        "duration": 3.7,
+        "text": "licenciado Víctor pueda dar lectura a la"
+      },
+      {
+        "start": 718.2,
+        "duration": 2.3,
+        "text": "misma."
+      },
+      {
+        "start": 720.9,
+        "duration": 5.5,
+        "text": "Honorable Ayuntamiento de León,"
+      },
+      {
+        "start": 723,
+        "duration": 5.9,
+        "text": "Guanajuato, presente. La que suscribe"
+      },
+      {
+        "start": 726.4,
+        "duration": 4.9,
+        "text": "Alejandra Gutiérrez Campos, presidenta"
+      },
+      {
+        "start": 728.9,
+        "duration": 5.4,
+        "text": "municipal de esta ciudad, con fundamento"
+      },
+      {
+        "start": 731.3,
+        "duration": 6,
+        "text": "en el artículo 26, fracción vigésima"
+      },
+      {
+        "start": 734.3,
+        "duration": 4.9,
+        "text": "séptima y 110 de la Ley para el Gobierno"
+      },
+      {
+        "start": 737.3,
+        "duration": 4,
+        "text": "y Administración de los municipios del"
+      },
+      {
+        "start": 739.2,
+        "duration": 5.1,
+        "text": "Estado de Guanajuato, someto a"
+      },
+      {
+        "start": 741.3,
+        "duration": 6.5,
+        "text": "consideración de este cuerpo edilicio la"
+      },
+      {
+        "start": 744.3,
+        "duration": 5.5,
+        "text": "propuesta siguiente. Primero, se aprueba"
+      },
+      {
+        "start": 747.8,
+        "duration": 4.7,
+        "text": "que las sesiones ordinarias del"
+      },
+      {
+        "start": 749.8,
+        "duration": 4.3,
+        "text": "honorable Ayuntamiento para el año"
+      },
+      {
+        "start": 752.5,
+        "duration": 3,
+        "text": "2027,"
+      },
+      {
+        "start": 754.1,
+        "duration": 3.9,
+        "text": "en lo que resta de la presente"
+      },
+      {
+        "start": 755.5,
+        "duration": 5.2,
+        "text": "administración, se lleven a cabo en"
+      },
+      {
+        "start": 758,
+        "duration": 4.5,
+        "text": "horario de las 9 horas, verificándose"
+      },
+      {
+        "start": 760.7,
+        "duration": 4.9,
+        "text": "los segundos y cuartos jueves de cada"
+      },
+      {
+        "start": 762.5,
+        "duration": 5.2,
+        "text": "mes, con excepción de la segunda sesión"
+      },
+      {
+        "start": 765.6,
+        "duration": 4.3,
+        "text": "del mes de marzo, que se llevará a cabo"
+      },
+      {
+        "start": 767.7,
+        "duration": 3.8,
+        "text": "el tercer jueves, y la primera sesión"
+      },
+      {
+        "start": 769.9,
+        "duration": 4.1,
+        "text": "del mes de octubre, que se llevará a"
+      },
+      {
+        "start": 771.5,
+        "duration": 6.4,
+        "text": "cabo el primer jueves; quedando, por lo"
+      },
+      {
+        "start": 774,
+        "duration": 7.6,
+        "text": "tanto, las siguientes fechas. 14 y 28 de"
+      },
+      {
+        "start": 777.9,
+        "duration": 8.9,
+        "text": "enero, 11 y 25 de febrero,"
+      },
+      {
+        "start": 781.6,
+        "duration": 10.3,
+        "text": "11 y 18 de marzo, 8 y 22 de abril, 13 y"
+      },
+      {
+        "start": 786.8,
+        "duration": 9.5,
+        "text": "23 de mayo, 10 y 24 de junio, 8 y 22 de"
+      },
+      {
+        "start": 791.9,
+        "duration": 9,
+        "text": "julio, 12 y 26 de agosto, 9 y 23 de"
+      },
+      {
+        "start": 796.3,
+        "duration": 6.2,
+        "text": "septiembre y 7 de octubre. Segundo, las"
+      },
+      {
+        "start": 800.9,
+        "duration": 4.4,
+        "text": "fechas y horarios de las sesiones"
+      },
+      {
+        "start": 802.5,
+        "duration": 5.8,
+        "text": "ordinarias podrán ajustarse a propuesta"
+      },
+      {
+        "start": 805.3,
+        "duration": 6.1,
+        "text": "de la suscrita en casos excepcionales o"
+      },
+      {
+        "start": 808.3,
+        "duration": 5.5,
+        "text": "de fuerza mayor, previo aviso que al"
+      },
+      {
+        "start": 811.4,
+        "duration": 5,
+        "text": "efecto se realice."
+      },
+      {
+        "start": 813.8,
+        "duration": 4.5,
+        "text": "Tercero, se instruye a la Secretaría del"
+      },
+      {
+        "start": 816.4,
+        "duration": 3.5,
+        "text": "honorable Ayuntamiento para que"
+      },
+      {
+        "start": 818.3,
+        "duration": 3.1,
+        "text": "notifique el presente acuerdo a las"
+      },
+      {
+        "start": 819.9,
+        "duration": 4,
+        "text": "dependencias y entidades de la"
+      },
+      {
+        "start": 821.4,
+        "duration": 5.1,
+        "text": "Administración Pública para los efectos"
+      },
+      {
+        "start": 823.9,
+        "duration": 6.2,
+        "text": "a que haya lugar. Atentamente, el"
+      },
+      {
+        "start": 826.5,
+        "duration": 5.8,
+        "text": "trabajo todo lo vence. León 450 dejando"
+      },
+      {
+        "start": 830.1,
+        "duration": 5.2,
+        "text": "huella en la historia. Maestra Alejandra"
+      },
+      {
+        "start": 832.3,
+        "duration": 5,
+        "text": "Gutiérrez Campos, presidenta municipal."
+      },
+      {
+        "start": 835.3,
+        "duration": 3.3,
+        "text": "Gracias. La propuesta queda a su"
+      },
+      {
+        "start": 837.3,
+        "duration": 2.6,
+        "text": "consideración. Si alguien tuviera algún"
+      },
+      {
+        "start": 838.6,
+        "duration": 2.7,
+        "text": "comentario."
+      },
+      {
+        "start": 839.9,
+        "duration": 2.9,
+        "text": "No habiendo comentarios, quien esté por"
+      },
+      {
+        "start": 841.3,
+        "duration": 3.7,
+        "text": "la afirmativa sírvase manifestarlo"
+      },
+      {
+        "start": 842.8,
+        "duration": 3.4,
+        "text": "levantando su mano."
+      },
+      {
+        "start": 845,
+        "duration": 2.6,
+        "text": "¿Podría dar cuenta, por favor?"
+      },
+      {
+        "start": 846.2,
+        "duration": 3.7,
+        "text": "La propuesta queda aprobada por"
+      },
+      {
+        "start": 847.6,
+        "duration": 4.5,
+        "text": "unanimidad."
+      },
+      {
+        "start": 849.9,
+        "duration": 3.9,
+        "text": "En el punto número quinto, solicito a la"
+      },
+      {
+        "start": 852.1,
+        "duration": 2.8,
+        "text": "presidenta de la del Comité de"
+      },
+      {
+        "start": 853.8,
+        "duration": 3.2,
+        "text": "Adquisiciones, Enajenaciones,"
+      },
+      {
+        "start": 854.9,
+        "duration": 3.8,
+        "text": "Arrendamientos, Comodatos, Contratación"
+      },
+      {
+        "start": 857,
+        "duration": 3.7,
+        "text": "de Servicios de Lectura al dictamen que"
+      },
+      {
+        "start": 858.7,
+        "duration": 4.1,
+        "text": "aprueba los límites y montos máximos"
+      },
+      {
+        "start": 860.7,
+        "duration": 3.1,
+        "text": "para el procedimiento de asignación de"
+      },
+      {
+        "start": 862.8,
+        "duration": 2.2,
+        "text": "los contratos de adquisición,"
+      },
+      {
+        "start": 863.8,
+        "duration": 2.8,
+        "text": "arrendamientos, contratación de"
+      },
+      {
+        "start": 865,
+        "duration": 4,
+        "text": "servicios aplicables para el ejercicio"
+      },
+      {
+        "start": 866.6,
+        "duration": 3.6,
+        "text": "fiscal 2027."
+      },
+      {
+        "start": 869,
+        "duration": 3.3,
+        "text": "Con mucho gusto y con su permiso,"
+      },
+      {
+        "start": 870.2,
+        "duration": 4,
+        "text": "presidenta. Honorable Ayuntamiento de"
+      },
+      {
+        "start": 872.3,
+        "duration": 3.4,
+        "text": "León, Guanajuato, presente. Los"
+      },
+      {
+        "start": 874.2,
+        "duration": 3.2,
+        "text": "suscritos integrantes del Comité de"
+      },
+      {
+        "start": 875.7,
+        "duration": 3.7,
+        "text": "Adquisiciones, Enajenaciones,"
+      },
+      {
+        "start": 877.4,
+        "duration": 3.7,
+        "text": "Arrendamientos, Comodatos y Contratación"
+      },
+      {
+        "start": 879.4,
+        "duration": 3.8,
+        "text": "de Servicios para el Municipio de León,"
+      },
+      {
+        "start": 881.1,
+        "duration": 3.6,
+        "text": "Guanajuato, sometemos a ese cuerpo"
+      },
+      {
+        "start": 883.2,
+        "duration": 4.1,
+        "text": "edilicio la propuesta de acuerdo"
+      },
+      {
+        "start": 884.7,
+        "duration": 4.4,
+        "text": "siguiente. Primero, se aprueban los"
+      },
+      {
+        "start": 887.3,
+        "duration": 3.3,
+        "text": "límites y montos máximos para los"
+      },
+      {
+        "start": 889.1,
+        "duration": 2.8,
+        "text": "procedimientos de asignación de los"
+      },
+      {
+        "start": 890.6,
+        "duration": 2.7,
+        "text": "contratos de adquisiciones,"
+      },
+      {
+        "start": 891.9,
+        "duration": 3.6,
+        "text": "arrendamientos y contratación de"
+      },
+      {
+        "start": 893.3,
+        "duration": 5.2,
+        "text": "servicios aplicables para el ejercicio"
+      },
+      {
+        "start": 895.5,
+        "duration": 4.9,
+        "text": "fiscal 2027 en los términos siguientes."
+      },
+      {
+        "start": 898.5,
+        "duration": 4.3,
+        "text": "Inciso A, Administración Pública"
+      },
+      {
+        "start": 900.4,
+        "duration": 5,
+        "text": "Centralizada. Tipo de procedimiento,"
+      },
+      {
+        "start": 902.8,
+        "duration": 5.1,
+        "text": "adjudicación directa de 1 peso a"
+      },
+      {
+        "start": 905.4,
+        "duration": 5.4,
+        "text": "2,081,296"
+      },
+      {
+        "start": 907.9,
+        "duration": 6.8,
+        "text": "pesos. Eh, fracción dos, licitación"
+      },
+      {
+        "start": 910.8,
+        "duration": 7,
+        "text": "restringida de 2,081,296.01"
+      },
+      {
+        "start": 914.7,
+        "duration": 3.1,
+        "text": "a 3,793,753"
+      },
+      {
+        "start": 918,
+        "duration": 6.6,
+        "text": "pesos. En la fracción tercera,"
+      },
+      {
+        "start": 920.4,
+        "duration": 4.2,
+        "text": "licitación pública 3,793,753.01"
+      },
+      {
+        "start": 925.4,
+        "duration": 4.2,
+        "text": "en adelante. En el inciso B, Patronato"
+      },
+      {
+        "start": 928,
+        "duration": 3.4,
+        "text": "de Bomberos de León, Guanajuato e"
+      },
+      {
+        "start": 929.6,
+        "duration": 3.9,
+        "text": "Instituto Municipal de Planeación de"
+      },
+      {
+        "start": 931.4,
+        "duration": 3.7,
+        "text": "León, Guanajuato, IMPLAN. Tipo de"
+      },
+      {
+        "start": 933.5,
+        "duration": 3.3,
+        "text": "procedimiento, fracción primera,"
+      },
+      {
+        "start": 935.1,
+        "duration": 4.6,
+        "text": "adjudicación directa de 1 peso a"
+      },
+      {
+        "start": 936.8,
+        "duration": 5,
+        "text": "1,554,387"
+      },
+      {
+        "start": 939.7,
+        "duration": 5.9,
+        "text": "pesos. Fracción segunda, licitación"
+      },
+      {
+        "start": 941.8,
+        "duration": 3.8,
+        "text": "restringida de 1,554,387.01"
+      },
+      {
+        "start": 946.4,
+        "duration": 5.1,
+        "text": "a 2,766,280"
+      },
+      {
+        "start": 949.4,
+        "duration": 6.1,
+        "text": "pesos. Fracción tercera, licitación"
+      },
+      {
+        "start": 951.5,
+        "duration": 4,
+        "text": "pública de 2,766,280.01"
+      },
+      {
+        "start": 956.3,
+        "duration": 4.5,
+        "text": "en adelante. En el inciso C, Patronato"
+      },
+      {
+        "start": 959,
+        "duration": 4.1,
+        "text": "de la Feria Estatal de León y Parque"
+      },
+      {
+        "start": 960.8,
+        "duration": 4.1,
+        "text": "Ecológico, Patronato de Explora y"
+      },
+      {
+        "start": 963.1,
+        "duration": 4.2,
+        "text": "Sistema de Agua Potable y Alcantarillado"
+      },
+      {
+        "start": 964.9,
+        "duration": 4.1,
+        "text": "de León, SAPAL. Tipo de procedimiento,"
+      },
+      {
+        "start": 967.3,
+        "duration": 4.9,
+        "text": "fracción primera, adjudicación directa"
+      },
+      {
+        "start": 969,
+        "duration": 5.5,
+        "text": "de 1 peso a 1,844,186"
+      },
+      {
+        "start": 972.2,
+        "duration": 6,
+        "text": "pesos. En fracción segunda, licitación"
+      },
+      {
+        "start": 974.5,
+        "duration": 3.7,
+        "text": "restringida a 1,844,186.01"
+      },
+      {
+        "start": 978.7,
+        "duration": 5.4,
+        "text": "a 3,000,000 eh o hasta 3,082,425"
+      },
+      {
+        "start": 982.8,
+        "duration": 2.7,
+        "text": "pesos."
+      },
+      {
+        "start": 984.1,
+        "duration": 4.9,
+        "text": "En la fracción tercera, licitación"
+      },
+      {
+        "start": 985.5,
+        "duration": 3.5,
+        "text": "pública de 3,082,425.01"
+      },
+      {
+        "start": 989.3,
+        "duration": 3.5,
+        "text": "en adelante."
+      },
+      {
+        "start": 990.7,
+        "duration": 4.3,
+        "text": "Todas las demás entidades que integran"
+      },
+      {
+        "start": 992.8,
+        "duration": 4.3,
+        "text": "la administración pública para municipal"
+      },
+      {
+        "start": 995,
+        "duration": 3.7,
+        "text": "y organismos autónomos en tipo de"
+      },
+      {
+        "start": 997.1,
+        "duration": 3.2,
+        "text": "procedimiento en adjudicación directa,"
+      },
+      {
+        "start": 998.7,
+        "duration": 5,
+        "text": "que es la fracción primera, de 1 peso"
+      },
+      {
+        "start": 1000.3,
+        "duration": 5.4,
+        "text": "hasta 6 645,467"
+      },
+      {
+        "start": 1003.7,
+        "duration": 6.3,
+        "text": "pesos. En la fracción segunda,"
+      },
+      {
+        "start": 1005.7,
+        "duration": 4.3,
+        "text": "licitación restringida de 645,467.01"
+      },
+      {
+        "start": 1010.3,
+        "duration": 5.6,
+        "text": "pesos hasta 1,962,271"
+      },
+      {
+        "start": 1014.2,
+        "duration": 6.2,
+        "text": "pesos. En la fracción tercera,"
+      },
+      {
+        "start": 1015.9,
+        "duration": 4.5,
+        "text": "licitación pública de 1,962,271.01"
+      },
+      {
+        "start": 1020.9,
+        "duration": 4.1,
+        "text": "en adelante. Los presentes límites y"
+      },
+      {
+        "start": 1023.2,
+        "duration": 3.9,
+        "text": "montos no incluyen el impuesto al valor"
+      },
+      {
+        "start": 1025,
+        "duration": 4.8,
+        "text": "agregado y tendrán vigencia hasta el"
+      },
+      {
+        "start": 1027.1,
+        "duration": 4.5,
+        "text": "primero de enero eh a partir del primero"
+      },
+      {
+        "start": 1029.8,
+        "duration": 4.9,
+        "text": "de enero hasta el 31 de diciembre de"
+      },
+      {
+        "start": 1031.6,
+        "duration": 4.4,
+        "text": "2027. Segundo, publíquese el presente"
+      },
+      {
+        "start": 1034.7,
+        "duration": 2.8,
+        "text": "acuerdo en el Periódico Oficial de"
+      },
+      {
+        "start": 1036,
+        "duration": 3.1,
+        "text": "Gobierno del Estado de Guanajuato de"
+      },
+      {
+        "start": 1037.5,
+        "duration": 3.3,
+        "text": "conformidad con lo que establece el"
+      },
+      {
+        "start": 1039.1,
+        "duration": 3.6,
+        "text": "artículo 25 del Reglamento de"
+      },
+      {
+        "start": 1040.8,
+        "duration": 3.7,
+        "text": "Adquisiciones, Enajenaciones,"
+      },
+      {
+        "start": 1042.7,
+        "duration": 3.4,
+        "text": "Arrendamientos como Datos y Contratación"
+      },
+      {
+        "start": 1044.5,
+        "duration": 4.4,
+        "text": "de Servicios para el Municipio de León,"
+      },
+      {
+        "start": 1046.1,
+        "duration": 4.6,
+        "text": "Guanajuato. Atentamente, integrantes del"
+      },
+      {
+        "start": 1048.9,
+        "duration": 3.9,
+        "text": "Comité de Adquisiciones en"
+      },
+      {
+        "start": 1050.7,
+        "duration": 3.7,
+        "text": "Enajenaciones, Arrendamientos como Datos"
+      },
+      {
+        "start": 1052.8,
+        "duration": 3.3,
+        "text": "y Contratación de Servicios para el"
+      },
+      {
+        "start": 1054.4,
+        "duration": 2.7,
+        "text": "Municipio de León, Guanajuato. Es"
+      },
+      {
+        "start": 1056.1,
+        "duration": 3.1,
+        "text": "cuanto."
+      },
+      {
+        "start": 1057.1,
+        "duration": 3.6,
+        "text": "Gracias, síndica. ¿Si alguien tuviera"
+      },
+      {
+        "start": 1059.2,
+        "duration": 3,
+        "text": "algún comentario?"
+      },
+      {
+        "start": 1060.7,
+        "duration": 3,
+        "text": "No habiendo comentarios, quien esté por"
+      },
+      {
+        "start": 1062.2,
+        "duration": 4,
+        "text": "la afirmativa, sírvase manifestarlo"
+      },
+      {
+        "start": 1063.7,
+        "duration": 4.1,
+        "text": "levantando su mano."
+      },
+      {
+        "start": 1066.2,
+        "duration": 3.6,
+        "text": "¿Contra?"
+      },
+      {
+        "start": 1067.8,
+        "duration": 4.8,
+        "text": "Podría dar cuenta, por favor."
+      },
+      {
+        "start": 1069.8,
+        "duration": 5.7,
+        "text": "La propuesta queda aprobada con mayoría"
+      },
+      {
+        "start": 1072.6,
+        "duration": 6,
+        "text": "de 13 votos a favor."
+      },
+      {
+        "start": 1075.5,
+        "duration": 6.3,
+        "text": "No. 12 y 13 en contra."
+      },
+      {
+        "start": 1078.6,
+        "duration": 4.7,
+        "text": "Perdón, 12 votos a favor y 13 en contra."
+      },
+      {
+        "start": 1081.8,
+        "duration": 3.7,
+        "text": "Gracias."
+      },
+      {
+        "start": 1083.3,
+        "duration": 3.7,
+        "text": "Eh en el siguiente punto correspondiente"
+      },
+      {
+        "start": 1085.5,
+        "duration": 3,
+        "text": "al informe de comisiones, solicito al"
+      },
+      {
+        "start": 1087,
+        "duration": 2.6,
+        "text": "presidente de la Comisión de Desarrollo"
+      },
+      {
+        "start": 1088.5,
+        "duration": 2.6,
+        "text": "Urbano, Ordenamiento Ecológico y"
+      },
+      {
+        "start": 1089.6,
+        "duration": 3,
+        "text": "Territorial y Planeación y Obra Pública"
+      },
+      {
+        "start": 1091.1,
+        "duration": 2.6,
+        "text": "se sirva dar lectura a la propuesta de"
+      },
+      {
+        "start": 1092.6,
+        "duration": 4.1,
+        "text": "acuerdo contenida en su dictamen. Es"
+      },
+      {
+        "start": 1093.7,
+        "duration": 3,
+        "text": "adelante, regidor."
+      },
+      {
+        "start": 1096.8,
+        "duration": 3.4,
+        "text": "Sí, gracias, presidenta. Primero, se"
+      },
+      {
+        "start": 1098.9,
+        "duration": 2.3,
+        "text": "aprueba la asignación de uso de suelo,"
+      },
+      {
+        "start": 1100.2,
+        "duration": 3.1,
+        "text": "de ser una de reserva para el"
+      },
+      {
+        "start": 1101.2,
+        "duration": 3.8,
+        "text": "crecimiento CTRC, ser de industria"
+      },
+      {
+        "start": 1103.3,
+        "duration": 3,
+        "text": "intensidad media y dos de un inmueble"
+      },
+      {
+        "start": 1105,
+        "duration": 3.9,
+        "text": "ubicado en la fracción y o división"
+      },
+      {
+        "start": 1106.3,
+        "duration": 4.8,
+        "text": "identificada como lote de terreno baldío"
+      },
+      {
+        "start": 1108.9,
+        "duration": 3.7,
+        "text": "ubicado en la carretera Santana del"
+      },
+      {
+        "start": 1111.1,
+        "duration": 3.8,
+        "text": "Conde división dos del predio rústico"
+      },
+      {
+        "start": 1112.6,
+        "duration": 3.8,
+        "text": "denominado el chorizo que actualmente se"
+      },
+      {
+        "start": 1114.9,
+        "duration": 3.6,
+        "text": "denomina colonia y o comunidad San"
+      },
+      {
+        "start": 1116.4,
+        "duration": 3.8,
+        "text": "Isidro de los López de este municipio"
+      },
+      {
+        "start": 1118.5,
+        "duration": 3.8,
+        "text": "León Guanajuato con una superficie total"
+      },
+      {
+        "start": 1120.2,
+        "duration": 4,
+        "text": "de 5,835"
+      },
+      {
+        "start": 1122.3,
+        "duration": 3.6,
+        "text": "punto 41 metros cuadrados cuyo croquis"
+      },
+      {
+        "start": 1124.2,
+        "duration": 3.7,
+        "text": "de localización medida superficies y"
+      },
+      {
+        "start": 1125.9,
+        "duration": 3.2,
+        "text": "colindancias se detallan en el documento"
+      },
+      {
+        "start": 1127.9,
+        "duration": 3.1,
+        "text": "que como anexo uno forma parte del"
+      },
+      {
+        "start": 1129.1,
+        "duration": 2.9,
+        "text": "presente acuerdo. Esta asignación queda"
+      },
+      {
+        "start": 1131,
+        "duration": 2.8,
+        "text": "sujeta al cumplimiento de las"
+      },
+      {
+        "start": 1132,
+        "duration": 3.7,
+        "text": "condicionantes señaladas en el anexo dos"
+      },
+      {
+        "start": 1133.8,
+        "duration": 3.2,
+        "text": "de este acuerdo. Segundo, publíquese"
+      },
+      {
+        "start": 1135.7,
+        "duration": 2.4,
+        "text": "este acuerdo en el periódico oficial del"
+      },
+      {
+        "start": 1137,
+        "duration": 3.3,
+        "text": "gobierno del estado de Guanajuato y en"
+      },
+      {
+        "start": 1138.1,
+        "duration": 3.7,
+        "text": "la gaceta municipal ello a efecto de dar"
+      },
+      {
+        "start": 1140.3,
+        "duration": 4.3,
+        "text": "cumplimiento en lo dispuesto por los"
+      },
+      {
+        "start": 1141.8,
+        "duration": 4.5,
+        "text": "artículos 128 G del Código Reglamentario"
+      },
+      {
+        "start": 1144.6,
+        "duration": 4.6,
+        "text": "del Desarrollo Urbano para el municipio"
+      },
+      {
+        "start": 1146.3,
+        "duration": 4.1,
+        "text": "de León Guanajuato y 73 para la Ley del"
+      },
+      {
+        "start": 1149.2,
+        "duration": 2.9,
+        "text": "Gobierno y Administración de los"
+      },
+      {
+        "start": 1150.4,
+        "duration": 2.8,
+        "text": "municipios del estado de Guanajuato."
+      },
+      {
+        "start": 1152.1,
+        "duration": 2.4,
+        "text": "Tercero, se instruye al Instituto"
+      },
+      {
+        "start": 1153.2,
+        "duration": 3.4,
+        "text": "Municipal de Planeación para que realice"
+      },
+      {
+        "start": 1154.5,
+        "duration": 4,
+        "text": "los trámites necesarios a efecto de que"
+      },
+      {
+        "start": 1156.6,
+        "duration": 3.2,
+        "text": "se inscriba el presente acuerdo en el"
+      },
+      {
+        "start": 1158.5,
+        "duration": 3,
+        "text": "Registro Público de la Propiedad y del"
+      },
+      {
+        "start": 1159.8,
+        "duration": 4,
+        "text": "Comercio, ello de conformidad con el"
+      },
+      {
+        "start": 1161.5,
+        "duration": 3.6,
+        "text": "artículo 128 G del Código Reglamentario"
+      },
+      {
+        "start": 1163.8,
+        "duration": 3.1,
+        "text": "de Desarrollo Urbano para el municipio"
+      },
+      {
+        "start": 1165.1,
+        "duration": 3.3,
+        "text": "de León Guanajuato. Es cuanto del"
+      },
+      {
+        "start": 1166.9,
+        "duration": 3.2,
+        "text": "primero."
+      },
+      {
+        "start": 1168.4,
+        "duration": 2.8,
+        "text": "Gracias regidor. La propuesta queda a su"
+      },
+      {
+        "start": 1170.1,
+        "duration": 2.3,
+        "text": "consideración. Si alguien tuviera algún"
+      },
+      {
+        "start": 1171.2,
+        "duration": 2.6,
+        "text": "comentario."
+      },
+      {
+        "start": 1172.4,
+        "duration": 2.9,
+        "text": "No habiendo comentarios, quien esté por"
+      },
+      {
+        "start": 1173.8,
+        "duration": 4.1,
+        "text": "la afirmativa sírvase manifestarlo"
+      },
+      {
+        "start": 1175.3,
+        "duration": 4.1,
+        "text": "levantando su mano."
+      },
+      {
+        "start": 1177.9,
+        "duration": 3.2,
+        "text": "¿Podría dar cuenta?"
+      },
+      {
+        "start": 1179.4,
+        "duration": 2.3,
+        "text": "La propuesta queda aprobada por"
+      },
+      {
+        "start": 1181.1,
+        "duration": 2.8,
+        "text": "unanimidad."
+      },
+      {
+        "start": 1181.7,
+        "duration": 2.9,
+        "text": "Gracias. Adelante con su siguiente"
+      },
+      {
+        "start": 1183.9,
+        "duration": 2.7,
+        "text": "dictamen."
+      },
+      {
+        "start": 1184.6,
+        "duration": 4.3,
+        "text": "Segundo, se aprueba las propuestas"
+      },
+      {
+        "start": 1186.6,
+        "duration": 4.6,
+        "text": "ciudadanas conformadas por los estudios,"
+      },
+      {
+        "start": 1188.9,
+        "duration": 4.1,
+        "text": "obras, programas, proyectos y acciones"
+      },
+      {
+        "start": 1191.2,
+        "duration": 3.2,
+        "text": "de gobierno municipal derivadas de la"
+      },
+      {
+        "start": 1193,
+        "duration": 4,
+        "text": "consulta institucional del proceso"
+      },
+      {
+        "start": 1194.4,
+        "duration": 4,
+        "text": "COPLADEM correspondiente al periodo 2026"
+      },
+      {
+        "start": 1197,
+        "duration": 3.5,
+        "text": "en los términos del documento que como"
+      },
+      {
+        "start": 1198.4,
+        "duration": 3.7,
+        "text": "anexo único forma parte integral del"
+      },
+      {
+        "start": 1200.5,
+        "duration": 4,
+        "text": "presente dictamen. Segundo, se instruye"
+      },
+      {
+        "start": 1202.1,
+        "duration": 3.9,
+        "text": "y se faculta al Instituto Municipal de"
+      },
+      {
+        "start": 1204.5,
+        "duration": 3.2,
+        "text": "Planeación, en su carácter de secretario"
+      },
+      {
+        "start": 1206,
+        "duration": 3.2,
+        "text": "técnico del COPLADEM, así como a la"
+      },
+      {
+        "start": 1207.7,
+        "duration": 2.6,
+        "text": "Dirección General de Desarrollo Social,"
+      },
+      {
+        "start": 1209.2,
+        "duration": 3.4,
+        "text": "adscrita a la Secretaría de"
+      },
+      {
+        "start": 1210.3,
+        "duration": 3.9,
+        "text": "Fortalecimiento Social de León, para"
+      },
+      {
+        "start": 1212.6,
+        "duration": 3.2,
+        "text": "que, en el ámbito de sus respectivas"
+      },
+      {
+        "start": 1214.2,
+        "duration": 3.1,
+        "text": "competencias, realice todos los actos"
+      },
+      {
+        "start": 1215.8,
+        "duration": 3.3,
+        "text": "jurídicos y administrativos que resulten"
+      },
+      {
+        "start": 1217.3,
+        "duration": 4.6,
+        "text": "necesarios para dar cumplimiento al"
+      },
+      {
+        "start": 1219.1,
+        "duration": 4.4,
+        "text": "presente acuerdo, así como para la eh,"
+      },
+      {
+        "start": 1221.9,
+        "duration": 2.7,
+        "text": "que continúen con el proceso establecido"
+      },
+      {
+        "start": 1223.5,
+        "duration": 2.5,
+        "text": "en el reglamento del Consejo de"
+      },
+      {
+        "start": 1224.61,
+        "duration": 4.5,
+        "text": "Planeación de Desarrollo Municipal de"
+      },
+      {
+        "start": 1226.01,
+        "duration": 5.1,
+        "text": "León, Guanajuato. Es cuanto del segundo."
+      },
+      {
+        "start": 1229.11,
+        "duration": 3.1,
+        "text": "Gracias, regidor. La propuesta queda a"
+      },
+      {
+        "start": 1231.11,
+        "duration": 2.7,
+        "text": "su consideración. Si alguien tuviera"
+      },
+      {
+        "start": 1232.2,
+        "duration": 2.7,
+        "text": "algún comentario. No habiendo"
+      },
+      {
+        "start": 1233.81,
+        "duration": 2.4,
+        "text": "comentarios, quien esté por la"
+      },
+      {
+        "start": 1234.9,
+        "duration": 3.3,
+        "text": "afirmativa, sírvase manifestarlo"
+      },
+      {
+        "start": 1236.2,
+        "duration": 3.3,
+        "text": "levantando su mano."
+      },
+      {
+        "start": 1238.2,
+        "duration": 2.7,
+        "text": "Podría dar cuenta, por favor."
+      },
+      {
+        "start": 1239.51,
+        "duration": 2.1,
+        "text": "La propuesta queda aprobada por"
+      },
+      {
+        "start": 1240.9,
+        "duration": 2.4,
+        "text": "unanimidad."
+      },
+      {
+        "start": 1241.61,
+        "duration": 2.8,
+        "text": "Gracias. Adelante con su último"
+      },
+      {
+        "start": 1243.31,
+        "duration": 3.6,
+        "text": "dictamen, regidor."
+      },
+      {
+        "start": 1244.4,
+        "duration": 3.9,
+        "text": "Procedo último. Eh primero, se autoriza"
+      },
+      {
+        "start": 1246.9,
+        "duration": 3.3,
+        "text": "la modificación y actualización del"
+      },
+      {
+        "start": 1248.31,
+        "duration": 4.9,
+        "text": "párrafo primero de las fracciones 1, 2 y"
+      },
+      {
+        "start": 1250.2,
+        "duration": 4,
+        "text": "5 del punto segundo del acuerdo aprobado"
+      },
+      {
+        "start": 1253.2,
+        "duration": 2.4,
+        "text": "por el H. Ayuntamiento de León,"
+      },
+      {
+        "start": 1254.2,
+        "duration": 3.5,
+        "text": "Guanajuato, en sesión ordinaria"
+      },
+      {
+        "start": 1255.61,
+        "duration": 5.1,
+        "text": "celebrada el 16 de diciembre del año"
+      },
+      {
+        "start": 1257.7,
+        "duration": 4.7,
+        "text": "2025, mediante el cual se delegaron"
+      },
+      {
+        "start": 1260.7,
+        "duration": 3,
+        "text": "diversas facultades fiscales a favor de"
+      },
+      {
+        "start": 1262.4,
+        "duration": 3.1,
+        "text": "la persona titular de la Dirección"
+      },
+      {
+        "start": 1263.7,
+        "duration": 3.2,
+        "text": "General del Fideicomiso de Obras por"
+      },
+      {
+        "start": 1265.51,
+        "duration": 2.6,
+        "text": "Cooperación (FIDOC), publicado en el"
+      },
+      {
+        "start": 1266.9,
+        "duration": 3.6,
+        "text": "Periódico Oficial de Gobierno del Estado"
+      },
+      {
+        "start": 1268.11,
+        "duration": 5,
+        "text": "de Guanajuato, número 18, segunda parte,"
+      },
+      {
+        "start": 1270.51,
+        "duration": 4,
+        "text": "de fecha 26 de enero del año 2026, con"
+      },
+      {
+        "start": 1273.11,
+        "duration": 2.6,
+        "text": "la finalidad de armonizar sus"
+      },
+      {
+        "start": 1274.51,
+        "duration": 3,
+        "text": "referencias normativas con las"
+      },
+      {
+        "start": 1275.7,
+        "duration": 3.7,
+        "text": "disposiciones de la Ley Hacendaria"
+      },
+      {
+        "start": 1277.51,
+        "duration": 3.5,
+        "text": "Municipal para el Estado de Guanajuato,"
+      },
+      {
+        "start": 1279.4,
+        "duration": 3.3,
+        "text": "para quedar en la en los siguientes"
+      },
+      {
+        "start": 1281.01,
+        "duration": 3.8,
+        "text": "términos. Segundo, en términos de lo"
+      },
+      {
+        "start": 1282.7,
+        "duration": 4.3,
+        "text": "dispuesto en el artículo 20, fracción 1,"
+      },
+      {
+        "start": 1284.81,
+        "duration": 3.2,
+        "text": "y 21 de la Ley Hacendaria Municipal para"
+      },
+      {
+        "start": 1287.01,
+        "duration": 2.2,
+        "text": "el Estado de Guanajuato, para el"
+      },
+      {
+        "start": 1288.01,
+        "duration": 3.3,
+        "text": "cumplimiento de sus funciones en su"
+      },
+      {
+        "start": 1289.2,
+        "duration": 3.4,
+        "text": "carácter de autoridad fiscal, delega a"
+      },
+      {
+        "start": 1291.31,
+        "duration": 2.6,
+        "text": "favor de la persona titular de la"
+      },
+      {
+        "start": 1292.61,
+        "duration": 2.8,
+        "text": "Dirección General del Fideicomiso de"
+      },
+      {
+        "start": 1293.9,
+        "duration": 3.6,
+        "text": "Obras por Cooperación, además de las"
+      },
+      {
+        "start": 1295.4,
+        "duration": 3.7,
+        "text": "facultades y obligaciones que se le"
+      },
+      {
+        "start": 1297.51,
+        "duration": 2.8,
+        "text": "detallan en la octava cláusula del"
+      },
+      {
+        "start": 1299.11,
+        "duration": 3.3,
+        "text": "cuarto convenio modificatorio al"
+      },
+      {
+        "start": 1300.31,
+        "duration": 4.1,
+        "text": "contrato del Fideicomiso Revocable de"
+      },
+      {
+        "start": 1302.4,
+        "duration": 4.8,
+        "text": "Administración e Inversión, identificado"
+      },
+      {
+        "start": 1304.4,
+        "duration": 4.1,
+        "text": "administrativamente bajo número 130060,"
+      },
+      {
+        "start": 1307.2,
+        "duration": 3.1,
+        "text": "denominado Fideicomiso de Obras por"
+      },
+      {
+        "start": 1308.51,
+        "duration": 3.8,
+        "text": "Cooperación, las siguientes: Uno,"
+      },
+      {
+        "start": 1310.31,
+        "duration": 4.2,
+        "text": "generar la determinación de créditos"
+      },
+      {
+        "start": 1312.31,
+        "duration": 4.1,
+        "text": "fiscales derivados de las contribuciones"
+      },
+      {
+        "start": 1314.51,
+        "duration": 4,
+        "text": "de mejoras establecidas en el artículo"
+      },
+      {
+        "start": 1316.4,
+        "duration": 5.2,
+        "text": "186 de la Ley Hacendaria Municipal para"
+      },
+      {
+        "start": 1318.51,
+        "duration": 5.6,
+        "text": "el Estado de Guanajuato, así como sus"
+      },
+      {
+        "start": 1321.61,
+        "duration": 4.2,
+        "text": "accesorios legales o propietarios y o"
+      },
+      {
+        "start": 1324.11,
+        "duration": 3.4,
+        "text": "poseedores de bienes inmuebles que"
+      },
+      {
+        "start": 1325.81,
+        "duration": 3.6,
+        "text": "resultaron beneficiados por una obra"
+      },
+      {
+        "start": 1327.51,
+        "duration": 3,
+        "text": "pública. Segundo:"
+      },
+      {
+        "start": 1329.4,
+        "duration": 2.9,
+        "text": "llevar a cabo el procedimiento"
+      },
+      {
+        "start": 1330.51,
+        "duration": 5.7,
+        "text": "administrativo de ejecución establecido"
+      },
+      {
+        "start": 1332.31,
+        "duration": 6.6,
+        "text": "en los artículos 268 al 286 y del 296 al"
+      },
+      {
+        "start": 1336.2,
+        "duration": 4.1,
+        "text": "319 de la Ley Hacendaria Municipal para"
+      },
+      {
+        "start": 1338.9,
+        "duration": 3.5,
+        "text": "el Estado de Guanajuato; y, en caso de"
+      },
+      {
+        "start": 1340.31,
+        "duration": 4.1,
+        "text": "existir omisión de pago por parte del"
+      },
+      {
+        "start": 1342.4,
+        "duration": 3.3,
+        "text": "contribuyente, realizará el embargo de"
+      },
+      {
+        "start": 1344.4,
+        "duration": 3.1,
+        "text": "los bienes que garanticen cubrir el"
+      },
+      {
+        "start": 1345.71,
+        "duration": 4.5,
+        "text": "crédito existente en relación a las"
+      },
+      {
+        "start": 1347.51,
+        "duration": 5.2,
+        "text": "aportaciones omitidas. Tercero a, cuarto"
+      },
+      {
+        "start": 1350.21,
+        "duration": 5.1,
+        "text": "quinto: otorgar descuentos respecto de"
+      },
+      {
+        "start": 1352.71,
+        "duration": 4.3,
+        "text": "los recargos generados por los créditos"
+      },
+      {
+        "start": 1355.31,
+        "duration": 3.5,
+        "text": "omitidos relativos a las contribuciones"
+      },
+      {
+        "start": 1357.01,
+        "duration": 4.6,
+        "text": "de mejoras establecidas en el artículo"
+      },
+      {
+        "start": 1358.81,
+        "duration": 5.3,
+        "text": "186 de la Ley Hacendaria para el Estado"
+      },
+      {
+        "start": 1361.61,
+        "duration": 4,
+        "text": "de Guanajuato. Y segundo: se instruye y"
+      },
+      {
+        "start": 1364.11,
+        "duration": 2.8,
+        "text": "se faculta a la Tesorería Municipal y al"
+      },
+      {
+        "start": 1365.61,
+        "duration": 2.6,
+        "text": "Fideicomiso de Obras por Cooperación"
+      },
+      {
+        "start": 1366.91,
+        "duration": 3.2,
+        "text": "para que, en el ámbito de sus"
+      },
+      {
+        "start": 1368.21,
+        "duration": 3.3,
+        "text": "respectivas competencias, realicen todos"
+      },
+      {
+        "start": 1370.11,
+        "duration": 3.2,
+        "text": "los actos jurídicos y administrativos"
+      },
+      {
+        "start": 1371.51,
+        "duration": 3.4,
+        "text": "necesarios para el cumplimiento del"
+      },
+      {
+        "start": 1373.31,
+        "duration": 3.4,
+        "text": "presente acuerdo. Tercero. Publíquese en"
+      },
+      {
+        "start": 1374.91,
+        "duration": 2.9,
+        "text": "este acuerdo en el Periódico Oficial del"
+      },
+      {
+        "start": 1376.71,
+        "duration": 3,
+        "text": "Gobierno del Estado de Guanajuato y en"
+      },
+      {
+        "start": 1377.81,
+        "duration": 3.2,
+        "text": "la Gaceta Municipal, ello a efecto de"
+      },
+      {
+        "start": 1379.71,
+        "duration": 3.4,
+        "text": "dar cumplimiento con lo dispuesto en los"
+      },
+      {
+        "start": 1381.01,
+        "duration": 3.7,
+        "text": "artículos 139 del Código de"
+      },
+      {
+        "start": 1383.11,
+        "duration": 3.1,
+        "text": "Procedimientos y Justicia Administrativa"
+      },
+      {
+        "start": 1384.71,
+        "duration": 4.6,
+        "text": "para el Estado y los Municipios de"
+      },
+      {
+        "start": 1386.21,
+        "duration": 4.3,
+        "text": "Guanajuato, así como el 73 y 150 de la"
+      },
+      {
+        "start": 1389.31,
+        "duration": 3,
+        "text": "Ley para el Gobierno y Administración de"
+      },
+      {
+        "start": 1390.51,
+        "duration": 3.5,
+        "text": "los Municipios del Estado de Guanajuato."
+      },
+      {
+        "start": 1392.31,
+        "duration": 3.1,
+        "text": "Es cuanto."
+      },
+      {
+        "start": 1394.01,
+        "duration": 2.3,
+        "text": "Gracias, regidor. La propuesta queda a"
+      },
+      {
+        "start": 1395.41,
+        "duration": 2.4,
+        "text": "su consideración. Si alguien tuviera"
+      },
+      {
+        "start": 1396.31,
+        "duration": 2.8,
+        "text": "algún comentario."
+      },
+      {
+        "start": 1397.81,
+        "duration": 2.8,
+        "text": "No habiendo comentarios, quien esté por"
+      },
+      {
+        "start": 1399.11,
+        "duration": 3.6,
+        "text": "la afirmativa sírvase manifestarlo"
+      },
+      {
+        "start": 1400.61,
+        "duration": 3.1,
+        "text": "levantando su mano."
+      },
+      {
+        "start": 1402.71,
+        "duration": 2.5,
+        "text": "Podría dar cuenta, por favor."
+      },
+      {
+        "start": 1403.71,
+        "duration": 2.4,
+        "text": "La propuesta queda aprobada por"
+      },
+      {
+        "start": 1405.21,
+        "duration": 2.9,
+        "text": "unanimidad."
+      },
+      {
+        "start": 1406.11,
+        "duration": 3.7,
+        "text": "Gracias. Ahora continuamos con asuntos"
+      },
+      {
+        "start": 1408.11,
+        "duration": 3.2,
+        "text": "generales. Iniciamos por el asunto"
+      },
+      {
+        "start": 1409.81,
+        "duration": 3,
+        "text": "general registrado por la regidora"
+      },
+      {
+        "start": 1411.31,
+        "duration": 4.1,
+        "text": "Vanessa. Adelante, regidora."
+      },
+      {
+        "start": 1412.81,
+        "duration": 4.7,
+        "text": "Gracias. Con su venia, presidenta. En la"
+      },
+      {
+        "start": 1415.41,
+        "duration": 4.9,
+        "text": "sesión pasada vine a explicar paso por"
+      },
+      {
+        "start": 1417.51,
+        "duration": 4.9,
+        "text": "paso cómo se arma un negocio en la feria"
+      },
+      {
+        "start": 1420.31,
+        "duration": 3.6,
+        "text": "y me dijeron que eran supuestos. La"
+      },
+      {
+        "start": 1422.41,
+        "duration": 2.8,
+        "text": "regidora Desiree nos dijo que las"
+      },
+      {
+        "start": 1423.91,
+        "duration": 4.1,
+        "text": "empresas del estudio de mercado"
+      },
+      {
+        "start": 1425.21,
+        "duration": 5.4,
+        "text": "participan mucho y no son ni siquiera"
+      },
+      {
+        "start": 1428.01,
+        "duration": 4.9,
+        "text": "las que quedan. La regidora Luz Graciela"
+      },
+      {
+        "start": 1430.61,
+        "duration": 4.7,
+        "text": "nos pidió no no adelantarnos porque"
+      },
+      {
+        "start": 1432.91,
+        "duration": 5.2,
+        "text": "todavía no se sabía quiénes iban a"
+      },
+      {
+        "start": 1435.31,
+        "duration": 4.8,
+        "text": "participar. Pues ya se sabe. El 4 de"
+      },
+      {
+        "start": 1438.11,
+        "duration": 4.6,
+        "text": "diciembre se abrieron las propuestas."
+      },
+      {
+        "start": 1440.11,
+        "duration": 5.2,
+        "text": "¿Quiénes se presentaron? Las mismas tres"
+      },
+      {
+        "start": 1442.71,
+        "duration": 4.7,
+        "text": "empresas del estudio de mercado. Las"
+      },
+      {
+        "start": 1445.31,
+        "duration": 6.9,
+        "text": "mismas de octubre, las mismas de"
+      },
+      {
+        "start": 1447.41,
+        "duration": 7.5,
+        "text": "noviembre, ni una más. Una constructora."
+      },
+      {
+        "start": 1452.21,
+        "duration": 5.6,
+        "text": "Una empresa cuya socia mayoritaria le"
+      },
+      {
+        "start": 1454.91,
+        "duration": 5,
+        "text": "vende equipo médico a este municipio y"
+      },
+      {
+        "start": 1457.81,
+        "duration": 4,
+        "text": "que cotizó de la mano de una agencia"
+      },
+      {
+        "start": 1459.91,
+        "duration": 4,
+        "text": "cuyo socio es"
+      },
+      {
+        "start": 1461.81,
+        "duration": 4.4,
+        "text": "extrabajador de la feria."
+      },
+      {
+        "start": 1463.91,
+        "duration": 4.8,
+        "text": "Y una persona física, la única que,"
+      },
+      {
+        "start": 1466.21,
+        "duration": 3.9,
+        "text": "según el propio estudio, sí se dedica al"
+      },
+      {
+        "start": 1468.71,
+        "duration": 4,
+        "text": "giro."
+      },
+      {
+        "start": 1470.11,
+        "duration": 4.4,
+        "text": "Regidora Desiree, usted nos dijo que las"
+      },
+      {
+        "start": 1472.71,
+        "duration": 4.2,
+        "text": "empresas que cotizan en el estudio de"
+      },
+      {
+        "start": 1474.51,
+        "duration": 4.8,
+        "text": "mercado muchas veces no son las que"
+      },
+      {
+        "start": 1476.91,
+        "duration": 5.1,
+        "text": "terminan en la licitación."
+      },
+      {
+        "start": 1479.31,
+        "duration": 4.1,
+        "text": "Pues aquí sí. Las tres que cotizaron en"
+      },
+      {
+        "start": 1482.01,
+        "duration": 4.5,
+        "text": "el estudio son las tres que se"
+      },
+      {
+        "start": 1483.41,
+        "duration": 5.5,
+        "text": "presentaron en la licitación."
+      },
+      {
+        "start": 1486.51,
+        "duration": 5.4,
+        "text": "Nos dirán que no está prohibido cotizar"
+      },
+      {
+        "start": 1488.91,
+        "duration": 5.2,
+        "text": "y después concursar. Es cierto, el"
+      },
+      {
+        "start": 1491.91,
+        "duration": 5,
+        "text": "problema es otro. Con esas tres"
+      },
+      {
+        "start": 1494.11,
+        "duration": 5.7,
+        "text": "cotizaciones la feria fijó cuánto está"
+      },
+      {
+        "start": 1496.91,
+        "duration": 5.1,
+        "text": "dispuesta a pagar. Las mismas empresas"
+      },
+      {
+        "start": 1499.81,
+        "duration": 4.3,
+        "text": "que hoy compiten por el contrato le"
+      },
+      {
+        "start": 1502.01,
+        "duration": 3.2,
+        "text": "dijeron a la feria cuánto vale ese"
+      },
+      {
+        "start": 1504.11,
+        "duration": 3.7,
+        "text": "contrato."
+      },
+      {
+        "start": 1505.21,
+        "duration": 5.2,
+        "text": "Y cuando el que pone el precio es el"
+      },
+      {
+        "start": 1507.81,
+        "duration": 5.2,
+        "text": "mismo que lo va a cobrar"
+      },
+      {
+        "start": 1510.41,
+        "duration": 4,
+        "text": "no es un estudio de mercado, es un traje"
+      },
+      {
+        "start": 1513.01,
+        "duration": 3.4,
+        "text": "a la medida."
+      },
+      {
+        "start": 1514.41,
+        "duration": 3.8,
+        "text": "Y aquí viene lo verdaderamente"
+      },
+      {
+        "start": 1516.41,
+        "duration": 3.7,
+        "text": "interesante."
+      },
+      {
+        "start": 1518.21,
+        "duration": 3.7,
+        "text": "En la junta de aclaraciones del 1º de"
+      },
+      {
+        "start": 1520.11,
+        "duration": 3.2,
+        "text": "diciembre las propias empresas"
+      },
+      {
+        "start": 1521.91,
+        "duration": 3.6,
+        "text": "preguntaron"
+      },
+      {
+        "start": 1523.31,
+        "duration": 5.1,
+        "text": "qué iba a poner la feria y la feria"
+      },
+      {
+        "start": 1525.51,
+        "duration": 4.8,
+        "text": "contestó por escrito, uniformes. La"
+      },
+      {
+        "start": 1528.41,
+        "duration": 5.2,
+        "text": "feria proporcionará los uniformes del"
+      },
+      {
+        "start": 1530.31,
+        "duration": 5.6,
+        "text": "personal contratado. Radios, la feria"
+      },
+      {
+        "start": 1533.61,
+        "duration": 4.4,
+        "text": "pone el equipo de radiocomunicación para"
+      },
+      {
+        "start": 1535.91,
+        "duration": 4.7,
+        "text": "el personal de logística, el de"
+      },
+      {
+        "start": 1538.01,
+        "duration": 5.5,
+        "text": "inspección y sus coordinadores."
+      },
+      {
+        "start": 1540.61,
+        "duration": 4.7,
+        "text": "Personal, la feria entrega su base de"
+      },
+      {
+        "start": 1543.51,
+        "duration": 4.8,
+        "text": "datos de quienes han trabajado en"
+      },
+      {
+        "start": 1545.31,
+        "duration": 5,
+        "text": "ediciones pasadas debido a los tiempos"
+      },
+      {
+        "start": 1548.31,
+        "duration": 5.5,
+        "text": "para agilizar el proceso de"
+      },
+      {
+        "start": 1550.31,
+        "duration": 6.6,
+        "text": "contratación. Expedientes, se les daría"
+      },
+      {
+        "start": 1553.81,
+        "duration": 6,
+        "text": "acceso a un drive. Y las órdenes, el"
+      },
+      {
+        "start": 1556.91,
+        "duration": 5.7,
+        "text": "personal deberá estar supervisado dentro"
+      },
+      {
+        "start": 1559.81,
+        "duration": 5.7,
+        "text": "de su horario laboral por la feria."
+      },
+      {
+        "start": 1562.61,
+        "duration": 5.9,
+        "text": "Entonces pregunto, si la feria pone la"
+      },
+      {
+        "start": 1565.51,
+        "duration": 6.5,
+        "text": "gente, los expedientes, los uniformes y"
+      },
+      {
+        "start": 1568.51,
+        "duration": 6.7,
+        "text": "los radios y además de las órdenes, ¿qué"
+      },
+      {
+        "start": 1572.01,
+        "duration": 5.6,
+        "text": "servicio especializado está contratando?"
+      },
+      {
+        "start": 1575.21,
+        "duration": 5.3,
+        "text": "Porque en esa misma acta la feria"
+      },
+      {
+        "start": 1577.61,
+        "duration": 5.7,
+        "text": "escribió que se trata de una prestación"
+      },
+      {
+        "start": 1580.51,
+        "duration": 5.4,
+        "text": "de servicios especializados, no de"
+      },
+      {
+        "start": 1583.31,
+        "duration": 4.7,
+        "text": "personal como tal."
+      },
+      {
+        "start": 1585.91,
+        "duration": 4.7,
+        "text": "Qué extraordinaria definición de"
+      },
+      {
+        "start": 1588.01,
+        "duration": 5,
+        "text": "servicio especializado. La gente a"
+      },
+      {
+        "start": 1590.61,
+        "duration": 5.3,
+        "text": "reclutar la pone la feria, los"
+      },
+      {
+        "start": 1593.01,
+        "duration": 5.6,
+        "text": "expedientes son de la feria, el uniforme"
+      },
+      {
+        "start": 1595.91,
+        "duration": 5.3,
+        "text": "es de la feria, las órdenes son de la"
+      },
+      {
+        "start": 1598.61,
+        "duration": 5.3,
+        "text": "feria. Lo único que no es de la feria,"
+      },
+      {
+        "start": 1601.21,
+        "duration": 6,
+        "text": "¿qué creen que es? La factura."
+      },
+      {
+        "start": 1603.91,
+        "duration": 6.5,
+        "text": "Eso tiene nombre y no es logística, se"
+      },
+      {
+        "start": 1607.21,
+        "duration": 6.8,
+        "text": "llama corrupción y subcontratación, que"
+      },
+      {
+        "start": 1610.41,
+        "duration": 4.9,
+        "text": "por cierto una es delito y la otra está"
+      },
+      {
+        "start": 1614.01,
+        "duration": 2.6,
+        "text": "prohibida por la Ley Federal del"
+      },
+      {
+        "start": 1615.31,
+        "duration": 5,
+        "text": "Trabajo."
+      },
+      {
+        "start": 1616.61,
+        "duration": 6.2,
+        "text": "Y una pregunta más, ¿con qué fundamento"
+      },
+      {
+        "start": 1620.31,
+        "duration": 5.5,
+        "text": "y con qué consentimiento va a compartir"
+      },
+      {
+        "start": 1622.81,
+        "duration": 5.8,
+        "text": "la feria por un drive los expedientes de"
+      },
+      {
+        "start": 1625.81,
+        "duration": 5.1,
+        "text": "cientos de personas con una empresa"
+      },
+      {
+        "start": 1628.61,
+        "duration": 4.5,
+        "text": "privada?"
+      },
+      {
+        "start": 1630.91,
+        "duration": 4.7,
+        "text": "Ahora vamos a los sucesos del 7 de"
+      },
+      {
+        "start": 1633.11,
+        "duration": 4.6,
+        "text": "diciembre, la licitación se declaró"
+      },
+      {
+        "start": 1635.61,
+        "duration": 5.9,
+        "text": "desierta. ¿Por qué?"
+      },
+      {
+        "start": 1637.71,
+        "duration": 5.5,
+        "text": "Porque a una fianza le faltaron 1273"
+      },
+      {
+        "start": 1641.51,
+        "duration": 4.4,
+        "text": "pesos."
+      },
+      {
+        "start": 1643.21,
+        "duration": 5.3,
+        "text": "¿Y qué sobre se abrió primero? El de la"
+      },
+      {
+        "start": 1645.91,
+        "duration": 5.8,
+        "text": "única participante que al parecer es la"
+      },
+      {
+        "start": 1648.51,
+        "duration": 5.5,
+        "text": "que se dedica al giro. Su precio ya lo"
+      },
+      {
+        "start": 1651.71,
+        "duration": 5.2,
+        "text": "conoce todo el mundo, los sobres de la"
+      },
+      {
+        "start": 1654.01,
+        "duration": 7,
+        "text": "constructora y de la vendedora equipo"
+      },
+      {
+        "start": 1656.91,
+        "duration": 6.9,
+        "text": "médico siguen cerrados. Ahora viene la"
+      },
+      {
+        "start": 1661.01,
+        "duration": 4.8,
+        "text": "segunda convocatoria exprés en la que la"
+      },
+      {
+        "start": 1663.81,
+        "duration": 5.7,
+        "text": "constructora y la vendedora de equipo"
+      },
+      {
+        "start": 1665.81,
+        "duration": 5.9,
+        "text": "médico ya llevan ventaja. Y claro, si"
+      },
+      {
+        "start": 1669.51,
+        "duration": 5,
+        "text": "vuelve a quedar desierta las bases"
+      },
+      {
+        "start": 1671.71,
+        "duration": 5.2,
+        "text": "permiten adjudicar directo."
+      },
+      {
+        "start": 1674.51,
+        "duration": 4.2,
+        "text": "Por cierto, en esa sesión me pidieron a"
+      },
+      {
+        "start": 1676.91,
+        "duration": 4.4,
+        "text": "mí dar nombres de otras empresas para"
+      },
+      {
+        "start": 1678.71,
+        "duration": 5.6,
+        "text": "que participen. Con todo respeto, buscar"
+      },
+      {
+        "start": 1681.31,
+        "duration": 5,
+        "text": "proveedores es trabajo de la feria, no,"
+      },
+      {
+        "start": 1684.31,
+        "duration": 4.2,
+        "text": "perdón, con un estudio de mercado bien"
+      },
+      {
+        "start": 1686.31,
+        "duration": 4.8,
+        "text": "hecho, no de una regidora."
+      },
+      {
+        "start": 1688.51,
+        "duration": 4.2,
+        "text": "Que quede claro, no estamos en contra de"
+      },
+      {
+        "start": 1691.11,
+        "duration": 3.8,
+        "text": "que la feria tenga el personal que"
+      },
+      {
+        "start": 1692.71,
+        "duration": 5.2,
+        "text": "necesita para atender a las familias."
+      },
+      {
+        "start": 1694.91,
+        "duration": 4.6,
+        "text": "Estamos en contra de que se simule una"
+      },
+      {
+        "start": 1697.91,
+        "duration": 4.4,
+        "text": "licitación para pagarle a un"
+      },
+      {
+        "start": 1699.51,
+        "duration": 5.3,
+        "text": "intermediario por gente que la propia"
+      },
+      {
+        "start": 1702.31,
+        "duration": 5.3,
+        "text": "feria recluta, viste,"
+      },
+      {
+        "start": 1704.81,
+        "duration": 4.3,
+        "text": "equipa y dirige."
+      },
+      {
+        "start": 1707.61,
+        "duration": 3.5,
+        "text": "La regidora Desiree me invitó a"
+      },
+      {
+        "start": 1709.11,
+        "duration": 4.6,
+        "text": "denunciar. Continuamos integrando la"
+      },
+      {
+        "start": 1711.11,
+        "duration": 6.4,
+        "text": "información y hoy le sumamos el acta de"
+      },
+      {
+        "start": 1713.71,
+        "duration": 6.3,
+        "text": "declaraciones que la propia feria firmó."
+      },
+      {
+        "start": 1717.51,
+        "duration": 5.4,
+        "text": "Compañeras, compañeros, esto no es un"
+      },
+      {
+        "start": 1720.01,
+        "duration": 5.6,
+        "text": "descuido ni error de una persona, es la"
+      },
+      {
+        "start": 1722.91,
+        "duration": 5.6,
+        "text": "forma en el que el PAN ha gobernado"
+      },
+      {
+        "start": 1725.61,
+        "duration": 5.2,
+        "text": "durante años. Estudios de mercado y"
+      },
+      {
+        "start": 1728.51,
+        "duration": 5.4,
+        "text": "licitaciones a modo, recordemos las"
+      },
+      {
+        "start": 1730.81,
+        "duration": 4.9,
+        "text": "empresas fachada. Mientras tanto, a las"
+      },
+      {
+        "start": 1733.91,
+        "duration": 4.9,
+        "text": "familias de León les quitan los días"
+      },
+      {
+        "start": 1735.71,
+        "duration": 5.2,
+        "text": "gratis y les querían subir la entrada."
+      },
+      {
+        "start": 1738.81,
+        "duration": 4.3,
+        "text": "Para la gente no hay dinero, para el"
+      },
+      {
+        "start": 1740.91,
+        "duration": 4.8,
+        "text": "negocio de unos cuantos siempre."
+      },
+      {
+        "start": 1743.11,
+        "duration": 4.9,
+        "text": "Por eso, presidenta, le pido una sola"
+      },
+      {
+        "start": 1745.71,
+        "duration": 4.7,
+        "text": "cosa, que la Contraloría revise el"
+      },
+      {
+        "start": 1748.01,
+        "duration": 4.8,
+        "text": "procedimiento completo antes del fallo"
+      },
+      {
+        "start": 1750.41,
+        "duration": 5.7,
+        "text": "del 14 de diciembre. Si todo está en"
+      },
+      {
+        "start": 1752.81,
+        "duration": 5.2,
+        "text": "orden, no tiene nada que temer."
+      },
+      {
+        "start": 1756.11,
+        "duration": 4.4,
+        "text": "Le llama licitación,"
+      },
+      {
+        "start": 1758.01,
+        "duration": 5.4,
+        "text": "pero cuando la gente, el uniforme, el"
+      },
+      {
+        "start": 1760.51,
+        "duration": 6.2,
+        "text": "radio y las órdenes los pone la feria,"
+      },
+      {
+        "start": 1763.41,
+        "duration": 6,
+        "text": "eso no es licitación, es una simulación"
+      },
+      {
+        "start": 1766.71,
+        "duration": 6.6,
+        "text": "con factura en la que alguien se va a"
+      },
+      {
+        "start": 1769.41,
+        "duration": 4.8,
+        "text": "llevar muy buena lana. Es cuanto."
+      },
+      {
+        "start": 1773.31,
+        "duration": 3.7,
+        "text": "Adelante, regidora."
+      },
+      {
+        "start": 1774.21,
+        "duration": 4.9,
+        "text": "Presidenta, gracias. Yo quiero nada más"
+      },
+      {
+        "start": 1777.01,
+        "duration": 4.9,
+        "text": "aclarar, bueno, primero sí te lo dije y"
+      },
+      {
+        "start": 1779.11,
+        "duration": 4.3,
+        "text": "sí, igual. La verdad es que si hay algo"
+      },
+      {
+        "start": 1781.91,
+        "duration": 2.7,
+        "text": "raro, pues que se que se haga la"
+      },
+      {
+        "start": 1783.41,
+        "duration": 2.4,
+        "text": "denuncia, ¿no? Digo, todavía está en un"
+      },
+      {
+        "start": 1784.61,
+        "duration": 4.3,
+        "text": "proceso,"
+      },
+      {
+        "start": 1785.81,
+        "duration": 5.3,
+        "text": "pero bueno. Y en cuestión del porqué la"
+      },
+      {
+        "start": 1788.91,
+        "duration": 4.1,
+        "text": "feria da los uniformes, los radios,"
+      },
+      {
+        "start": 1791.11,
+        "duration": 4.6,
+        "text": "etc., etc., quiero quiero hacer también"
+      },
+      {
+        "start": 1793.01,
+        "duration": 5.6,
+        "text": "una aclaración del porqué"
+      },
+      {
+        "start": 1795.71,
+        "duration": 4.7,
+        "text": "la feria tuvo que, digamos,"
+      },
+      {
+        "start": 1798.61,
+        "duration": 3.2,
+        "text": "mandar a contratar un tercero para el"
+      },
+      {
+        "start": 1800.41,
+        "duration": 4.2,
+        "text": "tema de la logística. Y te voy a decir"
+      },
+      {
+        "start": 1801.81,
+        "duration": 5.1,
+        "text": "algo, en el 2026 el presupuesto"
+      },
+      {
+        "start": 1804.61,
+        "duration": 6.3,
+        "text": "autorizado para el capítulo 1000"
+      },
+      {
+        "start": 1806.91,
+        "duration": 6.2,
+        "text": "ascendió a 62,612,525"
+      },
+      {
+        "start": 1810.91,
+        "duration": 3.6,
+        "text": "pesos. Y, de conformidad con las"
+      },
+      {
+        "start": 1813.11,
+        "duration": 3.5,
+        "text": "disposiciones establecidas en el"
+      },
+      {
+        "start": 1814.51,
+        "duration": 4,
+        "text": "artículo 10 de la Ley de Disciplina"
+      },
+      {
+        "start": 1816.61,
+        "duration": 4,
+        "text": "Financiera de las Entidades Federativas"
+      },
+      {
+        "start": 1818.51,
+        "duration": 3.6,
+        "text": "y de los Municipios, así de largo, el"
+      },
+      {
+        "start": 1820.61,
+        "duration": 6.4,
+        "text": "límite de crecimiento autorizado para el"
+      },
+      {
+        "start": 1822.11,
+        "duration": 4.9,
+        "text": "ejercicio del 2027 asciende a 66,424,062"
+      },
+      {
+        "start": 1828.01,
+        "duration": 5.3,
+        "text": "punto 46 centavos, lo que representa un"
+      },
+      {
+        "start": 1830.01,
+        "duration": 5.8,
+        "text": "incremento máximo de 3,811,000"
+      },
+      {
+        "start": 1833.31,
+        "duration": 4.3,
+        "text": "respecto del presupuesto autorizado del"
+      },
+      {
+        "start": 1835.81,
+        "duration": 4.3,
+        "text": "ejercicio anterior, que es más o menos"
+      },
+      {
+        "start": 1837.61,
+        "duration": 3.9,
+        "text": "del 6%. Sin embargo, pues las"
+      },
+      {
+        "start": 1840.11,
+        "duration": 4,
+        "text": "necesidades de gasto fueron mayores"
+      },
+      {
+        "start": 1841.51,
+        "duration": 4.2,
+        "text": "porque este año, por el aumento al"
+      },
+      {
+        "start": 1844.11,
+        "duration": 3.4,
+        "text": "salario mínimo que se acaba de dar ayer,"
+      },
+      {
+        "start": 1845.71,
+        "duration": 4,
+        "text": "más todo lo que"
+      },
+      {
+        "start": 1847.51,
+        "duration": 4.7,
+        "text": "corresponde para los gastos que tiene"
+      },
+      {
+        "start": 1849.71,
+        "duration": 4.7,
+        "text": "proyectados la feria, pues"
+      },
+      {
+        "start": 1852.21,
+        "duration": 4.6,
+        "text": "definitivamente no nos permite a"
+      },
+      {
+        "start": 1854.41,
+        "duration": 4.5,
+        "text": "nosotros podernos"
+      },
+      {
+        "start": 1856.81,
+        "duration": 3.8,
+        "text": "estar en la misma línea de lo permitido"
+      },
+      {
+        "start": 1858.91,
+        "duration": 4.3,
+        "text": "por esta Ley de Disciplina Financiera y"
+      },
+      {
+        "start": 1860.61,
+        "duration": 5.7,
+        "text": "entonces ahora nos pasamos por más o"
+      },
+      {
+        "start": 1863.21,
+        "duration": 5.2,
+        "text": "menos 120,000"
+      },
+      {
+        "start": 1866.31,
+        "duration": 6.2,
+        "text": "adicionales, más o menos; y"
+      },
+      {
+        "start": 1868.41,
+        "duration": 6.7,
+        "text": "definitivamente aquí este impacto de"
+      },
+      {
+        "start": 1872.51,
+        "duration": 6,
+        "text": "este ajuste para el personal de de"
+      },
+      {
+        "start": 1875.11,
+        "duration": 4.9,
+        "text": "planta, que son 138 actualmente,"
+      },
+      {
+        "start": 1878.51,
+        "duration": 3.2,
+        "text": "este se va a estimar de más o menos"
+      },
+      {
+        "start": 1880.01,
+        "duration": 3.9,
+        "text": "2,700,000."
+      },
+      {
+        "start": 1881.71,
+        "duration": 4.4,
+        "text": "Entonces todo se va sumando, ¿no? Y como"
+      },
+      {
+        "start": 1883.91,
+        "duration": 3.7,
+        "text": "este límite lo pone una ley, ¿no? Que no"
+      },
+      {
+        "start": 1886.11,
+        "duration": 4.9,
+        "text": "podemos brincárnosla porque entonces ahí"
+      },
+      {
+        "start": 1887.61,
+        "duration": 5.6,
+        "text": "sí estaríamos cayendo en algo peor y más"
+      },
+      {
+        "start": 1891.01,
+        "duration": 5.2,
+        "text": "dos plazas que se están también"
+      },
+      {
+        "start": 1893.21,
+        "duration": 5.8,
+        "text": "incorporando, ¿no? Que más o menos son"
+      },
+      {
+        "start": 1896.21,
+        "duration": 4.9,
+        "text": "1,500,000 para cubrir también"
+      },
+      {
+        "start": 1899.01,
+        "duration": 4.1,
+        "text": "jubilaciones, liquidaciones y demás"
+      },
+      {
+        "start": 1901.11,
+        "duration": 4.1,
+        "text": "obligaciones laborales que tiene la"
+      },
+      {
+        "start": 1903.11,
+        "duration": 4.2,
+        "text": "feria, pues esto le suma más o menos"
+      },
+      {
+        "start": 1905.21,
+        "duration": 3.3,
+        "text": "9,000,000 de pesos."
+      },
+      {
+        "start": 1907.31,
+        "duration": 2.5,
+        "text": "Entonces imagínate todo lo que nos"
+      },
+      {
+        "start": 1908.51,
+        "duration": 4,
+        "text": "estamos pasando, tenemos un límite de"
+      },
+      {
+        "start": 1909.81,
+        "duration": 5.2,
+        "text": "6,000,000"
+      },
+      {
+        "start": 1912.51,
+        "duration": 4.9,
+        "text": "y tantos, ¿no? Que le dije y: estamos"
+      },
+      {
+        "start": 1915.01,
+        "duration": 4.1,
+        "text": "por encima de los nueve para el ajuste"
+      },
+      {
+        "start": 1917.41,
+        "duration": 3.5,
+        "text": "salarial, todo lo que tenemos que hacer"
+      },
+      {
+        "start": 1919.11,
+        "duration": 3.4,
+        "text": "de las plazas nuevas, de las actuales,"
+      },
+      {
+        "start": 1920.91,
+        "duration": 3.6,
+        "text": "más el crecimiento y todo,"
+      },
+      {
+        "start": 1922.51,
+        "duration": 4,
+        "text": "definitivamente no nos permite que"
+      },
+      {
+        "start": 1924.51,
+        "duration": 4,
+        "text": "nosotros podamos hacerlo y, por eso,"
+      },
+      {
+        "start": 1926.51,
+        "duration": 4.1,
+        "text": "para poder garantizar estas condiciones"
+      },
+      {
+        "start": 1928.51,
+        "duration": 5.4,
+        "text": "de logística dentro de la feria, pues"
+      },
+      {
+        "start": 1930.61,
+        "duration": 6,
+        "text": "tuvimos que hacer esta esta licitación"
+      },
+      {
+        "start": 1933.91,
+        "duration": 4.5,
+        "text": "como tal, ¿no? Que se que sale, ¿no? Que"
+      },
+      {
+        "start": 1936.61,
+        "duration": 4.3,
+        "text": "que obviamente lo dije también la vez"
+      },
+      {
+        "start": 1938.41,
+        "duration": 3.7,
+        "text": "pasada hay muy pocas empresas que se"
+      },
+      {
+        "start": 1940.91,
+        "duration": 3.2,
+        "text": "dedican a esto porque realmente la"
+      },
+      {
+        "start": 1942.11,
+        "duration": 3.7,
+        "text": "ganancia es muy poca."
+      },
+      {
+        "start": 1944.11,
+        "duration": 3.2,
+        "text": "Definitivamente ¿por qué se prestó lo de"
+      },
+      {
+        "start": 1945.81,
+        "duration": 4.6,
+        "text": "las plazas salariales? Es porque es la"
+      },
+      {
+        "start": 1947.31,
+        "duration": 4.5,
+        "text": "primera vez que lo hacemos porque como"
+      },
+      {
+        "start": 1950.41,
+        "duration": 4.7,
+        "text": "nosotros no podemos hacerlo tenemos que"
+      },
+      {
+        "start": 1951.81,
+        "duration": 5,
+        "text": "hacer por capítulo 3000. Entonces"
+      },
+      {
+        "start": 1955.11,
+        "duration": 4,
+        "text": "lamentablemente"
+      },
+      {
+        "start": 1956.81,
+        "duration": 4.3,
+        "text": "pues esta ley de disciplina financiera"
+      },
+      {
+        "start": 1959.11,
+        "duration": 3.8,
+        "text": "que cuida los recursos de los estados y"
+      },
+      {
+        "start": 1961.11,
+        "duration": 3,
+        "text": "de los municipios, pues tiene que"
+      },
+      {
+        "start": 1962.91,
+        "duration": 3.2,
+        "text": "llevarse al pie de la letra, ¿no?"
+      },
+      {
+        "start": 1964.11,
+        "duration": 4.4,
+        "text": "Entonces, pues bueno, nada más para"
+      },
+      {
+        "start": 1966.11,
+        "duration": 4.2,
+        "text": "aclarar esa parte del por qué estamos"
+      },
+      {
+        "start": 1968.51,
+        "duration": 5.5,
+        "text": "llevando la la logística de manera"
+      },
+      {
+        "start": 1970.31,
+        "duration": 5.3,
+        "text": "externa, ¿no? Y por qué ya contamos con"
+      },
+      {
+        "start": 1974.01,
+        "duration": 3.2,
+        "text": "esos uniformes, por qué ya contamos con"
+      },
+      {
+        "start": 1975.61,
+        "duration": 3.9,
+        "text": "esos radios, porque pues los teníamos,"
+      },
+      {
+        "start": 1977.21,
+        "duration": 4.1,
+        "text": "porque nosotros lo hacíamos, pero pues"
+      },
+      {
+        "start": 1979.51,
+        "duration": 4.4,
+        "text": "ahora ya no nos lo permite la ley."
+      },
+      {
+        "start": 1981.31,
+        "duration": 4.4,
+        "text": "Entonces, es lo que tenía que decir en"
+      },
+      {
+        "start": 1983.91,
+        "duration": 3,
+        "text": "cuestión de de este tema. Muchas"
+      },
+      {
+        "start": 1985.71,
+        "duration": 3.9,
+        "text": "gracias, es cuanto, presidenta."
+      },
+      {
+        "start": 1986.91,
+        "duration": 5.2,
+        "text": "Gracias. Adelante, regidora."
+      },
+      {
+        "start": 1989.61,
+        "duration": 4.9,
+        "text": "Gracias. Bueno, yo creo que todo tiene"
+      },
+      {
+        "start": 1992.11,
+        "duration": 4.2,
+        "text": "que ver con una mala administración de"
+      },
+      {
+        "start": 1994.51,
+        "duration": 5,
+        "text": "la feria. Les voy a decir por qué."
+      },
+      {
+        "start": 1996.31,
+        "duration": 4.8,
+        "text": "Porque efectivamente se le señaló desde"
+      },
+      {
+        "start": 1999.51,
+        "duration": 4.4,
+        "text": "el inicio de estas licitaciones que"
+      },
+      {
+        "start": 2001.11,
+        "duration": 4.7,
+        "text": "podían contratar el capítulo 3000, pero"
+      },
+      {
+        "start": 2003.91,
+        "duration": 5.2,
+        "text": "es que, híjole, qué bárbaros, todo lo"
+      },
+      {
+        "start": 2005.81,
+        "duration": 5.3,
+        "text": "dejan al último tiempo. Todo se va a al"
+      },
+      {
+        "start": 2009.11,
+        "duration": 5.4,
+        "text": "último, dice ya no nos da tiempo, ya no"
+      },
+      {
+        "start": 2011.11,
+        "duration": 5.4,
+        "text": "nos da tiempo y por eso eh tuvimos que"
+      },
+      {
+        "start": 2014.51,
+        "duration": 4.2,
+        "text": "licitar. Y aquí"
+      },
+      {
+        "start": 2016.51,
+        "duration": 4.6,
+        "text": "pues el tema de la licitación ahí está."
+      },
+      {
+        "start": 2018.71,
+        "duration": 5.6,
+        "text": "Nosotros no estamos diciendo que no haya"
+      },
+      {
+        "start": 2021.11,
+        "duration": 5.8,
+        "text": "licitación. El tema es que es una"
+      },
+      {
+        "start": 2024.31,
+        "duration": 5.5,
+        "text": "simulación, presidenta, porque al final"
+      },
+      {
+        "start": 2026.91,
+        "duration": 5.1,
+        "text": "del día la feria va a poner todo, va a"
+      },
+      {
+        "start": 2029.81,
+        "duration": 4.9,
+        "text": "poner absolutamente todo, hasta los"
+      },
+      {
+        "start": 2032.01,
+        "duration": 4.8,
+        "text": "empleados. Está violando también la Ley"
+      },
+      {
+        "start": 2034.71,
+        "duration": 4.8,
+        "text": "de Protección de Datos Personales,"
+      },
+      {
+        "start": 2036.81,
+        "duration": 4.8,
+        "text": "porque en la misma acta dice"
+      },
+      {
+        "start": 2039.51,
+        "duration": 3.7,
+        "text": "que pues les va a dar el drive, que les"
+      },
+      {
+        "start": 2041.61,
+        "duration": 3.8,
+        "text": "va a dar los datos, les va a poner todo"
+      },
+      {
+        "start": 2043.21,
+        "duration": 4,
+        "text": "y aparte todo lo va a ordenar la feria."
+      },
+      {
+        "start": 2045.41,
+        "duration": 4.6,
+        "text": "Ese es el problema, que se presta a"
+      },
+      {
+        "start": 2047.21,
+        "duration": 5.3,
+        "text": "simulaciones. Es lo que nosotros estamos"
+      },
+      {
+        "start": 2050.01,
+        "duration": 6.4,
+        "text": "observando y no nada más esto nos da la"
+      },
+      {
+        "start": 2052.51,
+        "duration": 5.9,
+        "text": "razón. Desde el origen de cómo se hace"
+      },
+      {
+        "start": 2056.41,
+        "duration": 4.5,
+        "text": "el estudio de mercado, en donde ya lo"
+      },
+      {
+        "start": 2058.41,
+        "duration": 5.1,
+        "text": "repetí, una constructora es la que"
+      },
+      {
+        "start": 2060.91,
+        "duration": 5.6,
+        "text": "presenta su estudio de mercado y otra"
+      },
+      {
+        "start": 2063.51,
+        "duration": 5.9,
+        "text": "empresa que está relacionada con un ex"
+      },
+      {
+        "start": 2066.51,
+        "duration": 6.3,
+        "text": "colaborador, eh, de la feria, en donde"
+      },
+      {
+        "start": 2069.41,
+        "duration": 6.1,
+        "text": "también la social le vende equipo médico"
+      },
+      {
+        "start": 2072.81,
+        "duration": 4.3,
+        "text": "aquí al municipio... pues, ¿de qué"
+      },
+      {
+        "start": 2075.51,
+        "duration": 3.1,
+        "text": "estamos hablando? Por eso es que lo"
+      },
+      {
+        "start": 2077.11,
+        "duration": 5.6,
+        "text": "venimos a denunciar y es lo que yo le"
+      },
+      {
+        "start": 2078.61,
+        "duration": 6.4,
+        "text": "pido, Presidenta, que se analice todo el"
+      },
+      {
+        "start": 2082.71,
+        "duration": 4.8,
+        "text": "antes del 14 de diciembre, pero le voy a"
+      },
+      {
+        "start": 2085.01,
+        "duration": 5.5,
+        "text": "pedir también que sea alguien de"
+      },
+      {
+        "start": 2087.51,
+        "duration": 5.3,
+        "text": "Contraloría que no tenga ni lazos"
+      },
+      {
+        "start": 2090.51,
+        "duration": 4.1,
+        "text": "panistas, que no no tenga lazos"
+      },
+      {
+        "start": 2092.81,
+        "duration": 3.6,
+        "text": "familiares, que verdaderamente lo haga"
+      },
+      {
+        "start": 2094.61,
+        "duration": 3.7,
+        "text": "objetivamente, porque mire, me he"
+      },
+      {
+        "start": 2096.41,
+        "duration": 5.2,
+        "text": "llevado con tantas sorpresas en ese"
+      },
+      {
+        "start": 2098.31,
+        "duration": 5.8,
+        "text": "subcomité en donde pues no me gustaría"
+      },
+      {
+        "start": 2101.61,
+        "duration": 5.1,
+        "text": "que la misma persona que está ahí yendo"
+      },
+      {
+        "start": 2104.11,
+        "duration": 4.2,
+        "text": "a avalar eh y a representar a la"
+      },
+      {
+        "start": 2106.71,
+        "duration": 3.1,
+        "text": "Contraloría Municipal pues sea la que"
+      },
+      {
+        "start": 2108.31,
+        "duration": 3.6,
+        "text": "valore el procedimiento, porque ahí no"
+      },
+      {
+        "start": 2109.81,
+        "duration": 4.6,
+        "text": "les está diciendo nada, todos les están"
+      },
+      {
+        "start": 2111.91,
+        "duration": 4.5,
+        "text": "dando palomita y es por eso que lo que"
+      },
+      {
+        "start": 2114.41,
+        "duration": 4.1,
+        "text": "le pido. Las denuncias las haremos,"
+      },
+      {
+        "start": 2116.41,
+        "duration": 4.6,
+        "text": "regidora, pero sin embargo, pues que"
+      },
+      {
+        "start": 2118.51,
+        "duration": 4.7,
+        "text": "todo el procedimiento se lleve conforme"
+      },
+      {
+        "start": 2121.01,
+        "duration": 5.5,
+        "text": "a derecho y que lo analicen desde"
+      },
+      {
+        "start": 2123.21,
+        "duration": 6.3,
+        "text": "ahorita, porque cada vez nos encontramos"
+      },
+      {
+        "start": 2126.51,
+        "duration": 5.6,
+        "text": "con más pruebas de esta simulación. La"
+      },
+      {
+        "start": 2129.51,
+        "duration": 6,
+        "text": "propia acta de preguntas y respuestas"
+      },
+      {
+        "start": 2132.11,
+        "duration": 5.1,
+        "text": "dice que les ponen todo violentando los"
+      },
+      {
+        "start": 2135.51,
+        "duration": 4.2,
+        "text": "derechos que están en las leyes, la Ley"
+      },
+      {
+        "start": 2137.21,
+        "duration": 5,
+        "text": "Federal del Trabajo y también este tema"
+      },
+      {
+        "start": 2139.71,
+        "duration": 4.5,
+        "text": "de de prestarse a la simulación. Está"
+      },
+      {
+        "start": 2142.21,
+        "duration": 4.7,
+        "text": "está tremendo eh presidenta, por eso es"
+      },
+      {
+        "start": 2144.21,
+        "duration": 4.4,
+        "text": "lo que le pido que lo revisen, pero por"
+      },
+      {
+        "start": 2146.91,
+        "duration": 3.9,
+        "text": "favor, a alguien de la Contraloría que"
+      },
+      {
+        "start": 2148.61,
+        "duration": 4.7,
+        "text": "sea objetivo, que le sepa y que no"
+      },
+      {
+        "start": 2150.81,
+        "duration": 4.3,
+        "text": "traiga intereses personales allí en en"
+      },
+      {
+        "start": 2153.31,
+        "duration": 3.6,
+        "text": "la feria, por favor, es lo que le pido."
+      },
+      {
+        "start": 2155.11,
+        "duration": 3.5,
+        "text": "Gracias. Bueno, como ya quedó claro, es"
+      },
+      {
+        "start": 2156.91,
+        "duration": 3.2,
+        "text": "un proceso que está"
+      },
+      {
+        "start": 2158.61,
+        "duration": 2.9,
+        "text": "en trámite que; hoy todavía no hay ni"
+      },
+      {
+        "start": 2160.11,
+        "duration": 3.4,
+        "text": "siquiera una adjudicación. Entonces, con"
+      },
+      {
+        "start": 2161.51,
+        "duration": 3.7,
+        "text": "mucho gusto remitimos; le pido que se"
+      },
+      {
+        "start": 2163.51,
+        "duration": 3.9,
+        "text": "remita a la Contraloría para que se"
+      },
+      {
+        "start": 2165.21,
+        "duration": 4.4,
+        "text": "revise de manera puntual el proceso, que"
+      },
+      {
+        "start": 2167.41,
+        "duration": 4.6,
+        "text": "sea transparente y, sobre todo, que"
+      },
+      {
+        "start": 2169.61,
+        "duration": 3.9,
+        "text": "revisar el tema de apego a derecho sin"
+      },
+      {
+        "start": 2172.01,
+        "duration": 5.3,
+        "text": "ningún problema."
+      },
+      {
+        "start": 2173.51,
+        "duration": 5.4,
+        "text": "Gracias. Adelante eh regidor."
+      },
+      {
+        "start": 2177.31,
+        "duration": 2.9,
+        "text": "Muchas gracias, alcaldesa, compañeros y"
+      },
+      {
+        "start": 2178.91,
+        "duration": 4.4,
+        "text": "compañeras."
+      },
+      {
+        "start": 2180.21,
+        "duration": 4.8,
+        "text": "Como bien sabemos, en días anteriores se"
+      },
+      {
+        "start": 2183.31,
+        "duration": 3.6,
+        "text": "propuso un aumento al salario mínimo."
+      },
+      {
+        "start": 2185.01,
+        "duration": 3.6,
+        "text": "Ayer se autorizó"
+      },
+      {
+        "start": 2186.91,
+        "duration": 4.7,
+        "text": "el 10.5%"
+      },
+      {
+        "start": 2188.61,
+        "duration": 5.5,
+        "text": "al salario mínimo y también entra en"
+      },
+      {
+        "start": 2191.61,
+        "duration": 4.6,
+        "text": "función, a partir de enero, la jornada"
+      },
+      {
+        "start": 2194.11,
+        "duration": 3.9,
+        "text": "laboral de 46 horas,"
+      },
+      {
+        "start": 2196.21,
+        "duration": 4.8,
+        "text": "lo cual considero que es muy justo y que"
+      },
+      {
+        "start": 2198.01,
+        "duration": 6.2,
+        "text": "es muy oportuno para nivelar el nivel de"
+      },
+      {
+        "start": 2201.01,
+        "duration": 6,
+        "text": "salarios y y y situaciones actuales."
+      },
+      {
+        "start": 2204.22,
+        "duration": 5.2,
+        "text": "Pero también veamos la parte de las"
+      },
+      {
+        "start": 2207.02,
+        "duration": 3.6,
+        "text": "empresas pequeñas, micro y medianas"
+      },
+      {
+        "start": 2209.42,
+        "duration": 2.9,
+        "text": "empresas,"
+      },
+      {
+        "start": 2210.61,
+        "duration": 4.4,
+        "text": "que tienen una cantidad importante de"
+      },
+      {
+        "start": 2212.32,
+        "duration": 4.5,
+        "text": "colaboradores con nivel de salarios"
+      },
+      {
+        "start": 2215.02,
+        "duration": 5.1,
+        "text": "digamos bajos"
+      },
+      {
+        "start": 2216.82,
+        "duration": 5,
+        "text": "y es por el tema de competitividad de de"
+      },
+      {
+        "start": 2220.11,
+        "duration": 4.1,
+        "text": "globalización de lo que existe en el"
+      },
+      {
+        "start": 2221.82,
+        "duration": 4.5,
+        "text": "mundo. El precio de venta se fija a"
+      },
+      {
+        "start": 2224.22,
+        "duration": 4.3,
+        "text": "través de oferta y demanda"
+      },
+      {
+        "start": 2226.32,
+        "duration": 4.3,
+        "text": "y muchas veces para poder vender hay que"
+      },
+      {
+        "start": 2228.52,
+        "duration": 3.4,
+        "text": "competir por precio. Esto se ha prestado"
+      },
+      {
+        "start": 2230.61,
+        "duration": 2.6,
+        "text": "a informalidad, a muchas otras"
+      },
+      {
+        "start": 2231.92,
+        "duration": 2.9,
+        "text": "situaciones"
+      },
+      {
+        "start": 2233.22,
+        "duration": 3.7,
+        "text": "en lo cual no estamos procurando ni"
+      },
+      {
+        "start": 2234.82,
+        "duration": 4,
+        "text": "queremos defender. Lo que yo sí le pido"
+      },
+      {
+        "start": 2236.92,
+        "duration": 3.5,
+        "text": "a este cabildo es que seamos muy"
+      },
+      {
+        "start": 2238.82,
+        "duration": 4.1,
+        "text": "conscientes que desde la Comisión de"
+      },
+      {
+        "start": 2240.42,
+        "duration": 5.1,
+        "text": "Economía, desde la Comisión de"
+      },
+      {
+        "start": 2242.92,
+        "duration": 4.2,
+        "text": "Educación, de Juventudes y de todo lo"
+      },
+      {
+        "start": 2245.52,
+        "duration": 4.3,
+        "text": "que tenemos que hacer,"
+      },
+      {
+        "start": 2247.11,
+        "duration": 5.9,
+        "text": "tengamos mucha atención en la formación,"
+      },
+      {
+        "start": 2249.82,
+        "duration": 5.4,
+        "text": "capacitación y apoyo a las pequeñas y"
+      },
+      {
+        "start": 2253.02,
+        "duration": 4.8,
+        "text": "medianas empresas con todo el tema que"
+      },
+      {
+        "start": 2255.22,
+        "duration": 4.7,
+        "text": "estamos viendo de de acompañamiento,"
+      },
+      {
+        "start": 2257.82,
+        "duration": 3.6,
+        "text": "de emprendimiento,"
+      },
+      {
+        "start": 2259.92,
+        "duration": 4.2,
+        "text": "para que podamos tener realmente una"
+      },
+      {
+        "start": 2261.42,
+        "duration": 5.2,
+        "text": "ciudad competitiva. Que no todo se vaya"
+      },
+      {
+        "start": 2264.11,
+        "duration": 4.2,
+        "text": "contra lo que a veces se dice que los"
+      },
+      {
+        "start": 2266.61,
+        "duration": 3.3,
+        "text": "empresarios ganan mucho dinero o que hay"
+      },
+      {
+        "start": 2268.32,
+        "duration": 5.9,
+        "text": "algunas situaciones. Esto puede"
+      },
+      {
+        "start": 2269.92,
+        "duration": 6,
+        "text": "significar entre el aumento al salario"
+      },
+      {
+        "start": 2274.22,
+        "duration": 5.1,
+        "text": "y la reducción de jornada laboral"
+      },
+      {
+        "start": 2275.92,
+        "duration": 5.9,
+        "text": "aproximadamente un 15.3%"
+      },
+      {
+        "start": 2279.32,
+        "duration": 4.6,
+        "text": "más de costo directo a las empresas"
+      },
+      {
+        "start": 2281.82,
+        "duration": 4.1,
+        "text": "independientemente de la carga social"
+      },
+      {
+        "start": 2283.92,
+        "duration": 4.5,
+        "text": "que conlleva todo esto. Entonces yo sí"
+      },
+      {
+        "start": 2285.92,
+        "duration": 5.1,
+        "text": "le pido a este ayuntamiento que seamos"
+      },
+      {
+        "start": 2288.42,
+        "duration": 3.8,
+        "text": "muy conscientes en en cómo debemos de"
+      },
+      {
+        "start": 2291.02,
+        "duration": 3.3,
+        "text": "apoyar"
+      },
+      {
+        "start": 2292.22,
+        "duration": 4.4,
+        "text": "a la economía formal, bueno, a toda la"
+      },
+      {
+        "start": 2294.32,
+        "duration": 5.2,
+        "text": "economía, pero en este caso estoy"
+      },
+      {
+        "start": 2296.61,
+        "duration": 4.3,
+        "text": "acudiendo a a la economía formal, en"
+      },
+      {
+        "start": 2299.52,
+        "duration": 3.4,
+        "text": "todo lo que estamos hablando de de"
+      },
+      {
+        "start": 2300.92,
+        "duration": 3.4,
+        "text": "desarrollo, de de talentos, de"
+      },
+      {
+        "start": 2302.92,
+        "duration": 4,
+        "text": "capacidades,"
+      },
+      {
+        "start": 2304.32,
+        "duration": 5.4,
+        "text": "para que este aumento que que se va a"
+      },
+      {
+        "start": 2306.92,
+        "duration": 5.1,
+        "text": "otorgar realmente podamos coadyuvar a la"
+      },
+      {
+        "start": 2309.72,
+        "duration": 4.8,
+        "text": "productividad, a que no se lleve a que"
+      },
+      {
+        "start": 2312.02,
+        "duration": 4.1,
+        "text": "se vayan más empresas a la informalidad,"
+      },
+      {
+        "start": 2314.52,
+        "duration": 3.9,
+        "text": "a que no se lleve a que tengamos cierre"
+      },
+      {
+        "start": 2316.11,
+        "duration": 4.4,
+        "text": "de empresas o despido de gente. El"
+      },
+      {
+        "start": 2318.42,
+        "duration": 4.1,
+        "text": "dinero debe Dicen que"
+      },
+      {
+        "start": 2320.52,
+        "duration": 3.5,
+        "text": "del mismo cuero deben salir las correas."
+      },
+      {
+        "start": 2322.52,
+        "duration": 3,
+        "text": "Debemos de subir la capacidad de"
+      },
+      {
+        "start": 2324.02,
+        "duration": 3.9,
+        "text": "generación de recursos de nuestras"
+      },
+      {
+        "start": 2325.52,
+        "duration": 3.9,
+        "text": "empresas para que"
+      },
+      {
+        "start": 2327.92,
+        "duration": 4.9,
+        "text": "no nada más pagar esos salarios mínimos,"
+      },
+      {
+        "start": 2329.42,
+        "duration": 5.5,
+        "text": "sino al revés, subir más. Y por eso yo"
+      },
+      {
+        "start": 2332.82,
+        "duration": 5,
+        "text": "le pido mucho al IMPLAN a que vea esta"
+      },
+      {
+        "start": 2334.92,
+        "duration": 4.2,
+        "text": "agenda del futuro 20 50, de que vea qué"
+      },
+      {
+        "start": 2337.82,
+        "duration": 3.4,
+        "text": "es lo que viene para León, qué es lo que"
+      },
+      {
+        "start": 2339.12,
+        "duration": 3.8,
+        "text": "viene para el estado, cómo tenemos que"
+      },
+      {
+        "start": 2341.22,
+        "duration": 4.7,
+        "text": "atraer [bufido] las inversiones o"
+      },
+      {
+        "start": 2342.92,
+        "duration": 4.7,
+        "text": "desarrollar el talento de los leoneses"
+      },
+      {
+        "start": 2345.92,
+        "duration": 3.8,
+        "text": "para que realmente podamos tener"
+      },
+      {
+        "start": 2347.62,
+        "duration": 3.9,
+        "text": "empresas de primer mundo en León que"
+      },
+      {
+        "start": 2349.72,
+        "duration": 3.6,
+        "text": "paguen, que desarrollen nuestro personal"
+      },
+      {
+        "start": 2351.52,
+        "duration": 4.2,
+        "text": "y que tengamos movilidad social, que el"
+      },
+      {
+        "start": 2353.32,
+        "duration": 4.6,
+        "text": "salario mínimo no sea algo que implique"
+      },
+      {
+        "start": 2355.72,
+        "duration": 3.4,
+        "text": "un desembolso importante para nuestra"
+      },
+      {
+        "start": 2357.92,
+        "duration": 3.2,
+        "text": "gente, porque nuestra gente debe ganar"
+      },
+      {
+        "start": 2359.12,
+        "duration": 4.5,
+        "text": "mucho más que el salario mínimo, pero"
+      },
+      {
+        "start": 2361.12,
+        "duration": 5.1,
+        "text": "esto es ganar, no es dádivas, no es"
+      },
+      {
+        "start": 2363.62,
+        "duration": 4.6,
+        "text": "regalar, porque"
+      },
+      {
+        "start": 2366.22,
+        "duration": 4,
+        "text": "las empresas no tienen subsidios, las"
+      },
+      {
+        "start": 2368.22,
+        "duration": 4,
+        "text": "empresas viven de su estado de"
+      },
+      {
+        "start": 2370.22,
+        "duration": 4.1,
+        "text": "resultados, de generación de ingresos"
+      },
+      {
+        "start": 2372.22,
+        "duration": 4,
+        "text": "contra gastos. Entonces, en la medida de"
+      },
+      {
+        "start": 2374.32,
+        "duration": 3.4,
+        "text": "lo posible desde el Ayuntamiento"
+      },
+      {
+        "start": 2376.22,
+        "duration": 3.7,
+        "text": "gestionar lo que se pueda gestionar con"
+      },
+      {
+        "start": 2377.72,
+        "duration": 3.7,
+        "text": "el estado y ¿por qué no? Si algunos"
+      },
+      {
+        "start": 2379.92,
+        "duration": 4,
+        "text": "tuviéramos capacidad de gestionar ante"
+      },
+      {
+        "start": 2381.42,
+        "duration": 4.9,
+        "text": "la Federación estos apoyos e impulsos a"
+      },
+      {
+        "start": 2383.92,
+        "duration": 4.2,
+        "text": "la productividad que son tan importantes"
+      },
+      {
+        "start": 2386.32,
+        "duration": 3.3,
+        "text": "para la economía de los mexicanos, de"
+      },
+      {
+        "start": 2388.12,
+        "duration": 3.5,
+        "text": "los guanajuatenses y muy especialmente"
+      },
+      {
+        "start": 2389.62,
+        "duration": 3.4,
+        "text": "los leoneses. Entonces, sí pido que"
+      },
+      {
+        "start": 2391.62,
+        "duration": 3.9,
+        "text": "ojalá a la hora que veamos los"
+      },
+      {
+        "start": 2393.02,
+        "duration": 4.1,
+        "text": "presupuestos que vienen, que pongamos"
+      },
+      {
+        "start": 2395.52,
+        "duration": 3.4,
+        "text": "énfasis en apoyar mucho a todo lo que es"
+      },
+      {
+        "start": 2397.12,
+        "duration": 3.6,
+        "text": "el tema de desarrollo de la economía."
+      },
+      {
+        "start": 2398.92,
+        "duration": 4,
+        "text": "Sería cuanto, presidenta. Gracias."
+      },
+      {
+        "start": 2400.72,
+        "duration": 3.7,
+        "text": "Muchas gracias. No habiendo otro asunto"
+      },
+      {
+        "start": 2402.92,
+        "duration": 5.1,
+        "text": "que tratar, se da por terminada la"
+      },
+      {
+        "start": 2404.42,
+        "duration": 3.6,
+        "text": "presente sesión. Gracias a todos."
+      }
+    ]
+  }
+}

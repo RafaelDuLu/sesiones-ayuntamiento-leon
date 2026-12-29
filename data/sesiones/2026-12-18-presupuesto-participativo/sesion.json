@@ -1,0 +1,170 @@
+{
+  "slug": "2026-12-18-presupuesto-participativo",
+  "videoId": "ScMF9VlaiB0",
+  "url": "https://www.youtube.com/watch?v=ScMF9VlaiB0",
+  "titulo": "Comisión de Presupuesto Participativo | 18 de diciembre de 2026",
+  "tituloOriginal": "Comisión de Presupuesto Participativo | 18 de diciembre de 2026",
+  "fecha": "2026-12-18",
+  "tipoSesion": "Sesión Ordinaria",
+  "duracionSegundos": 1500,
+  "organoPrincipalId": "presupuesto-participativo",
+  "comisionesIds": ["presupuesto-participativo"],
+  "fuenteTranscripcion": "Transcripción automática en español de YouTube (481 segmentos), depurada y estructurada con glosario institucional de León.",
+  "resumenIntegral": {
+    "resumenCorto": "La Comisión de Presupuesto Participativo revisó el avance de los 74 proyectos del ámbito comunitario 2026 (60% entre obras concluidas y en ejecución, 100% del recurso comprometido), el estatus de los ámbitos educativo (2 proyectos ejecutivos) y ciudad histórica (7 obras en ejecución), así como el seguimiento a los Comités de Contraloría Social (COCOSOP) 2025 y 2026.",
+    "parrafos": [
+      "La Comisión de Presupuesto Participativo celebró su sesión ordinaria del 18 de diciembre de 2026 con asistencia completa de sus cuatro integrantes (Javier González Saavedra, José Ramón Hernández Hernández, María Valeria Aurelio Vázquez y Vanessa Montes de Oca Mayagoitia), aprobando por unanimidad el orden del día y las actas de las sesiones del 20 y 25 de noviembre de 2026.",
+      "La Dirección de Presupuesto Participativo informó que de los 74 proyectos ganadores del ámbito comunitario 2026, 18 obras ya fueron concluidas (24%) y 26 están en ejecución (35%) —sumando 60% en obra concluida o activa—, además de 18 obras ya contratadas en proceso de inicio, 10 en contratación (14%) y solo 2 en elaboración de proyecto ejecutivo (3%), asegurando que el 100% del recurso queda aprobado y comprometido.",
+      "Respecto a los ámbitos específicos de 2026, se reportó que los 2 proyectos del ámbito educativo (zona Vivar, con 30% de avance, y zona Agua Azul) se encuentran en elaboración de proyecto ejecutivo por su mayor complejidad y monto, mientras que los 7 proyectos del ámbito de Ciudad Histórica ya se encuentran todos en ejecución de obra.",
+      "Finalmente, la Contraloría Municipal informó el cierre al 100% de los 72 Comités de Contraloría Social (COCOSOP) de 2025 y un avance de 40 obras intervenidas de 74 en 2026 (25 abiertos y 15 concluidos, sin reportes). El regidor secretario José Ramón Hernández solicitó reforzar la coordinación con la Dirección General de Obra Pública para constituir y capacitar los COCOSOP antes del inicio de cada obra —incluyendo educativo y ciudad histórica—, compromiso que fue asumido por Contraloría."
+    ]
+  },
+  "ordenDelDia": [
+    {
+      "numero": 1,
+      "titulo": "Apertura de la sesión",
+      "inicioSegundos": 329,
+      "resumen": "El regidor presidente Javier González Saavedra verificó la transmisión y declaró formalmente abierta la sesión ordinaria.",
+      "estatus": "Desahogado"
+    },
+    {
+      "numero": 2,
+      "titulo": "Pase de lista, declaración de quórum y aprobación del orden del día",
+      "inicioSegundos": 375,
+      "resumen": "Asistencia de los 4 integrantes de la comisión (quórum completo), aprobación unánime del orden del día y registro sin asuntos generales.",
+      "estatus": "Aprobado por unanimidad"
+    },
+    {
+      "numero": 3,
+      "titulo": "Aprobación de actas de las sesiones del 20 y 25 de noviembre de 2026",
+      "inicioSegundos": 545,
+      "resumen": "Se omitió la lectura por envío previo y se aprobaron por unanimidad ambas actas.",
+      "estatus": "Aprobado por unanimidad"
+    },
+    {
+      "numero": 4,
+      "titulo": "Informe de seguimiento a los 74 proyectos ganadores del Ámbito Comunitario 2026",
+      "inicioSegundos": 598,
+      "resumen": "18 obras concluidas (24%), 26 en ejecución (35%), 18 contratadas por iniciar, 10 por contratar (14%) y 2 en proyecto ejecutivo (3%); 100% del recurso comprometido.",
+      "estatus": "Informativo"
+    },
+    {
+      "numero": 5,
+      "titulo": "Informe de seguimiento a proyectos de Ámbito Educativo y Ciudad Histórica 2026",
+      "inicioSegundos": 985,
+      "resumen": "2 proyectos educativos en etapa de proyecto ejecutivo (zona Vivar 30% y zona Agua Azul) y 7 de 7 proyectos de Ciudad Histórica ya en ejecución de obra.",
+      "estatus": "Informativo"
+    },
+    {
+      "numero": 6,
+      "titulo": "Seguimiento a Comités de Contraloría Social (COCOSOP) 2025–2026",
+      "inicioSegundos": 1110,
+      "resumen": "72 de 72 comités 2025 concluidos; 40 de 74 obras intervenidas en 2026 (25 activos, 15 concluidos, 0 incidentes). Exhorto para conformarlos antes del arranque de obra.",
+      "estatus": "Informativo / Compromiso de coordinación"
+    },
+    {
+      "numero": 7,
+      "titulo": "Asuntos generales y clausura",
+      "inicioSegundos": 1412,
+      "resumen": "Sin asuntos generales registrados; se instruyó a la DGAFE apoyar en el acta y se clausuró a las 11:21 horas.",
+      "estatus": "Clausurada"
+    }
+  ],
+  "asuntosImportantes": [
+    {
+      "id": "pp-20261218-01",
+      "titulo": "Avance físico y de contratación de los 74 proyectos del Ámbito Comunitario 2026 (60% concluidos o en ejecución)",
+      "ejeTematico": "Desarrollo Social y Participación Ciudadana",
+      "relevancia": "Alta",
+      "impactoImplan": true,
+      "resolucion": "Informativo",
+      "inicioSegundos": 598,
+      "porQueImporta": "Muestra el grado real de avance al cierre de 2026 del portafolio comunitario de Presupuesto Participativo (74 obras vecinales) y confirma que el 100% del presupuesto asignado quedará comprometido.",
+      "detalleTecnico": "Desglose reportado por la Dirección de Presupuesto Participativo sobre el total de 74 proyectos comunitarios 2026:\n• 18 obras concluidas (24%), mayormente proyectos con expediente previo.\n• 26 obras en ejecución activa (35%).\n• 18 obras ya contratadas en proceso de arranque inminente por parte del contratista.\n• 10 obras con proyecto ejecutivo concluido en proceso de asignación/contratación (14%).\n• 2 proyectos aún en etapa de elaboración de proyecto ejecutivo (3%).",
+      "debateYPosturas": "El regidor secretario José Ramón Hernández pidió aclarar la diferencia entre las categorías de obras por iniciar y obras por contratar; la directora precisó que las 18 por iniciar ya tienen contratista asignado y solo esperan fecha de arranque, mientras que las 10 por contratar están en trámite de adjudicación.",
+      "votacionDetalle": "Punto informativo (sin votación).",
+      "cifrasYMontos": [
+        "74 proyectos comunitarios 2026 (100% del recurso aprobado y comprometido)",
+        "18 concluidas (24%) + 26 en ejecución (35%) = 60% de avance acumulado",
+        "18 contratadas por arrancar · 10 en contratación (14%) · 2 en proyecto ejecutivo (3%)"
+      ],
+      "dependencias": ["Dirección de Presupuesto Participativo", "Dirección General de Obra Pública"],
+      "zonasOProyectos": ["Programa Presupuesto Participativo 2026 — Ámbito Comunitario"],
+      "seguimiento": "Arranque en las próximas semanas de las 18 obras contratadas y cierre de contratación de las 10 restantes."
+    },
+    {
+      "id": "pp-20261218-02",
+      "titulo": "Estatus de obras estratégicas: 7 proyectos en ejecución en Ciudad Histórica y 2 proyectos ejecutivos en Ámbito Educativo",
+      "ejeTematico": "Obra Pública e Infraestructura",
+      "relevancia": "Alta",
+      "impactoImplan": true,
+      "resolucion": "Informativo",
+      "inicioSegundos": 985,
+      "porQueImporta": "Las intervenciones en Ciudad Histórica y equipamiento educativo inciden directamente en la regeneración del centro histórico y en infraestructura urbana de mayor escala seguida por IMPLAN.",
+      "detalleTecnico": "• Ámbito Educativo (2 proyectos): ambos en etapa de elaboración de proyecto ejecutivo por su mayor alcance y monto asignado — zona Vivar (30% de avance en proyecto ejecutivo) y zona Agua Azul.\n• Ámbito Ciudad Histórica (7 proyectos): el 100% (7 de 7) ya inició obra y se encuentra en ejecución activa, previendo reportar obras concluidas en la siguiente sesión.",
+      "debateYPosturas": "Sin observaciones directas durante el punto; posteriormente en el punto de Contraloría Social se señaló que estos ámbitos aún no reflejan sus COCOSOP integrados en la presentación.",
+      "votacionDetalle": "Punto informativo (sin votación).",
+      "cifrasYMontos": [
+        "Ámbito Educativo: 2 proyectos en proyecto ejecutivo (Vivar al 30% y Agua Azul)",
+        "Ciudad Histórica: 7 de 7 obras en ejecución activa"
+      ],
+      "dependencias": ["Dirección de Presupuesto Participativo", "Dirección General de Obra Pública"],
+      "zonasOProyectos": ["Ciudad Histórica de León", "Zona Vivar", "Zona Agua Azul"],
+      "seguimiento": "Reporte de primeras obras concluidas en Ciudad Histórica para la próxima sesión ordinaria y conclusión de proyectos ejecutivos educativos."
+    },
+    {
+      "id": "pp-20261218-03",
+      "titulo": "Exhorto para instalar Comités de Contraloría Social (COCOSOP) antes del inicio de cada obra",
+      "ejeTematico": "Adquisiciones y Contraloría",
+      "relevancia": "Media",
+      "impactoImplan": false,
+      "resolucion": "Compromiso de coordinación",
+      "inicioSegundos": 1110,
+      "porQueImporta": "Evita que la vigilancia ciudadana llegue cuando la obra pública ya está avanzada o por concluir, fortaleciendo la rendición de cuentas en las 74 obras comunitarias y en los ámbitos educativo y ciudad histórica.",
+      "detalleTecnico": "Contraloría Municipal (Gabriela Castillo García) reportó que los 72 COCOSOP de 2025 concluyeron al 100% sus actividades. Para 2026, de 74 obras proyectadas se han intervenido 40 (25 comités abiertos y 15 concluidos), sin que se hayan presentado reportes o incidencias en el periodo.",
+      "debateYPosturas": "El regidor secretario José Ramón Hernández observó que ya existen obras iniciadas (incluyendo Educativo y Ciudad Histórica) sin COCOSOP registrados y pidió a la Contraloría Municipal coordinarse de manera paralela con Obra Pública para capacitar a los ciudadanos antes del arranque de obra. Contraloría aceptó reforzar la coordinación transversal con Presupuesto Participativo y Obra Pública para intervenir a la brevedad.",
+      "votacionDetalle": "Compromiso administrativo sin votación; la presidencia pidió compartir al cuerpo edilicio la información de avances faltantes.",
+      "cifrasYMontos": [
+        "COCOSOP 2025: 72 de 72 concluidos (100%)",
+        "COCOSOP 2026: 40 de 74 obras intervenidas (25 abiertos, 15 concluidos, 0 incidencias)"
+      ],
+      "dependencias": ["Contraloría Municipal", "Dirección General de Obra Pública", "Dirección de Presupuesto Participativo"],
+      "zonasOProyectos": ["Comités de Contraloría Social (COCOSOP) 2025 y 2026"],
+      "seguimiento": "Reforzar la conformación temprana de los 34 comités pendientes de 2026 y enviar actualización al equipo edilicio."
+    }
+  ],
+  "transcripcionBloques": [
+    {
+      "id": "b1",
+      "inicioSegundos": 329,
+      "finSegundos": 597,
+      "tema": "Apertura, quórum, orden del día y aprobación de actas de noviembre 2026",
+      "participantes": ["Regidor Javier González Saavedra (Presidente)", "Regidor José Ramón Hernández Hernández (Secretario)", "Regidora María Valeria Aurelio Vázquez", "Regidora Vanessa Montes de Oca Mayagoitia"],
+      "texto": "El regidor presidente Javier González Saavedra abre la sesión ordinaria de la Comisión de Presupuesto Participativo del 18 de diciembre de 2026. El regidor secretario José Ramón Hernández pasa lista confirmando asistencia completa de los cuatro integrantes (quórum legal). Se da lectura al orden del día de siete puntos y se aprueba por unanimidad. Ningún integrante registra asuntos generales. Acto seguido, al haberse circulado previamente con la convocatoria, se omite la lectura y se aprueban por unanimidad las actas de las sesiones del 20 y 25 de noviembre de 2026."
+    },
+    {
+      "id": "b2",
+      "inicioSegundos": 598,
+      "finSegundos": 984,
+      "tema": "Punto 4: Informe de los 74 proyectos del Ámbito Comunitario 2026 y aclaración de etapas",
+      "participantes": ["Directora de Presupuesto Participativo (Vero)", "Regidor José Ramón Hernández Hernández", "Regidor Javier González Saavedra"],
+      "texto": "La directora de Presupuesto Participativo presenta el estatus de los 74 proyectos ganadores del ámbito comunitario 2026: 18 obras concluidas (24%), 26 obras en ejecución (35%) —60% entre concluidas y en ejecución—, 18 obras ya contratadas en proceso de inicio próximo, 10 obras por contratar (14%) y 2 proyectos en elaboración de proyecto ejecutivo (3%), reiterando que el 100% del recurso quedará aprobado y comprometido. El regidor José Ramón Hernández solicita precisar la distinción entre las obras en ejecución, por iniciar y por contratar; la directora aclara que las 18 concluidas correspondían en su mayoría a etapas con proyecto ejecutivo previo, las 26 están en ejecución física, las 18 por iniciar ya tienen contratista asignado esperando fecha de arranque y las 10 por contratar tienen proyecto ejecutivo terminado en proceso de asignación."
+    },
+    {
+      "id": "b3",
+      "inicioSegundos": 985,
+      "finSegundos": 1109,
+      "tema": "Punto 5: Seguimiento a proyectos de Ámbito Educativo y Ciudad Histórica 2026",
+      "participantes": ["Directora de Presupuesto Participativo (Vero)", "Regidor Javier González Saavedra"],
+      "texto": "La directora informa que en el ámbito educativo existen dos proyectos en etapa de elaboración de proyecto ejecutivo (zona Vivar, con 30% de avance, y zona Agua Azul), con mayor tiempo de integración por la magnitud del recurso asignado y su complejidad técnica. En el ámbito de Ciudad Histórica, los siete proyectos contemplados ya iniciaron obra y se encuentran en ejecución activa, estimando reportar obras concluidas para la siguiente sesión. No se registran preguntas en este punto."
+    },
+    {
+      "id": "b4",
+      "inicioSegundos": 1110,
+      "finSegundos": 1445,
+      "tema": "Punto 6 y 7: Seguimiento a COCOSOP 2025–2026, coordinación con Obra Pública y clausura",
+      "participantes": ["Gabriela Castillo García (Contraloría Municipal)", "Regidor José Ramón Hernández Hernández", "Regidor Javier González Saavedra"],
+      "texto": "La representante de Contraloría Municipal informa que los 72 Comités de Contraloría Social (COCOSOP) de 2025 finalizaron al 100% sus actividades, y que de las 74 obras proyectadas para 2026 ya se intervinieron 40 (25 comités abiertos y 15 concluidos, sin reportes en el periodo). El regidor José Ramón Hernández señala que en los ámbitos educativo e histórico no aparecen reflejados los COCOSOP y solicita a Contraloría trabajar a la par de Obra Pública para conformarlos y capacitarlos desde antes del arranque de obra y no a la mitad o al cierre. Contraloría confirma que reforzarán el trabajo transversal con Presupuesto Participativo y Obra Pública para intervenir oportunamente. Sin asuntos generales registrados, se instruye a la DGAFE colaborar en la redacción del acta y se clausura la sesión a las 11:21 horas."
+    }
+  ]
+}

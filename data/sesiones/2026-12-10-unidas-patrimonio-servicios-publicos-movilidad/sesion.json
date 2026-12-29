@@ -1,0 +1,132 @@
+{
+  "slug": "2026-12-10-unidas-patrimonio-servicios-publicos-movilidad",
+  "videoId": "4WOKxGbgSi0",
+  "url": "https://www.youtube.com/watch?v=4WOKxGbgSi0",
+  "titulo": "Comisiones Unidas de Patrimonio y Servicios Públicos | 10 de diciembre de 2026",
+  "tituloOriginal": "Comisiones de Patrimonio - Servicios Públicos | 10 de diciembre de 2026",
+  "fecha": "2026-12-10",
+  "tipoSesion": "Sesión Ordinaria",
+  "duracionSegundos": 2520,
+  "organoPrincipalId": "comisiones-unidas",
+  "comisionesIds": ["patrimonio", "servicios-publicos-movilidad", "comisiones-unidas"],
+  "fuenteTranscripcion": "Transcripción automática en español de YouTube (818 segmentos), depurada y estructurada con glosario institucional de León.",
+  "resumenIntegral": {
+    "resumenCorto": "En Comisiones Unidas de Patrimonio y Servicios Públicos/Movilidad, el SIAP presentó para conocimiento la actualización tarifaria 2027 de recolección de residuos (GISA +8.51% en Zona A y PASA +5.74% en Zonas B y C sobre 456,075 hogares) y se aprobó por unanimidad el dictamen de actualización tarifaria 2027 del Relleno Sanitario El Verde acotado al tope inflacionario de Banxico (3.2619%).",
+    "parrafos": [
+      "Las Comisiones Unidas de Patrimonio, Cuenta Pública y Desarrollo Institucional y de Servicios Públicos Municipales y Movilidad sesionaron bajo la presidencia del síndico Román Cifuentes Negrete y la secretaría de la regidora Luz Graciela Rodríguez Martínez, designados por unanimidad al inicio de la reunión conforme al artículo 55 del Reglamento Interior.",
+      "Como punto de conocimiento, el Lic. Fernando Trujillo, director general del Sistema Integral de Aseo Público (SIAP), expuso el expediente técnico de actualización tarifaria 2027 para la recolección y traslado de residuos sólidos urbanos bajo concesiones vigentes hasta 2034 (GISA en Zona A y PASA en Zonas B y C), que atienden 456,075 viviendas en León con pago exclusivamente por tonelada recolectada y fórmulas paramétricas revisadas y validadas por Tesorería Municipal.",
+      "Durante el intercambio, la síndica María Esther Santos de Anda subrayó que los ajustes contractuales rebasan la inflación oficial y cuestionó si se ha intentado renegociar con las concesionarias; el director del SIAP mostró un comparativo nacional obtenido vía acceso a la información (donde León se mantiene entre $200 y $300 por debajo de ciudades como Guadalajara, Querétaro, Monterrey, Tijuana y Celaya) y se comprometió a analizar el tema en el Consejo del SIAP ante los cambios en jornada laboral y regulación federal de combustibles.",
+      "Finalmente, las Comisiones Unidas dictaminaron y aprobaron por unanimidad la actualización tarifaria 2027 para el aprovechamiento y disposición final de residuos en el Relleno Sanitario El Verde (concesión de PASA vigente hasta 2031 bajo la NOM-083-SEMARNAT-2003), aplicando el candado contractual de inflación del Banco de México de 3.2619% —menor al 3.56% teórico— tanto a la tarifa municipal ($130.68 con IVA/t) como a particulares ($238.22 con IVA/t) y derechos municipales ($26,816.84)."
+    ]
+  },
+  "ordenDelDia": [
+    {
+      "numero": 1,
+      "titulo": "Designación de presidencia y secretaría de Comisiones Unidas y apertura",
+      "inicioSegundos": 451,
+      "resumen": "Se eligió por unanimidad al síndico Román Cifuentes Negrete como presidente y a la regidora Luz Graciela Rodríguez Martínez como secretaria de las Comisiones Unidas, iniciando a las 12:08 horas.",
+      "estatus": "Aprobado por unanimidad"
+    },
+    {
+      "numero": 2,
+      "titulo": "Pase de lista, declaración de quórum y aprobación del orden del día",
+      "inicioSegundos": 610,
+      "resumen": "Se confirmó quórum legal (9 a 10 integrantes presentes entre sala y chat) y se aprobó por unanimidad el orden del día de cuatro puntos.",
+      "estatus": "Aprobado por unanimidad"
+    },
+    {
+      "numero": 3,
+      "titulo": "Presentación para conocimiento: actualización tarifaria 2027 de recolección y traslado de residuos sólidos (GISA y PASA)",
+      "inicioSegundos": 924,
+      "resumen": "El director del SIAP presentó las fórmulas paramétricas validadas por Tesorería Municipal para las tres zonas de León (Zona A +8.51%; Zonas B y C +5.74%) y un comparativo nacional de tarifas.",
+      "estatus": "Conocimiento"
+    },
+    {
+      "numero": 4,
+      "titulo": "Discusión y dictaminación: actualización tarifaria 2027 del Relleno Sanitario El Verde (PASA)",
+      "inicioSegundos": 1840,
+      "resumen": "Aprobación unánime del ajuste de 3.2619% (tope inflacionario Banxico) para la tarifa municipal ($130.68 con IVA/t), tarifa a particulares ($238.22 con IVA/t) y derechos municipales ($26,816.84).",
+      "estatus": "Aprobado por unanimidad"
+    }
+  ],
+  "asuntosImportantes": [
+    {
+      "id": "unidas-20261210-01",
+      "titulo": "Actualización tarifaria 2027 del servicio concesionado de recolección de residuos sólidos (Zonas A, B y C)",
+      "ejeTematico": "Movilidad y Servicios Públicos",
+      "relevancia": "Alta",
+      "impactoImplan": true,
+      "resolucion": "Conocimiento",
+      "inicioSegundos": 924,
+      "porQueImporta": "Impacta directamente el gasto operativo municipal de 2027 para la recolección de residuos de 456,075 viviendas en toda la ciudad, con incrementos superiores a la inflación general por la ponderación del salario mínimo en los títulos de concesión vigentes hasta 2034.",
+      "detalleTecnico": "El pago municipal es estrictamente por tonelada pesada y recolectada (sin pagos fijos por turnos ni disponibilidad) bajo títulos de concesión derivados de las bases de 2014 (repuestos por orden del Tribunal de lo Contencioso en 2017, vigentes hasta 2034):\n• Zona A — GISA (título 001/2014, 163,192 viviendas): fórmula 15% combustibles, 35% salario mínimo, 50% INPC. Incremento de 8.51% (+$71.34/t), pasando de $838.53 a $909.87 + IVA por tonelada (vs. 6.38% en 2026).\n• Zona B — PASA (título 002/2014, 145,857 viviendas): fórmula 26% combustibles, 30% salario mínimo, 44% inflación. Incremento de 5.74% (+$46.13/t), pasando de $803.03 a $849.16 + IVA por tonelada.\n• Zona C — PASA (título 003/2014, 147,026 viviendas): misma fórmula (+5.74%, +$45.14/t), pasando de $785.72 a $830.86 + IVA por tonelada.\nLa Tesorería Municipal validó aritmética e índices oficiales (INEGI y CONASAMI) mediante los oficios TM/1814/2026, TML/1770/2026 y TML/1772/2026.",
+      "debateYPosturas": "La síndica María Esther Santos de Anda observó que estas fórmulas derivan en aumentos muy por encima de la inflación oficial y preguntó por qué no se ha concretado una mesa de renegociación con los concesionarios. El director del SIAP explicó que su comparativo 2026 (recabado vía acceso a la información) ubica la tarifa de León entre $200 y $300 por debajo de Tijuana, Guadalajara, Querétaro, Monterrey, Puerto Vallarta y Celaya, y advirtió presiones próximas por la reducción de jornada laboral y restricciones federales al autoconsumo de combustible; se comprometió a llevar trabajos preliminares al Consejo del SIAP.",
+      "votacionDetalle": "Punto de presentación para conocimiento (sin votación en esta sesión; previamente conocido por unanimidad en el Consejo del SIAP el 20 de noviembre de 2026).",
+      "cifrasYMontos": [
+        "Cobertura total: 456,075 viviendas (Zona A: 163,192 · Zona B: 145,857 · Zona C: 147,026)",
+        "Zona A (GISA) 2027: $909.87 + IVA/tonelada (+8.51% / +$71.34)",
+        "Zona B (PASA) 2027: $849.16 + IVA/tonelada (+5.74% / +$46.13)",
+        "Zona C (PASA) 2027: $830.86 + IVA/tonelada (+5.74% / +$45.14)"
+      ],
+      "dependencias": ["SIAP", "Tesorería Municipal", "Comisión de Patrimonio", "Comisión de Servicios Públicos y Movilidad"],
+      "zonasOProyectos": ["Zonas de recolección A, B y C de León", "Títulos de concesión 001/2014, 002/2014 y 003/2014 (vigencia 2034)"],
+      "seguimiento": "Incorporación al presupuesto 2027 y análisis preliminar en el Consejo Directivo del SIAP sobre impactos laborales y energéticos en las concesiones."
+    },
+    {
+      "id": "unidas-20261210-02",
+      "titulo": "Dictamen aprobado: actualización tarifaria 2027 del Relleno Sanitario El Verde (tope Banxico 3.2619%)",
+      "ejeTematico": "Medio Ambiente y Parques",
+      "relevancia": "Alta",
+      "impactoImplan": true,
+      "resolucion": "Aprobado por unanimidad",
+      "inicioSegundos": 1840,
+      "porQueImporta": "Autoriza las tarifas 2027 de disposición final de residuos sólidos de León en el Relleno Sanitario El Verde aplicando el candado antiinflacionario contractual (3.2619%), protegiendo las finanzas municipales y el cumplimiento de la NOM-083-SEMARNAT-2003.",
+      "detalleTecnico": "Concesión SPM/CRS/01-2000 otorgada a Promotora Ambiental, S.A.B. de C.V. (PASA), prorrogada por 15 años en enero de 2016 con vigencia hasta 2031. La condición décima primera pondera 50% variación de costos operativos de PASA (5.74% → 2.87%) y 50% variación del presupuesto municipal de egresos (1.38% → 0.69%), resultando 3.56% teórico; al rebasar la inflación determinada por Banco de México (3.2619%), se aplicó el tope de 3.2619% (inferior al 3.76% de 2026):\n• Tarifa Municipio de León: de $126.54 a $130.68 con IVA por tonelada (+$4.14).\n• Tarifa particulares: de $230.69 a $238.22 con IVA por tonelada (+$7.53).\n• Derechos municipales (fracc. XIV, párrafo 6°): de $25,970.22 a $26,816.84 (+$846.62).\nAvalado por Tesorería Municipal (oficio TML/1771/2026) y aprobado en la 11ª sesión ordinaria del Consejo Directivo del SIAP (20 nov 2026, acuerdos CD-2026-090, 091 y 092).",
+      "debateYPosturas": "Sin observaciones ni objeciones por parte de las y los integrantes de las Comisiones Unidas; el director del SIAP destacó el cumplimiento de la NOM-083-SEMARNAT-2003 frente a los requerimientos de la nueva Ley de Economía Circular.",
+      "votacionDetalle": "Aprobado por unanimidad de votos (incluyendo votos registrados en sala y chat oficial de la sesión).",
+      "cifrasYMontos": [
+        "Factor autorizado (tope inflación Banxico): 3.2619% (vs. 3.56% teórico y 3.76% en 2026)",
+        "Tarifa Municipio 2027: $130.68 con IVA/tonelada (+$4.14)",
+        "Tarifa Particulares 2027: $238.22 con IVA/tonelada (+$7.53)",
+        "Derechos municipales 2027: $26,816.84 MXN (+$846.62)"
+      ],
+      "dependencias": ["SIAP", "Tesorería Municipal", "Promotora Ambiental (PASA)"],
+      "zonasOProyectos": ["Relleno Sanitario El Verde", "Título de concesión SPM/CRS/01-2000 (vigencia 2031)", "NOM-083-SEMARNAT-2003"],
+      "seguimiento": "Turnado para aprobación del Pleno del H. Ayuntamiento y vigencia del 1 de enero al 31 de diciembre de 2027."
+    }
+  ],
+  "transcripcionBloques": [
+    {
+      "id": "b1",
+      "inicioSegundos": 406,
+      "finSegundos": 923,
+      "tema": "Instalación de Comisiones Unidas, designación de mesa, quórum y aprobación del orden del día",
+      "participantes": ["Síndico Román Cifuentes Negrete", "Regidora Luz Graciela Rodríguez Martínez", "Integrantes de Comisiones Unidas"],
+      "texto": "Verificada la transmisión con el equipo de TI de la Secretaría del Ayuntamiento y con fundamento en los artículos 15 bis y 55 del Reglamento Interior, las Comisiones Unidas de Servicios Públicos Municipales y Movilidad con Patrimonio, Cuenta Pública y Desarrollo Institucional eligen por unanimidad al síndico Román Cifuentes Negrete como presidente y a la regidora Luz Graciela Rodríguez Martínez como secretaria. A las 12:08 horas del 10 de diciembre de 2026 se realiza el pase de lista (con asistencia confirmada de Román Cifuentes, Ramón Hernández, Guillermo Medina Plascencia, Desirée Ángel Rocha, Hildeberto Moreno Faba, María Valeria Aurelio Vázquez, María Esther Santos de Anda, Vanessa Montes de Oca, Norma Patricia López Zúñiga y Luz Graciela Rodríguez Martínez), se declara quórum legal y se aprueba por unanimidad el orden del día con los dos temas de actualización tarifaria de residuos sólidos para 2027."
+    },
+    {
+      "id": "b2",
+      "inicioSegundos": 924,
+      "finSegundos": 1605,
+      "tema": "Punto 3: Exposición técnica de actualización tarifaria 2027 de recolección de residuos (GISA y PASA)",
+      "participantes": ["Lic. Fernando Trujillo (Director General del SIAP)", "Síndico Román Cifuentes Negrete"],
+      "texto": "El Lic. Fernando Trujillo (SIAP) expone los antecedentes de la licitación de 2014 y la reposición de fallo ordenada en 2017 por el Tribunal de lo Contencioso Administrativo, otorgando títulos de concesión vigentes hasta 2034 a GISA (Zona A, título 001/2014) y PASA (Zonas B y C, títulos 002/2014 y 003/2014). Recalca que el municipio paga exclusivamente por tonelada pesada y recolectada, sin pagos fijos. Detalla los ajustes 2027 validados por la Tesorera Municipal Graciela Rodríguez Flores (oficios TM/1814/2026, TML/1770/2026 y TML/1772/2026): Zona A (163,192 viviendas) sube 8.51% de $838.53 a $909.87 + IVA/tonelada (por 35% de peso al salario mínimo); Zona B (145,857 viviendas) sube 5.74% de $803.03 a $849.16 + IVA/tonelada; Zona C (147,026 viviendas) sube 5.74% de $785.72 a $830.86 + IVA/tonelada, cubriendo 456,075 hogares en total. Presenta una gráfica comparativa 2026 donde León cuesta entre $200 y $300 menos por tonelada que Tijuana, Guadalajara, Querétaro, Monterrey, Puerto Vallarta y Celaya."
+    },
+    {
+      "id": "b3",
+      "inicioSegundos": 1606,
+      "finSegundos": 1839,
+      "tema": "Comentarios sobre renegociación de concesiones y factores laborales/combustibles",
+      "participantes": ["Síndica María Esther Santos de Anda", "Lic. Fernando Trujillo (SIAP)", "Síndico Román Cifuentes Negrete"],
+      "texto": "La síndica María Esther Santos de Anda recuerda que las fórmulas generan incrementos superiores a la inflación oficial y pregunta por la posibilidad planteada anteriormente de sentarse a renegociar con las concesionarias. El director del SIAP responde que el comparativo nacional (obtenido por acceso a la información) muestra tarifas competitivas en León, pero señala que la reducción progresiva de la jornada laboral y posibles disposiciones federales sobre el autoconsumo de combustible en grandes flotas obligarán a revisar el modelo económico; se compromete a llevar el análisis de manera preliminar al Consejo Directivo del SIAP para, en su caso, subir propuestas a comisiones."
+    },
+    {
+      "id": "b4",
+      "inicioSegundos": 1840,
+      "finSegundos": 2450,
+      "tema": "Punto 4: Exposición, votación unánime de tarifas 2027 del Relleno Sanitario El Verde y clausura",
+      "participantes": ["Lic. Fernando Trujillo (SIAP)", "Síndico Román Cifuentes Negrete", "Regidora Luz Graciela Rodríguez Martínez"],
+      "texto": "El director del SIAP presenta la actualización 2027 del Relleno Sanitario El Verde (concesión SPM/CRS/01-2000 con PASA vigente hasta 2031, operando bajo NOM-083-SEMARNAT-2003). Explica que la fórmula 50% costos de PASA (5.74%) y 50% variación del presupuesto municipal (1.38%) arroja 3.56% teórico, por lo que se aplica el candado de inflación de Banxico de 3.2619% (menor al 3.76% del año previo). Con ello, la tarifa municipal pasa de $126.54 a $130.68 con IVA/tonelada, la de particulares de $230.69 a $238.22 con IVA/tonelada, y los derechos municipales de $25,970.22 a $26,816.84. Cuenta con aval de Tesorería (oficio TML/1771/2026) y acuerdos del Consejo del SIAP (CD-2026-090, 091 y 092 del 20 de noviembre). Sin comentarios adicionales, se somete a votación nominal y se aprueba por unanimidad. Se instruye a la DGAFE elaborar el acta (con plazo de 5 días para observaciones por correo) y se clausura la sesión a las 12:39 horas."
+    }
+  ]
+}

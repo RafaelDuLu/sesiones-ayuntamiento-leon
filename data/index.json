@@ -1,0 +1,370 @@
+{
+  "generadoEn": "2026-12-29T04:12:36.259Z",
+  "totalSesiones": 3,
+  "totalHoras": 1.82,
+  "totalAsuntos": 12,
+  "totalAsuntosAlta": 9,
+  "statsPorOrgano": {
+    "pleno": {
+      "totalSesiones": 1,
+      "ultimaFecha": "2026-12-08",
+      "totalAsuntos": 7
+    },
+    "patrimonio": {
+      "totalSesiones": 1,
+      "ultimaFecha": "2026-12-10",
+      "totalAsuntos": 2
+    },
+    "gobierno-seguridad": {
+      "totalSesiones": 0,
+      "ultimaFecha": null,
+      "totalAsuntos": 0
+    },
+    "desarrollo-urbano-implan": {
+      "totalSesiones": 0,
+      "ultimaFecha": null,
+      "totalAsuntos": 0
+    },
+    "desarrollo-social": {
+      "totalSesiones": 0,
+      "ultimaFecha": null,
+      "totalAsuntos": 0
+    },
+    "desarrollo-economico": {
+      "totalSesiones": 0,
+      "ultimaFecha": null,
+      "totalAsuntos": 0
+    },
+    "contraloria": {
+      "totalSesiones": 0,
+      "ultimaFecha": null,
+      "totalAsuntos": 0
+    },
+    "igualdad-genero": {
+      "totalSesiones": 0,
+      "ultimaFecha": null,
+      "totalAsuntos": 0
+    },
+    "servicios-publicos-movilidad": {
+      "totalSesiones": 1,
+      "ultimaFecha": "2026-12-10",
+      "totalAsuntos": 2
+    },
+    "educacion-cultura": {
+      "totalSesiones": 0,
+      "ultimaFecha": null,
+      "totalAsuntos": 0
+    },
+    "proteccion-nna": {
+      "totalSesiones": 0,
+      "ultimaFecha": null,
+      "totalAsuntos": 0
+    },
+    "derechos-humanos": {
+      "totalSesiones": 0,
+      "ultimaFecha": null,
+      "totalAsuntos": 0
+    },
+    "salud-deporte": {
+      "totalSesiones": 0,
+      "ultimaFecha": null,
+      "totalAsuntos": 0
+    },
+    "medio-ambiente": {
+      "totalSesiones": 0,
+      "ultimaFecha": null,
+      "totalAsuntos": 0
+    },
+    "presupuesto-participativo": {
+      "totalSesiones": 1,
+      "ultimaFecha": "2026-12-18",
+      "totalAsuntos": 3
+    },
+    "comite-adquisiciones": {
+      "totalSesiones": 0,
+      "ultimaFecha": null,
+      "totalAsuntos": 0
+    },
+    "comision-tecnica-especializada": {
+      "totalSesiones": 0,
+      "ultimaFecha": null,
+      "totalAsuntos": 0
+    },
+    "comision-seleccion": {
+      "totalSesiones": 0,
+      "ultimaFecha": null,
+      "totalAsuntos": 0
+    },
+    "comisiones-unidas": {
+      "totalSesiones": 1,
+      "ultimaFecha": "2026-12-10",
+      "totalAsuntos": 2
+    }
+  },
+  "sesiones": [
+    {
+      "slug": "2026-12-18-presupuesto-participativo",
+      "videoId": "ScMF9VlaiB0",
+      "url": "https://www.youtube.com/watch?v=ScMF9VlaiB0",
+      "titulo": "Comisión de Presupuesto Participativo | 18 de diciembre de 2026",
+      "fecha": "2026-12-18",
+      "tipoSesion": "Sesión Ordinaria",
+      "duracionSegundos": 1500,
+      "duracionTexto": "25:00",
+      "organoPrincipalId": "presupuesto-participativo",
+      "comisionesIds": [
+        "presupuesto-participativo"
+      ],
+      "resumenCorto": "La Comisión de Presupuesto Participativo revisó el avance de los 74 proyectos del ámbito comunitario 2026 (60% entre obras concluidas y en ejecución, 100% del recurso comprometido), el estatus de los ámbitos educativo (2 proyectos ejecutivos) y ciudad histórica (7 obras en ejecución), así como el seguimiento a los Comités de Contraloría Social (COCOSOP) 2025 y 2026.",
+      "totalPuntosOrden": 7,
+      "totalAsuntos": 3,
+      "asuntosAlta": 2,
+      "impactoImplan": true,
+      "archivos": {
+        "transcripcionMd": "./archivos/2026-12-18-presupuesto-participativo/01-transcripcion-resumen.md",
+        "asuntosMd": "./archivos/2026-12-18-presupuesto-participativo/02-asuntos-importantes.md",
+        "transcripcionPdf": "./archivos/2026-12-18-presupuesto-participativo/01-transcripcion-resumen.pdf",
+        "asuntosPdf": "./archivos/2026-12-18-presupuesto-participativo/02-asuntos-importantes.pdf"
+      },
+      "asuntosPreview": [
+        {
+          "id": "pp-20261218-01",
+          "titulo": "Avance físico y de contratación de los 74 proyectos del Ámbito Comunitario 2026 (60% concluidos o en ejecución)",
+          "ejeTematico": "Desarrollo Social y Participación Ciudadana",
+          "relevancia": "Alta",
+          "resolucion": "Informativo",
+          "impactoImplan": true,
+          "inicioSegundos": 598,
+          "porQueImporta": "Muestra el grado real de avance al cierre de 2026 del portafolio comunitario de Presupuesto Participativo (74 obras vecinales) y confirma que el 100% del presupuesto asignado quedará comprometido.",
+          "dependencias": [
+            "Dirección de Presupuesto Participativo",
+            "Dirección General de Obra Pública"
+          ]
+        },
+        {
+          "id": "pp-20261218-02",
+          "titulo": "Estatus de obras estratégicas: 7 proyectos en ejecución en Ciudad Histórica y 2 proyectos ejecutivos en Ámbito Educativo",
+          "ejeTematico": "Obra Pública e Infraestructura",
+          "relevancia": "Alta",
+          "resolucion": "Informativo",
+          "impactoImplan": true,
+          "inicioSegundos": 985,
+          "porQueImporta": "Las intervenciones en Ciudad Histórica y equipamiento educativo inciden directamente en la regeneración del centro histórico y en infraestructura urbana de mayor escala seguida por IMPLAN.",
+          "dependencias": [
+            "Dirección de Presupuesto Participativo",
+            "Dirección General de Obra Pública"
+          ]
+        },
+        {
+          "id": "pp-20261218-03",
+          "titulo": "Exhorto para instalar Comités de Contraloría Social (COCOSOP) antes del inicio de cada obra",
+          "ejeTematico": "Adquisiciones y Contraloría",
+          "relevancia": "Media",
+          "resolucion": "Compromiso de coordinación",
+          "impactoImplan": false,
+          "inicioSegundos": 1110,
+          "porQueImporta": "Evita que la vigilancia ciudadana llegue cuando la obra pública ya está avanzada o por concluir, fortaleciendo la rendición de cuentas en las 74 obras comunitarias y en los ámbitos educativo y ciudad histórica.",
+          "dependencias": [
+            "Contraloría Municipal",
+            "Dirección General de Obra Pública",
+            "Dirección de Presupuesto Participativo"
+          ]
+        }
+      ],
+      "textoBusqueda": "Comisión de Presupuesto Participativo | 18 de diciembre de 2026 La Comisión de Presupuesto Participativo revisó el avance de los 74 proyectos del ámbito comunitario 2026 (60% entre obras concluidas y en ejecución, 100% del recurso comprometido), el estatus de los ámbitos educativo (2 proyectos ejecutivos) y ciudad histórica (7 obras en ejecución), así como el seguimiento a los Comités de Contraloría Social (COCOSOP) 2025 y 2026. Apertura de la sesión El regidor presidente Javier González Saavedra verificó la transmisión y declaró formalmente abierta la sesión ordinaria. Pase de lista, declaración de quórum y aprobación del orden del día Asistencia de los 4 integrantes de la comisión (quórum completo), aprobación unánime del orden del día y registro sin asuntos generales. Aprobación de actas de las sesiones del 20 y 25 de noviembre de 2026 Se omitió la lectura por envío previo y se aprobaron por unanimidad ambas actas. Informe de seguimiento a los 74 proyectos ganadores del Ámbito Comunitario 2026 18 obras concluidas (24%), 26 en ejecución (35%), 18 contratadas por iniciar, 10 por contratar (14%) y 2 en proyecto ejecutivo (3%); 100% del recurso comprometido. Informe de seguimiento a proyectos de Ámbito Educativo y Ciudad Histórica 2026 2 proyectos educativos en etapa de proyecto ejecutivo (zona Vivar 30% y zona Agua Azul) y 7 de 7 proyectos de Ciudad Histórica ya en ejecución de obra. Seguimiento a Comités de Contraloría Social (COCOSOP) 2025–2026 72 de 72 comités 2025 concluidos; 40 de 74 obras intervenidas en 2026 (25 activos, 15 concluidos, 0 incidentes). Exhorto para conformarlos antes del arranque de obra. Asuntos generales y clausura Sin asuntos generales registrados; se instruyó a la DGAFE apoyar en el acta y se clausuró a las 11:21 horas. Avance físico y de contratación de los 74 proyectos del Ámbito Comunitario 2026 (60% concluidos o en ejecución) Desarrollo Social y Participación Ciudadana Muestra el grado real de avance al cierre de 2026 del portafolio comunitario de Presupuesto Participativo (74 obras vecinales) y confirma que el 100% del presupuesto asignado quedará comprometido. Desglose reportado por la Dirección de Presupuesto Participativo sobre el total de 74 proyectos comunitarios 2026: • 18 obras concluidas (24%), mayormente proyectos con expediente previo. • 26 obras en ejecución activa (35%). • 18 obras ya contratadas en proceso de arranque inminente por parte del contratista. • 10 obras con proyecto ejecutivo concluido en proceso de asignación/contratación (14%). • 2 proyectos aún en etapa de elaboración de proyecto ejecutivo (3%). Dirección de Presupuesto Participativo Dirección General de Obra Pública Programa Presupuesto Participativo 2026 — Ámbito Comunitario Estatus de obras estratégicas: 7 proyectos en ejecución en Ciudad Histórica y 2 proyectos ejecutivos en Ámbito Educativo Obra Pública e Infraestructura Las intervenciones en Ciudad Histórica y equipamiento educativo inciden directamente en la regeneración del centro histórico y en infraestructura urbana de mayor escala seguida por IMPLAN. • Ámbito Educativo (2 proyectos): ambos en etapa de elaboración de proyecto ejecutivo por su mayor alcance y monto asignado — zona Vivar (30% de avance en proyecto ejecutivo) y zona Agua Azul. • Ámbito Ciudad Histórica (7 proyectos): el 100% (7 de 7) ya inició obra y se encuentra en ejecución activa, previendo reportar obras concluidas en la siguiente sesión. Dirección de Presupuesto Participativo Dirección General de Obra Pública Ciudad Histórica de León Zona Vivar Zona Agua Azul Exhorto para instalar Comités de Contraloría Social (COCOSOP) antes del inicio de cada obra Adquisiciones y Contraloría Evita que la vigilancia ciudadana llegue cuando la obra pública ya está avanzada o por concluir, fortaleciendo la rendición de cuentas en las 74 obras comunitarias y en los ámbitos educativo y ciudad histórica. Contraloría Municipal (Gabriela Castillo García) reportó que los 72 COCOSOP de 2025 concluyeron al 100% sus actividades. Para 2026, de 74 obras proyectadas se han intervenido 40 (25 comités abiertos y 15 concluidos), sin que se hayan presentado reportes o incidencias en el periodo. Contraloría Municipal Dirección General de Obra Pública Dirección de Presupuesto Participativo Comités de Contraloría Social (COCOSOP) 2025 y 2026"
+    },
+    {
+      "slug": "2026-12-10-unidas-patrimonio-servicios-publicos-movilidad",
+      "videoId": "4WOKxGbgSi0",
+      "url": "https://www.youtube.com/watch?v=4WOKxGbgSi0",
+      "titulo": "Comisiones Unidas de Patrimonio y Servicios Públicos | 10 de diciembre de 2026",
+      "fecha": "2026-12-10",
+      "tipoSesion": "Sesión Ordinaria",
+      "duracionSegundos": 2520,
+      "duracionTexto": "42:00",
+      "organoPrincipalId": "comisiones-unidas",
+      "comisionesIds": [
+        "patrimonio",
+        "servicios-publicos-movilidad",
+        "comisiones-unidas"
+      ],
+      "resumenCorto": "En Comisiones Unidas de Patrimonio y Servicios Públicos/Movilidad, el SIAP presentó para conocimiento la actualización tarifaria 2027 de recolección de residuos (GISA +8.51% en Zona A y PASA +5.74% en Zonas B y C sobre 456,075 hogares) y se aprobó por unanimidad el dictamen de actualización tarifaria 2027 del Relleno Sanitario El Verde acotado al tope inflacionario de Banxico (3.2619%).",
+      "totalPuntosOrden": 4,
+      "totalAsuntos": 2,
+      "asuntosAlta": 2,
+      "impactoImplan": true,
+      "archivos": {
+        "transcripcionMd": "./archivos/2026-12-10-unidas-patrimonio-servicios-publicos-movilidad/01-transcripcion-resumen.md",
+        "asuntosMd": "./archivos/2026-12-10-unidas-patrimonio-servicios-publicos-movilidad/02-asuntos-importantes.md",
+        "transcripcionPdf": "./archivos/2026-12-10-unidas-patrimonio-servicios-publicos-movilidad/01-transcripcion-resumen.pdf",
+        "asuntosPdf": "./archivos/2026-12-10-unidas-patrimonio-servicios-publicos-movilidad/02-asuntos-importantes.pdf"
+      },
+      "asuntosPreview": [
+        {
+          "id": "unidas-20261210-01",
+          "titulo": "Actualización tarifaria 2027 del servicio concesionado de recolección de residuos sólidos (Zonas A, B y C)",
+          "ejeTematico": "Movilidad y Servicios Públicos",
+          "relevancia": "Alta",
+          "resolucion": "Conocimiento",
+          "impactoImplan": true,
+          "inicioSegundos": 924,
+          "porQueImporta": "Impacta directamente el gasto operativo municipal de 2027 para la recolección de residuos de 456,075 viviendas en toda la ciudad, con incrementos superiores a la inflación general por la ponderación del salario mínimo en los títulos de concesión vigentes hasta 2034.",
+          "dependencias": [
+            "SIAP",
+            "Tesorería Municipal",
+            "Comisión de Patrimonio",
+            "Comisión de Servicios Públicos y Movilidad"
+          ]
+        },
+        {
+          "id": "unidas-20261210-02",
+          "titulo": "Dictamen aprobado: actualización tarifaria 2027 del Relleno Sanitario El Verde (tope Banxico 3.2619%)",
+          "ejeTematico": "Medio Ambiente y Parques",
+          "relevancia": "Alta",
+          "resolucion": "Aprobado por unanimidad",
+          "impactoImplan": true,
+          "inicioSegundos": 1840,
+          "porQueImporta": "Autoriza las tarifas 2027 de disposición final de residuos sólidos de León en el Relleno Sanitario El Verde aplicando el candado antiinflacionario contractual (3.2619%), protegiendo las finanzas municipales y el cumplimiento de la NOM-083-SEMARNAT-2003.",
+          "dependencias": [
+            "SIAP",
+            "Tesorería Municipal",
+            "Promotora Ambiental (PASA)"
+          ]
+        }
+      ],
+      "textoBusqueda": "Comisiones Unidas de Patrimonio y Servicios Públicos | 10 de diciembre de 2026 En Comisiones Unidas de Patrimonio y Servicios Públicos/Movilidad, el SIAP presentó para conocimiento la actualización tarifaria 2027 de recolección de residuos (GISA +8.51% en Zona A y PASA +5.74% en Zonas B y C sobre 456,075 hogares) y se aprobó por unanimidad el dictamen de actualización tarifaria 2027 del Relleno Sanitario El Verde acotado al tope inflacionario de Banxico (3.2619%). Designación de presidencia y secretaría de Comisiones Unidas y apertura Se eligió por unanimidad al síndico Román Cifuentes Negrete como presidente y a la regidora Luz Graciela Rodríguez Martínez como secretaria de las Comisiones Unidas, iniciando a las 12:08 horas. Pase de lista, declaración de quórum y aprobación del orden del día Se confirmó quórum legal (9 a 10 integrantes presentes entre sala y chat) y se aprobó por unanimidad el orden del día de cuatro puntos. Presentación para conocimiento: actualización tarifaria 2027 de recolección y traslado de residuos sólidos (GISA y PASA) El director del SIAP presentó las fórmulas paramétricas validadas por Tesorería Municipal para las tres zonas de León (Zona A +8.51%; Zonas B y C +5.74%) y un comparativo nacional de tarifas. Discusión y dictaminación: actualización tarifaria 2027 del Relleno Sanitario El Verde (PASA) Aprobación unánime del ajuste de 3.2619% (tope inflacionario Banxico) para la tarifa municipal ($130.68 con IVA/t), tarifa a particulares ($238.22 con IVA/t) y derechos municipales ($26,816.84). Actualización tarifaria 2027 del servicio concesionado de recolección de residuos sólidos (Zonas A, B y C) Movilidad y Servicios Públicos Impacta directamente el gasto operativo municipal de 2027 para la recolección de residuos de 456,075 viviendas en toda la ciudad, con incrementos superiores a la inflación general por la ponderación del salario mínimo en los títulos de concesión vigentes hasta 2034. El pago municipal es estrictamente por tonelada pesada y recolectada (sin pagos fijos por turnos ni disponibilidad) bajo títulos de concesión derivados de las bases de 2014 (repuestos por orden del Tribunal de lo Contencioso en 2017, vigentes hasta 2034): • Zona A — GISA (título 001/2014, 163,192 viviendas): fórmula 15% combustibles, 35% salario mínimo, 50% INPC. Incremento de 8.51% (+$71.34/t), pasando de $838.53 a $909.87 + IVA por tonelada (vs. 6.38% en 2026). • Zona B — PASA (título 002/2014, 145,857 viviendas): fórmula 26% combustibles, 30% salario mínimo, 44% inflación. Incremento de 5.74% (+$46.13/t), pasando de $803.03 a $849.16 + IVA por tonelada. • Zona C — PASA (título 003/2014, 147,026 viviendas): misma fórmula (+5.74%, +$45.14/t), pasando de $785.72 a $830.86 + IVA por tonelada. La Tesorería Municipal validó aritmética e índices oficiales (INEGI y CONASAMI) mediante los oficios TM/1814/2026, TML/1770/2026 y TML/1772/2026. SIAP Tesorería Municipal Comisión de Patrimonio Comisión de Servicios Públicos y Movilidad Zonas de recolección A, B y C de León Títulos de concesión 001/2014, 002/2014 y 003/2014 (vigencia 2034) Dictamen aprobado: actualización tarifaria 2027 del Relleno Sanitario El Verde (tope Banxico 3.2619%) Medio Ambiente y Parques Autoriza las tarifas 2027 de disposición final de residuos sólidos de León en el Relleno Sanitario El Verde aplicando el candado antiinflacionario contractual (3.2619%), protegiendo las finanzas municipales y el cumplimiento de la NOM-083-SEMARNAT-2003. Concesión SPM/CRS/01-2000 otorgada a Promotora Ambiental, S.A.B. de C.V. (PASA), prorrogada por 15 años en enero de 2016 con vigencia hasta 2031. La condición décima primera pondera 50% variación de costos operativos de PASA (5.74% → 2.87%) y 50% variación del presupuesto municipal de egresos (1.38% → 0.69%), resultando 3.56% teórico; al rebasar la inflación determinada por Banco de México (3.2619%), se aplicó el tope de 3.2619% (inferior al 3.76% de 2026): • Tarifa Municipio de León: de $126.54 a $130.68 con IVA por tonelada (+$4.14). • Tarifa particulares: de $230.69 a $238.22 con IVA por tonelada (+$7.53). • Derechos municipales (fracc. XIV, párrafo 6°): de $25,970.22 a $26,816.84 (+$846.62). Avalado por Tesorería Municipal (oficio TML/1771/2026) y aprobado en la 11ª sesión ordinaria del Consejo Directivo del SIAP (20 nov 2026, acuerdos CD-2026-090, 091 y 092). SIAP Tesorería Municipal Promotora Ambiental (PASA) Relleno Sanitario El Verde Título de concesión SPM/CRS/01-2000 (vigencia 2031) NOM-083-SEMARNAT-2003"
+    },
+    {
+      "slug": "2026-12-08-pleno-ayuntamiento",
+      "videoId": "iq_Owu59-yM",
+      "url": "https://www.youtube.com/watch?v=iq_Owu59-yM",
+      "titulo": "Sesión Ordinaria del H. Ayuntamiento | 8 de diciembre de 2026",
+      "fecha": "2026-12-08",
+      "tipoSesion": "Sesión Ordinaria",
+      "duracionSegundos": 2540,
+      "duracionTexto": "42:20",
+      "organoPrincipalId": "pleno",
+      "comisionesIds": [
+        "pleno"
+      ],
+      "resumenCorto": "El Pleno aprobó el calendario de sesiones ordinarias 2027, los límites y montos máximos de contratación 2027 (incluyendo montos específicos para IMPLAN), tres dictámenes de Desarrollo Urbano/IMPLAN/FIDOC (uso de suelo I-2 en San Isidro de los López, propuestas ciudadanas COPLADEM 2026 y facultades fiscales de FIDOC) y desahogó dos asuntos generales clave sobre licitaciones de la Feria Estatal de León y el impacto del salario mínimo y jornada laboral en MiPyMEs.",
+      "totalPuntosOrden": 7,
+      "totalAsuntos": 7,
+      "asuntosAlta": 5,
+      "impactoImplan": true,
+      "archivos": {
+        "transcripcionMd": "./archivos/2026-12-08-pleno-ayuntamiento/01-transcripcion-resumen.md",
+        "asuntosMd": "./archivos/2026-12-08-pleno-ayuntamiento/02-asuntos-importantes.md",
+        "transcripcionPdf": "./archivos/2026-12-08-pleno-ayuntamiento/01-transcripcion-resumen.pdf",
+        "asuntosPdf": "./archivos/2026-12-08-pleno-ayuntamiento/02-asuntos-importantes.pdf"
+      },
+      "asuntosPreview": [
+        {
+          "id": "pleno-20261208-01",
+          "titulo": "Límites y montos máximos de adquisiciones y contrataciones para el ejercicio fiscal 2027 (incluye montos específicos para IMPLAN)",
+          "ejeTematico": "Hacienda y Presupuesto",
+          "relevancia": "Alta",
+          "resolucion": "Aprobado por mayoría",
+          "impactoImplan": true,
+          "inicioSegundos": 844,
+          "porQueImporta": "Define las reglas presupuestales y umbrales de contratación pública vigentes durante todo 2027 para la Administración Centralizada y expresamente para el IMPLAN, SAPAL, Feria, Explora y demás organismos paramunicipales.",
+          "dependencias": [
+            "Comité de Adquisiciones",
+            "IMPLAN",
+            "SAPAL",
+            "Patronato de la Feria",
+            "Explora",
+            "Tesorería Municipal"
+          ]
+        },
+        {
+          "id": "pleno-20261208-02",
+          "titulo": "Aprobación de propuestas ciudadanas de la consulta institucional COPLADEM 2026",
+          "ejeTematico": "Planeación Urbana e IMPLAN",
+          "relevancia": "Alta",
+          "resolucion": "Aprobado por unanimidad",
+          "impactoImplan": true,
+          "inicioSegundos": 1185,
+          "porQueImporta": "Faculta formalmente al IMPLAN como Secretario Técnico del COPLADEM para dar seguimiento jurídico y administrativo a los estudios, obras, programas y proyectos derivados de la consulta institucional 2026.",
+          "dependencias": [
+            "IMPLAN (Secretario Técnico del COPLADEM)",
+            "Dirección General de Desarrollo Social",
+            "Secretaría de Fortalecimiento Social"
+          ]
+        },
+        {
+          "id": "pleno-20261208-03",
+          "titulo": "Asignación de uso de suelo a Industria de Intensidad Media (I-2) en San Isidro de los López",
+          "ejeTematico": "Planeación Urbana e IMPLAN",
+          "relevancia": "Media",
+          "resolucion": "Aprobado por unanimidad",
+          "impactoImplan": true,
+          "inicioSegundos": 1096,
+          "porQueImporta": "Reclasifica suelo de Reserva para el Crecimiento (RC) a Industria de Intensidad Media (I-2) e instruye directamente al IMPLAN a gestionar su inscripción en el Registro Público de la Propiedad.",
+          "dependencias": [
+            "IMPLAN",
+            "Comisión de Desarrollo Urbano, IMPLAN y Obra Pública"
+          ]
+        },
+        {
+          "id": "pleno-20261208-04",
+          "titulo": "Actualización de facultades fiscales delegadas al FIDOC (contribuciones de mejoras)",
+          "ejeTematico": "Normatividad y Reglamentos",
+          "relevancia": "Alta",
+          "resolucion": "Aprobado por unanimidad",
+          "impactoImplan": false,
+          "inicioSegundos": 1246,
+          "porQueImporta": "Armoniza el marco fiscal del Fideicomiso de Obras por Cooperación (FIDOC) con la Ley Hacendaria Municipal para determinar créditos fiscales por obra pública, ejecutar cobros y otorgar descuentos en recargos.",
+          "dependencias": [
+            "FIDOC",
+            "Tesorería Municipal"
+          ]
+        },
+        {
+          "id": "pleno-20261208-05",
+          "titulo": "Debate y turno a Contraloría por licitación de servicios de logística de la Feria Estatal de León",
+          "ejeTematico": "Adquisiciones y Contraloría",
+          "relevancia": "Alta",
+          "resolucion": "Remitido a Contraloría",
+          "impactoImplan": false,
+          "inicioSegundos": 1405,
+          "porQueImporta": "Cuestiona la legalidad y transparencia de una licitación de servicios de logística para la Feria 2027 (bajo Capítulo 3000) por presunta subcontratación simulada y exposición de datos personales, derivando en instrucción presidencial de revisión por Contraloría antes del fallo.",
+          "dependencias": [
+            "Patronato de la Feria Estatal de León",
+            "Contraloría Municipal"
+          ]
+        },
+        {
+          "id": "pleno-20261208-06",
+          "titulo": "Llamado al IMPLAN (Agenda 2050) y al Cabildo por impacto de alza al salario mínimo (+10.5%) y jornada de 46 horas en MiPyMEs",
+          "ejeTematico": "Desarrollo Económico y Turismo",
+          "relevancia": "Alta",
+          "resolucion": "Informativo / Exhorto",
+          "impactoImplan": true,
+          "inicioSegundos": 2175,
+          "porQueImporta": "Solicita expresamente al IMPLAN incorporar en la agenda de futuro León 2050 estrategias de productividad, atracción de inversiones y desarrollo de talento ante un incremento estimado del 15.3% en costos laborales directos para la economía formal.",
+          "dependencias": [
+            "IMPLAN",
+            "Comisión de Desarrollo Económico",
+            "Comisión de Educación y Cultura"
+          ]
+        },
+        {
+          "id": "pleno-20261208-07",
+          "titulo": "Aprobación del calendario oficial de sesiones ordinarias del H. Ayuntamiento 2027",
+          "ejeTematico": "Seguridad y Gobierno",
+          "relevancia": "Media",
+          "resolucion": "Aprobado por unanimidad",
+          "impactoImplan": false,
+          "inicioSegundos": 715,
+          "porQueImporta": "Fija la agenda anual completa de sesiones ordinarias del Pleno para 2027, útil para planificar el seguimiento de dictámenes e informes de todo el año.",
+          "dependencias": [
+            "Secretaría del H. Ayuntamiento",
+            "Presidencia Municipal"
+          ]
+        }
+      ],
+      "textoBusqueda": "Sesión Ordinaria del H. Ayuntamiento | 8 de diciembre de 2026 El Pleno aprobó el calendario de sesiones ordinarias 2027, los límites y montos máximos de contratación 2027 (incluyendo montos específicos para IMPLAN), tres dictámenes de Desarrollo Urbano/IMPLAN/FIDOC (uso de suelo I-2 en San Isidro de los López, propuestas ciudadanas COPLADEM 2026 y facultades fiscales de FIDOC) y desahogó dos asuntos generales clave sobre licitaciones de la Feria Estatal de León y el impacto del salario mínimo y jornada laboral en MiPyMEs. Lista de asistencia y declaración de quórum Se pasó lista a síndicos y regidores presentes y se declaró existencia de quórum legal para sesionar válidamente. Lectura y aprobación del orden del día y registro de asuntos generales Aprobación unánime del orden del día. Se registraron dos asuntos generales: licitaciones de la Feria (Regidora Vanessa Montes de Oca) y salario mínimo/jornada laboral de 46 horas (Regidor Luis Gerardo González García). Aprobación de actas de sesiones anteriores (26 de noviembre y 4 de diciembre de 2026) Se sometieron a consideración las actas de la sesión ordinaria del 26 de noviembre y extraordinaria del 4 de diciembre de 2026 sin comentarios adicionales. Calendario de sesiones ordinarias del H. Ayuntamiento para 2027 Propuesta de la Presidenta Municipal para sesionar a las 9:00 horas los segundos y cuartos jueves de cada mes durante 2027 (con ajustes en marzo y octubre, concluyendo el 7 de octubre de 2027). Límites y montos máximos para procedimientos de contratación 2027 Dictamen del Comité de Adquisiciones que establece los topes (sin IVA) de adjudicación directa, licitación restringida y licitación pública para Administración Centralizada, IMPLAN y Bomberos, SAPAL/Feria/Explora y resto de paramunicipales del 1 de enero al 31 de diciembre de 2027. Informe de Comisiones: 3 dictámenes de Desarrollo Urbano, IMPLAN y Obra Pública Se aprobaron por unanimidad: (1) asignación de uso de suelo I-2 en San Isidro de los López (5,835.41 m²), (2) propuestas ciudadanas de la consulta COPLADEM 2026 con facultades al IMPLAN, y (3) actualización de facultades fiscales delegadas al FIDOC. Asuntos generales: licitación de logística de la Feria y competitividad ante salario mínimo 2027 Debate sobre presunta simulación en licitación de logística de la Feria Estatal de León (remitido a Contraloría Municipal) y llamado a fortalecer a las MiPyMEs y la agenda León 2050 ante el alza salarial de 10.5% y la jornada de 46 horas. Límites y montos máximos de adquisiciones y contrataciones para el ejercicio fiscal 2027 (incluye montos específicos para IMPLAN) Hacienda y Presupuesto Define las reglas presupuestales y umbrales de contratación pública vigentes durante todo 2027 para la Administración Centralizada y expresamente para el IMPLAN, SAPAL, Feria, Explora y demás organismos paramunicipales. El dictamen del Comité de Adquisiciones fija cuatro tabuladores (montos sin IVA, vigentes del 1 de enero al 31 de diciembre de 2027): • Administración Pública Centralizada: Adjudicación directa de $1 a $2,081,296; licitación restringida de $2,081,296.01 a $3,793,753; licitación pública de $3,793,753.01 en adelante. • IMPLAN y Patronato de Bomberos: Adjudicación directa de $1 a $1,554,387; licitación restringida de $1,554,387.01 a $2,766,280; licitación pública de $2,766,280.01 en adelante. • Patronato de la Feria, Explora y SAPAL: Adjudicación directa de $1 a $1,844,186; licitación restringida de $1,844,186.01 a $3,082,425; licitación pública de $3,082,425.01 en adelante. • Resto de paramunicipales y organismos autónomos: Adjudicación directa de $1 a $645,467; licitación restringida de $645,467.01 a $1,962,271; licitación pública de $1,962,271.01 en adelante. Comité de Adquisiciones IMPLAN SAPAL Patronato de la Feria Explora Tesorería Municipal Artículo 25 del Reglamento de Adquisiciones, Enajenaciones, Arrendamientos, Comodatos y Contratación de Servicios Publicación en POEG Aprobación de propuestas ciudadanas de la consulta institucional COPLADEM 2026 Planeación Urbana e IMPLAN Faculta formalmente al IMPLAN como Secretario Técnico del COPLADEM para dar seguimiento jurídico y administrativo a los estudios, obras, programas y proyectos derivados de la consulta institucional 2026. Dictamen presentado por la Comisión de Desarrollo Urbano, Ordenamiento Ecológico y Territorial, IMPLAN y Obra Pública que aprueba el paquete de propuestas ciudadanas (estudios, obras, programas, proyectos y acciones de gobierno municipal) integradas en el anexo único del proceso COPLADEM 2026. IMPLAN (Secretario Técnico del COPLADEM) Dirección General de Desarrollo Social Secretaría de Fortalecimiento Social Reglamento del Consejo de Planeación de Desarrollo Municipal (COPLADEM) de León, Guanajuato Asignación de uso de suelo a Industria de Intensidad Media (I-2) en San Isidro de los López Planeación Urbana e IMPLAN Reclasifica suelo de Reserva para el Crecimiento (RC) a Industria de Intensidad Media (I-2) e instruye directamente al IMPLAN a gestionar su inscripción en el Registro Público de la Propiedad. Se aprueba la asignación de uso de suelo para un inmueble de 5,835.41 m² identificado en carretera Santa Ana del Conde (división 2 del predio rústico El Chorizo, actualmente colonia/comunidad San Isidro de los López), sujeto al cumplimiento de las condicionantes técnicas del anexo 2. IMPLAN Comisión de Desarrollo Urbano, IMPLAN y Obra Pública Carretera Santa Ana del Conde San Isidro de los López (predio El Chorizo) Artículo 128-G del CODUT Actualización de facultades fiscales delegadas al FIDOC (contribuciones de mejoras) Normatividad y Reglamentos Armoniza el marco fiscal del Fideicomiso de Obras por Cooperación (FIDOC) con la Ley Hacendaria Municipal para determinar créditos fiscales por obra pública, ejecutar cobros y otorgar descuentos en recargos. Modifica las fracciones I, II y V del acuerdo de Ayuntamiento del 16 de diciembre de 2025 (publicado en POEG el 26 de enero de 2026), delegando al titular de la Dirección General del FIDOC (fideicomiso 130060) facultades para: (1) determinar créditos fiscales por contribuciones de mejoras (art. 186 Ley Hacendaria Municipal), (2) llevar a cabo el procedimiento administrativo de ejecución y embargo ante omisión de pago (arts. 268–286 y 296–319), y (3) otorgar descuentos en recargos. FIDOC Tesorería Municipal Ley Hacendaria Municipal para el Estado de Guanajuato (arts. 20, 21, 186, 268–286, 296–319) POEG y Gaceta Municipal Debate y turno a Contraloría por licitación de servicios de logística de la Feria Estatal de León Adquisiciones y Contraloría Cuestiona la legalidad y transparencia de una licitación de servicios de logística para la Feria 2027 (bajo Capítulo 3000) por presunta subcontratación simulada y exposición de datos personales, derivando en instrucción presidencial de revisión por Contraloría antes del fallo. La regidora Vanessa Montes de Oca señaló que el 4 de diciembre concursaron exactamente las mismas tres empresas del estudio de mercado (una constructora, una proveedora de equipo médico vinculada a una agencia de un extrabajador de la Feria y una persona física del giro) y que, según la junta de aclaraciones del 1 de diciembre, la Feria aportaría uniformes, radios, base de datos de personal en un Drive y supervisión directa. Además, el 7 de diciembre se declaró desierta por faltar $1,273 en una fianza tras abrir primero el sobre de la persona física. En respuesta, se argumentó que el artículo 10 de la Ley de Disciplina Financiera topa el crecimiento del Capítulo 1000 en ~6% (de $62,612,525 en 2026 a $66,424,062.46 en 2027, margen de $3.81M), mientras las presiones salariales y laborales (138 plazas de planta, alza al salario mínimo, 2 plazas nuevas y jubilaciones) suman alrededor de $9M, obligando a contratar logística externa por Capítulo 3000. Patronato de la Feria Estatal de León Contraloría Municipal Fallo previsto para 14 de diciembre de 2026 Artículo 10 de la Ley de Disciplina Financiera Llamado al IMPLAN (Agenda 2050) y al Cabildo por impacto de alza al salario mínimo (+10.5%) y jornada de 46 horas en MiPyMEs Desarrollo Económico y Turismo Solicita expresamente al IMPLAN incorporar en la agenda de futuro León 2050 estrategias de productividad, atracción de inversiones y desarrollo de talento ante un incremento estimado del 15.3% en costos laborales directos para la economía formal. El regidor Luis Gerardo González García expuso que, aunque el aumento del 10.5% al salario mínimo y la entrada en vigor de la jornada laboral de 46 horas son justos, en conjunto representan cerca de 15.3% más de costo directo (sin contar carga social) para micro, pequeñas y medianas empresas formales, con riesgo de cierre, despidos o desplazamiento hacia la informalidad. IMPLAN Comisión de Desarrollo Económico Comisión de Educación y Cultura Agenda Futuro León 2050 (PMD 2050) Apoyo a MiPyMEs y economía formal Aprobación del calendario oficial de sesiones ordinarias del H. Ayuntamiento 2027 Seguridad y Gobierno Fija la agenda anual completa de sesiones ordinarias del Pleno para 2027, útil para planificar el seguimiento de dictámenes e informes de todo el año. Las sesiones ordinarias se celebrarán a las 9:00 horas los segundos y cuartos jueves de cada mes (con excepción de marzo y octubre): 14 y 28 de enero; 11 y 25 de febrero; 11 y 18 de marzo; 8 y 22 de abril; 13 y 23 de mayo; 10 y 24 de junio; 8 y 22 de julio; 12 y 26 de agosto; 9 y 23 de septiembre; y 7 de octubre de 2027. Secretaría del H. Ayuntamiento Presidencia Municipal Artículos 26 fracc. XXVII y 110 de la Ley para el Gobierno y Administración de los Municipios del Estado de Guanajuato"
+    }
+  ]
+}

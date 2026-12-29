@@ -1,0 +1,228 @@
+{
+  "fuenteOficial": "https://leon.gob.mx/sesion-ayuntamiento-en-linea.php",
+  "canalYouTube": {
+    "nombre": "Secretaría del Ayuntamiento León",
+    "handle": "@secretariadelayuntamientol6940",
+    "channelId": "UCJY_a0e60Gb_k2BMjfqYbiA",
+    "streamsUrl": "https://www.youtube.com/@secretariadelayuntamientol6940/streams",
+    "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJY_a0e60Gb_k2BMjfqYbiA"
+  },
+  "pleno": {
+    "id": "pleno",
+    "numero": "Pleno",
+    "nombre": "Sesiones del H. Ayuntamiento de León",
+    "nombreCorto": "H. Ayuntamiento (Pleno)",
+    "urlOficial": "https://leon.gob.mx/sesion-ayuntamiento-en-linea.php",
+    "color": "#0F3D6E",
+    "aliases": [
+      "sesión de ayuntamiento",
+      "sesion de ayuntamiento",
+      "sesión ordinaria del h. ayuntamiento",
+      "sesión extraordinaria del h. ayuntamiento",
+      "sesión solemne del h. ayuntamiento",
+      "h. ayuntamiento",
+      "pleno del ayuntamiento"
+    ]
+  },
+  "comisiones": [
+    {
+      "id": "patrimonio",
+      "romano": "I",
+      "orden": 1,
+      "oficialId": 96,
+      "nombre": "I. Comisión de Patrimonio, Cuenta Pública y Desarrollo Institucional",
+      "nombreCorto": "Patrimonio, Cuenta Pública y Desarrollo Institucional",
+      "urlOficial": "https://leon.gob.mx/sesion-ayuntamiento-comision.php?comision=96",
+      "color": "#1E4E79",
+      "aliases": ["patrimonio", "cuenta pública", "cuenta publica", "hacienda", "desarrollo institucional"]
+    },
+    {
+      "id": "gobierno-seguridad",
+      "romano": "II",
+      "orden": 2,
+      "oficialId": 97,
+      "nombre": "II. Comisión de Gobierno, Seguridad Pública, Academia Metropolitana, Tránsito y Prevención del Delito",
+      "nombreCorto": "Gobierno, Seguridad Pública y Tránsito",
+      "urlOficial": "https://leon.gob.mx/sesion-ayuntamiento-comision.php?comision=97",
+      "color": "#2C3E50",
+      "aliases": ["gobierno", "seguridad pública", "seguridad publica", "academia metropolitana", "tránsito", "transito", "prevención del delito"]
+    },
+    {
+      "id": "desarrollo-urbano-implan",
+      "romano": "III",
+      "orden": 3,
+      "oficialId": 98,
+      "nombre": "III. Comisión de Desarrollo Urbano, Ordenamiento Ecológico y Territorial, IMPLAN y Obra Pública",
+      "nombreCorto": "Desarrollo Urbano, IMPLAN y Obra Pública",
+      "urlOficial": "https://leon.gob.mx/sesion-ayuntamiento-comision.php?comision=98",
+      "color": "#0F766E",
+      "destacadaImplan": true,
+      "aliases": ["desarrollo urbano", "ordenamiento ecológico", "ordenamiento territorial", "implan", "obra pública", "obra publica"]
+    },
+    {
+      "id": "desarrollo-social",
+      "romano": "IV",
+      "orden": 4,
+      "oficialId": 99,
+      "nombre": "IV. Comisión de Desarrollo Social, Desarrollo Rural, Asistencia Social, Juventud, Indígenas y Afromexicanos",
+      "nombreCorto": "Desarrollo Social, Rural y Asistencia Social",
+      "urlOficial": "https://leon.gob.mx/sesion-ayuntamiento-comision.php?comision=99",
+      "color": "#B45309",
+      "aliases": ["desarrollo social", "desarrollo rural", "asistencia social", "juventud", "indígenas", "afromexicanos"]
+    },
+    {
+      "id": "desarrollo-economico",
+      "romano": "V",
+      "orden": 5,
+      "oficialId": 100,
+      "nombre": "V. Comisión de Desarrollo Económico, Innovación y Turismo",
+      "nombreCorto": "Desarrollo Económico, Innovación y Turismo",
+      "urlOficial": "https://leon.gob.mx/sesion-ayuntamiento-comision.php?comision=100",
+      "color": "#0B7285",
+      "aliases": ["desarrollo económico", "desarrollo economico", "innovación", "innovacion", "turismo"]
+    },
+    {
+      "id": "contraloria",
+      "romano": "VI",
+      "orden": 6,
+      "oficialId": 101,
+      "nombre": "VI. Comisión de la Contraloría, Transparencia y Combate a la Corrupción",
+      "nombreCorto": "Contraloría, Transparencia y Combate a la Corrupción",
+      "urlOficial": "https://leon.gob.mx/sesion-ayuntamiento-comision.php?comision=101",
+      "color": "#475569",
+      "aliases": ["contraloría", "contraloria", "transparencia", "combate a la corrupción", "corrupcion"]
+    },
+    {
+      "id": "igualdad-genero",
+      "romano": "VII",
+      "orden": 7,
+      "oficialId": 102,
+      "nombre": "VII. Comisión de Igualdad de Género y no Discriminación",
+      "nombreCorto": "Igualdad de Género y no Discriminación",
+      "urlOficial": "https://leon.gob.mx/sesion-ayuntamiento-comision.php?comision=102",
+      "color": "#7C3AED",
+      "aliases": ["igualdad de género", "igualdad de genero", "no discriminación", "género", "genero"]
+    },
+    {
+      "id": "servicios-publicos-movilidad",
+      "romano": "VIII",
+      "orden": 8,
+      "oficialId": 103,
+      "nombre": "VIII. Comisión de Servicios Públicos Municipales y Movilidad",
+      "nombreCorto": "Servicios Públicos Municipales y Movilidad",
+      "urlOficial": "https://leon.gob.mx/sesion-ayuntamiento-comision.php?comision=103",
+      "color": "#0369A1",
+      "aliases": ["servicios públicos", "servicios publicos", "movilidad"]
+    },
+    {
+      "id": "educacion-cultura",
+      "romano": "IX",
+      "orden": 9,
+      "oficialId": 104,
+      "nombre": "IX. Comisión de Educación y Cultura",
+      "nombreCorto": "Educación y Cultura",
+      "urlOficial": "https://leon.gob.mx/sesion-ayuntamiento-comision.php?comision=104",
+      "color": "#4338CA",
+      "aliases": ["educación", "educacion", "cultura"]
+    },
+    {
+      "id": "proteccion-nna",
+      "romano": "X",
+      "orden": 10,
+      "oficialId": 105,
+      "nombre": "X. Comisión de Protección de Niñas, Niños y Adolescentes",
+      "nombreCorto": "Protección de Niñas, Niños y Adolescentes",
+      "urlOficial": "https://leon.gob.mx/sesion-ayuntamiento-comision.php?comision=105",
+      "color": "#BE185D",
+      "aliases": ["protección de niños", "proteccion de ninos", "niñas, niños y adolescentes", "sipinna", "derechos niños"]
+    },
+    {
+      "id": "derechos-humanos",
+      "romano": "XI",
+      "orden": 11,
+      "oficialId": 106,
+      "nombre": "XI. Comisión de Derechos Humanos, Grupos en Situación de Vulnerabilidad y Discapacidad",
+      "nombreCorto": "Derechos Humanos, Vulnerabilidad y Discapacidad",
+      "urlOficial": "https://leon.gob.mx/sesion-ayuntamiento-comision.php?comision=106",
+      "color": "#9D174D",
+      "aliases": ["derechos humanos", "vulnerabilidad", "discapacidad"]
+    },
+    {
+      "id": "salud-deporte",
+      "romano": "XII",
+      "orden": 12,
+      "oficialId": 107,
+      "nombre": "XII. Comisión de Salud, Deporte y Recreación",
+      "nombreCorto": "Salud, Deporte y Recreación",
+      "urlOficial": "https://leon.gob.mx/sesion-ayuntamiento-comision.php?comision=107",
+      "color": "#047857",
+      "aliases": ["salud", "deporte", "recreación", "recreacion"]
+    },
+    {
+      "id": "medio-ambiente",
+      "romano": "XIII",
+      "orden": 13,
+      "oficialId": 108,
+      "nombre": "XIII. Comisión de Medio Ambiente y Sistema de Parques",
+      "nombreCorto": "Medio Ambiente y Sistema de Parques",
+      "urlOficial": "https://leon.gob.mx/sesion-ayuntamiento-comision.php?comision=108",
+      "color": "#15803D",
+      "aliases": ["medio ambiente", "sistema de parques", "parques"]
+    },
+    {
+      "id": "presupuesto-participativo",
+      "romano": "XIV",
+      "orden": 14,
+      "oficialId": 109,
+      "nombre": "XIV. Comisión de Presupuesto Participativo",
+      "nombreCorto": "Presupuesto Participativo",
+      "urlOficial": "https://leon.gob.mx/sesion-ayuntamiento-comision.php?comision=109",
+      "color": "#C2410C",
+      "aliases": ["presupuesto participativo", "participa león", "participa leon"]
+    },
+    {
+      "id": "comite-adquisiciones",
+      "romano": "XV",
+      "orden": 15,
+      "oficialId": 110,
+      "nombre": "XV. Comité de Adquisiciones, Arrendamientos, Comodatos y Contratación de Servicios",
+      "nombreCorto": "Comité de Adquisiciones y Contratación de Servicios",
+      "urlOficial": "https://leon.gob.mx/sesion-ayuntamiento-comision.php?comision=110",
+      "color": "#5B6FAD",
+      "aliases": ["comité de adquisiciones", "comite de adquisiciones", "adquisiciones", "arrendamientos", "comodatos"]
+    },
+    {
+      "id": "comision-tecnica-especializada",
+      "romano": "XVI",
+      "orden": 16,
+      "oficialId": 111,
+      "nombre": "XVI. Comisión Técnica Especializada",
+      "nombreCorto": "Comisión Técnica Especializada",
+      "urlOficial": "https://leon.gob.mx/sesion-ayuntamiento-comision.php?comision=111",
+      "color": "#546A78",
+      "aliases": ["comisión técnica especializada", "comision tecnica especializada", "técnica especializada"]
+    },
+    {
+      "id": "comision-seleccion",
+      "romano": "XVII",
+      "orden": 17,
+      "oficialId": 112,
+      "nombre": "XVII. Comisión de Selección",
+      "nombreCorto": "Comisión de Selección",
+      "urlOficial": "https://leon.gob.mx/sesion-ayuntamiento-comision.php?comision=112",
+      "color": "#6D597A",
+      "aliases": ["comisión de selección", "comision de seleccion", "selección", "seleccion"]
+    },
+    {
+      "id": "comisiones-unidas",
+      "romano": "XVIII",
+      "orden": 18,
+      "oficialId": 113,
+      "nombre": "XVIII. Comisiones Unidas",
+      "nombreCorto": "Comisiones Unidas",
+      "urlOficial": "https://leon.gob.mx/sesion-ayuntamiento-comision.php?comision=113",
+      "color": "#1D4ED8",
+      "aliases": ["comisiones unidas", "unidas"]
+    }
+  ]
+}

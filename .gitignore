@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.venv/
+.DS_Store
+*.log
+tmp/
+*.tsbuildinfo
+public/data/
+public/archivos/
+data/sesiones/*/bloques-analisis.txt
