@@ -1,0 +1,135 @@
+{
+  "slug": "2026-11-09-desarrollo-economico",
+  "videoId": "ELeK9mZ3xDE",
+  "url": "https://www.youtube.com/watch?v=ELeK9mZ3xDE",
+  "titulo": "Comisión de Desarrollo Económico, Innovación y Turismo | 9 de noviembre de 2026",
+  "tituloOriginal": "Comisión de Desarrollo Económico | 9 de noviembre de 2026",
+  "fecha": "2026-11-09",
+  "tipoSesion": "Sesión Ordinaria",
+  "duracionSegundos": 2120,
+  "organoPrincipalId": "desarrollo-economico",
+  "comisionesIds": ["desarrollo-economico"],
+  "fuenteTranscripcion": "Transcripción automática en español de YouTube (953 segmentos), depurada y estructurada con glosario institucional de León.",
+  "resumenIntegral": {
+    "resumenCorto": "La Comisión aprobó por mayoría (5 a favor, 1 en contra) la dictaminación del contrato de servicios de decoración e iluminación navideña de gran formato 2026 con MK Illumination México (~$5 millones de pesos, bajo excepción del art. 7 fracc. IX) y recibió el informe 3T 2026 de Tecnologías de la Información y Gobierno Digital, que reportó 71.74% de avance en digitalización (33 de 46 trámites) y el estatus oficial del incidente de ciberseguridad en el SAC (carpeta 134557 ante Fiscalía).",
+    "parrafos": [
+      "La Comisión de Desarrollo Económico, Innovación y Turismo sesionó el 9 de noviembre de 2026 bajo la presidencia de la regidora María Valeria Aurelio Vázquez y la secretaría del regidor Luis Gerardo González García, concluyendo a las 12:40 horas sin asuntos generales registrados.",
+      "En el bloque de Hospitalidad y Turismo se debatió ampliamente la dictaminación del contrato con MK Illumination México, S. de R.L. de C.V. para el diseño, traslado, montaje, mantenimiento y desmontaje de iluminación y decoración navideña de gran escala 2026 (arrendamiento por ~33 días, monto señalado en debate de ~$5 millones de pesos). Ante cuestionamientos de la regidora Vanessa Montes de Oca sobre el monto y el estudio de mercado, DGAFE y la dirección explicaron que la partida 38201 (adornos navideños / gastos de orden social y cultural) se excluye automáticamente del Comité de Adquisiciones por el artículo 7 fracción IX del Reglamento, acordándose enviar el cuadro comparativo a los ediles; el dictamen se aprobó por mayoría (5 votos a favor y 1 en contra).",
+      "En el sexto punto del orden del día, el Ing. Carlos Alejandro Cárdenas Hernández, Director General de Tecnologías de la Información y Gobierno Digital, rindió el informe trimestral julio–septiembre 2026: reportó 33 de 46 trámites/procesos digitalizados (71.74% de la meta trianual 2024–2027), incluyendo comercio en vía pública, remodelación en mercados, almacén digital de salud, bajas TI con firma electrónica y el sistema PBR 2.0 de anteproyecto presupuestal.",
+      "El informe de Gobierno Digital incluyó el reporte oficial de ciberseguridad sobre el acceso no autorizado detectado el 30 de junio de 2026 (23:51 h) en el Sistema de Atención Ciudadana (SAC) mediante robo de credenciales legítimas de usuario, confirmando denuncia ante la Fiscalía del Estado (carpeta 134557), medidas inmediatas de contención y la implantación de segundo factor de autenticación (2FA) y protocolo de liberación en 9 pasos."
+    ]
+  },
+  "ordenDelDia": [
+    {
+      "numero": 1,
+      "titulo": "Discusión y dictaminación del contrato de decoración e iluminación navideña 2026 (MK Illumination México)",
+      "inicioSegundos": 0,
+      "resumen": "Debate sobre exclusión reglamentaria (art. 7 fracc. IX / partida 38201), monto (~$5M por 33 días de renta integral), envío del cuadro comparativo a ediles e impacto turístico reportado (+5% anual, 254,000 visitantes).",
+      "estatus": "Aprobado por mayoría (5–1)"
+    },
+    {
+      "numero": 2,
+      "titulo": "Informe trimestral julio–septiembre 2026 de la Dirección General de Tecnologías de la Información y Gobierno Digital",
+      "inicioSegundos": 1275,
+      "resumen": "Avance de 71.74% en digitalización (33/46 trámites, 6 en el 3T 2026 incluyendo PBR 2.0 y comercio en vía pública) y reporte oficial del incidente de ciberseguridad en el SAC (carpeta 134557).",
+      "estatus": "Conocimiento / Turnado al Pleno"
+    },
+    {
+      "numero": 3,
+      "titulo": "Asuntos generales y clausura",
+      "inicioSegundos": 2033,
+      "resumen": "Sin asuntos generales registrados; se instruyó a la Secretaría para la Reactivación Económica colaborar en el acta y se clausuró a las 12:40 horas.",
+      "estatus": "Clausurada"
+    }
+  ],
+  "asuntosImportantes": [
+    {
+      "id": "eco-20261109-01",
+      "titulo": "Aprobación por mayoría (5–1) del contrato de iluminación y decoración navideña de gran formato 2026 con MK Illumination México (~$5M)",
+      "ejeTematico": "Desarrollo Económico y Turismo",
+      "relevancia": "Alta",
+      "impactoImplan": false,
+      "resolucion": "Aprobado por mayoría",
+      "inicioSegundos": 0,
+      "porQueImporta": "Autoriza una contratación de alrededor de $5 millones de pesos bajo esquema de arrendamiento integral por ~33 días sin pasar por Comité de Adquisiciones, generando un debate de fondo sobre transparencia, comparativos de mercado y rentabilidad turística.",
+      "detalleTecnico": "Contrato de prestación de servicios con MK Illumination México, S. de R.L. de C.V. para diseño, elaboración, logística de traslado, montaje, mantenimiento y decoración de iluminación creativa de gran escala para la temporada navideña 2026 (el nacimiento monumental se maneja por separado con piezas propias resguardadas). La Dirección General de Hospitalidad y Turismo reportó que es el quinto año consecutivo del programa, con un crecimiento anual superior al 5% y la llegada de 254,000 visitantes. DGAFE y el área financiera sustentaron que, conforme a la Ley General de Contabilidad Gubernamental (partida 38201, gastos de orden social y cultural — adornos navideños), aplica de forma directa la exclusión del artículo 7 fracción IX del Reglamento de Adquisiciones.",
+      "debateYPosturas": "La regidora Vanessa Montes de Oca objetó gastar ~$5M cada año en renta por 33 días (~10 piezas, árbol ~$1.5M), pidió turnarlo al Comité de Adquisiciones o emitir dictamen de excepción con estudio de mercado, y solicitó compartir el cuadro comparativo (que la directora acordó remitir vía DGAFE). El regidor Luis Gerardo González García dio voto de confianza al servicio integral pidiendo comparar con otras ciudades para 2027, y el regidor Javier González Saavedra defendió el gasto como inversión por la derrama turística estimada.",
+      "votacionDetalle": "Aprobado por mayoría: 5 votos a favor (María Valeria Aurelio Vázquez, Luz Graciela Rodríguez Martínez, Javier González Saavedra, Desirée Ángel Rocha y Luis Gerardo González García) y 1 voto en contra (Vanessa Montes de Oca Mayagoitia).",
+      "cifrasYMontos": [
+        "Monto señalado en debate: ~$5,000,000 MXN (arrendamiento integral por ~33 días)",
+        "Visitantes reportados por Turismo en temporada: 254,000 (+5% anual)",
+        "Partida presupuestal: 38201 (gastos de orden social y cultural)"
+      ],
+      "dependencias": ["Dirección General de Hospitalidad y Turismo", "Secretaría para la Reactivación Económica", "DGAFE"],
+      "zonasOProyectos": ["Contrato con MK Illumination México, S. de R.L. de C.V.", "Artículo 7 fracc. IX del Reglamento de Adquisiciones"],
+      "seguimiento": "Envío del cuadro comparativo de investigación de mercado a los integrantes de la Comisión y formalización del servicio para temporada navideña 2026."
+    },
+    {
+      "id": "eco-20261109-02",
+      "titulo": "Informe oficial sobre incidente de ciberseguridad en el SAC (carpeta 134557 ante Fiscalía) y plan de blindaje digital",
+      "ejeTematico": "Seguridad y Gobierno",
+      "relevancia": "Alta",
+      "impactoImplan": false,
+      "resolucion": "Conocimiento",
+      "inicioSegundos": 1785,
+      "porQueImporta": "Documenta formalmente un acceso no autorizado al Sistema de Atención Ciudadana (SAC) con potencial extracción de datos, la denuncia penal en curso ante la Fiscalía estatal y los nuevos controles obligatorios de ciberseguridad para todas las plataformas municipales.",
+      "detalleTecnico": "Dentro del informe trimestral de Gobierno Digital (Ing. Carlos Alejandro Cárdenas Hernández), se precisaron los datos técnicos del incidente:\n• Detección: 30 de junio de 2026 a las 23:51 horas.\n• Vector / activo afectado: robo de credenciales legítimas de un usuario vigente sobre la plataforma SAC (Sistema de Atención Ciudadana).\n• Impacto y estatus legal: extracción potencial de datos; denuncia presentada ante la Fiscalía del Estado con carpeta de investigación 134557.\n• Contención y plan permanente: desactivación de cuenta, revocación masiva de sesiones, preservación de bitácoras, restricción temporal de acceso a red municipal, segmentación del SAC, rotación obligatoria de contraseñas, segundo factor de autenticación (2FA), hardening de servidores, sanitización de bases respaldadas y protocolo obligatorio de liberación de 9 pasos con revisiones semanales.",
+      "debateYPosturas": "Presentado para conocimiento y turnado al resto del H. Ayuntamiento sin observaciones adicionales en la sesión.",
+      "votacionDetalle": "Punto de conocimiento turnado al Pleno del H. Ayuntamiento.",
+      "cifrasYMontos": [
+        "Fecha de detección: 30 de junio de 2026, 23:51 h",
+        "Carpeta de investigación en Fiscalía del Estado: 134557",
+        "Protocolo de liberación obligatoria: 9 pasos + 2FA"
+      ],
+      "dependencias": ["Dirección General de Tecnologías de la Información y Gobierno Digital", "Fiscalía General del Estado de Guanajuato"],
+      "zonasOProyectos": ["Sistema de Atención Ciudadana (SAC)", "Plan de Continuidad del Negocio y Plataformas Seguras"],
+      "seguimiento": "Seguimiento a la carpeta 134557 ante la Fiscalía y auditorías semanales de seguridad en aplicaciones municipales."
+    },
+    {
+      "id": "eco-20261109-03",
+      "titulo": "Avance de Gobierno Digital (71.74% de meta trianual) y lanzamiento de plataforma PBR 2.0 de anteproyecto presupuestal",
+      "ejeTematico": "Desarrollo Económico y Turismo",
+      "relevancia": "Media",
+      "impactoImplan": true,
+      "resolucion": "Conocimiento",
+      "inicioSegundos": 1275,
+      "porQueImporta": "Muestra un avance acumulado de 33 de 46 trámites digitalizados y la puesta en operación del Anteproyecto Digital PBR 2.0, que transforma la captura y validación presupuestal (gasto corriente e inversión pública) de todas las dependencias municipales.",
+      "detalleTecnico": "Durante el trimestre julio–septiembre 2026 se liberaron 6 nuevos trámites y procesos (subiendo 13 puntos porcentuales respecto al trimestre anterior; restan 13 para la meta 2027):\n• Trámites en línea (Comercio, Consumo y Abasto): permiso para comercio en vía pública, refrendo anual en vía pública y remodelación en mercados públicos (10 días hábiles, vigencia 2 meses, modalidades estética y eléctrica/estructural).\n• Procesos internos: almacén digital para insumos de salud (replicable), bajas de activos TI en Oracle con cadena de firma electrónica, y Anteproyecto Digital PBR 2.0 (captura a nivel concepto, nómina Capítulo 1000, validaciones técnicas y partidas centralizadas).\n• Complementario: módulo de registro de quimioterapia integrado al expediente del Hospital Veterinario.",
+      "debateYPosturas": "La presidencia felicitó al equipo de Gobierno Digital por agilizar trámites ciudadanos y procesos internos.",
+      "votacionDetalle": "Punto de conocimiento turnado por la DGAFE a todo el H. Ayuntamiento.",
+      "cifrasYMontos": [
+        "Cumplimiento meta trianual 2024–2027: 71.74% (33 de 46 trámites; +6 en 3T 2026)",
+        "Restan 13 trámites para completar la meta 2027"
+      ],
+      "dependencias": ["Dirección General de Tecnologías de la Información y Gobierno Digital", "Dirección de Comercio, Consumo y Abasto", "Dirección de Salud", "Tesorería Municipal"],
+      "zonasOProyectos": ["Mi Carpeta Ciudadana", "Plataforma PBR 2.0 (Presupuesto Basado en Resultados)", "Hospital Veterinario Municipal"],
+      "seguimiento": "Turnado para conocimiento del H. Ayuntamiento y continuidad hacia los 13 trámites pendientes de la meta 2027."
+    }
+  ],
+  "transcripcionBloques": [
+    {
+      "id": "b1",
+      "inicioSegundos": 0,
+      "finSegundos": 1274,
+      "tema": "Debate y aprobación por mayoría (5–1) del contrato de decoración navideña 2026 con MK Illumination México",
+      "participantes": ["Directora de Hospitalidad y Turismo (Jazmín)", "Regidora María Valeria Aurelio Vázquez", "Regidora Vanessa Montes de Oca", "Juan Manuel (DGAFE)", "Ale Ramírez", "Regidor Luis Gerardo González García", "Regidor Javier González Saavedra"],
+      "texto": "Se discute el contrato de arrendamiento y servicio integral de decoración e iluminación navideña de gran formato 2026 con MK Illumination México, S. de R.L. de C.V. (~$5 millones de pesos por 33 días). La regidora Vanessa Montes de Oca cuestiona el costo anual por renta, pide que pase por Comité de Adquisiciones y solicita ver el estudio de mercado. DGAFE y el área financiera precisan que la partida 38201 (adornos navideños / gastos de orden social y cultural) está excluida del Comité conforme al artículo 7 fracción IX del Reglamento; la directora acuerda remitir el cuadro comparativo a los ediles y reporta 254,000 visitantes (+5% anual). Tras intervenciones de apoyo de los regidores Luis Gerardo González y Javier González Saavedra, se somete a votación y se aprueba por mayoría de 5 votos a favor y 1 voto en contra (Vanessa Montes de Oca)."
+    },
+    {
+      "id": "b2",
+      "inicioSegundos": 1275,
+      "finSegundos": 1784,
+      "tema": "Informe 3T 2026 de Gobierno Digital: 71.74% de meta trianual, trámites en línea y PBR 2.0",
+      "participantes": ["Ing. Carlos Alejandro Cárdenas Hernández (DGTIGD)"],
+      "texto": "El director general de Tecnologías de la Información y Gobierno Digital reporta 33 de 46 trámites digitalizados (71.74% de la meta 2024–2027), detallando seis entregas del tercer trimestre 2026: permiso y refrendo en línea para comercio en vía pública, trámite de remodelación en mercados públicos, almacén digital de insumos de salud, bajas de bienes TI en Oracle con firma electrónica y el Anteproyecto Digital PBR 2.0 para presupuesto corriente e inversión pública, además del nuevo módulo de quimioterapia en el Hospital Veterinario."
+    },
+    {
+      "id": "b3",
+      "inicioSegundos": 1785,
+      "finSegundos": 2078,
+      "tema": "Reporte del incidente de ciberseguridad en el SAC (carpeta 134557), blindaje y clausura",
+      "participantes": ["Ing. Carlos Alejandro Cárdenas Hernández", "Regidora María Valeria Aurelio Vázquez", "Regidor Luis Gerardo González García"],
+      "texto": "Se presenta el reporte oficial del incidente detectado el 30 de junio de 2026 a las 23:51 h en el Sistema de Atención Ciudadana (SAC) por robo de credenciales legítimas de usuario vigente, con denuncia ante la Fiscalía del Estado (carpeta 134557). Se detallan las medidas de contención inmediata (bloqueo, revocación de sesiones, segmentación, preservación de bitácoras, rotación de contraseñas) y el plan permanente (2FA, hardening, sanitización y protocolo de liberación en 9 pasos). Se turna el informe al H. Ayuntamiento, se hace constar que no hay asuntos generales y se clausura la sesión a las 12:40 horas."
+    }
+  ]
+}

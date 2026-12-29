@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-10-comite-adquisiciones",
+  "videoId": "ilwZ18yF3do",
+  "url": "https://www.youtube.com/watch?v=ilwZ18yF3do",
+  "titulo": "Comité de Adquisiciones, Arrendamientos, Comodatos y Contratación de Servicios | 10 de diciembre de 2026",
+  "tituloOriginal": "Comité de Adquisiciones | 10 de diciembre de 2026",
+  "fecha": "2026-12-10",
+  "tipoSesion": "Sesión Extraordinaria",
+  "duracionSegundos": 2980,
+  "organoPrincipalId": "comite-adquisiciones",
+  "comisionesIds": ["comite-adquisiciones"],
+  "fuenteTranscripcion": "Transcripción automática en español de YouTube (1,272 segmentos), depurada y estructurada con glosario institucional de León.",
+  "resumenIntegral": {
+    "resumenCorto": "En una sesión centrada en el fallo de la licitación pública local DGRMYSG-LPL-036/2026 (pinturas e impermeabilizante para la Dirección General de Educación), el Comité adjudicó por mayoría (9 a favor, 1 en contra) la partida de impermeabilizante a Prevalgon, S.A. de C.V. por $997,495.60 MXN (IVA incluido), canceló por unanimidad las dos partidas de pintura por $6,471,129.60 MXN tras detectarse omisiones en la ficha técnica y error en la interpretación de pruebas de laboratorio, y solicitó intervención puntual de la Contraloría Municipal.",
+    "parrafos": [
+      "El Comité de Adquisiciones, Enajenaciones, Arrendamientos, Comodatos y Contratación de Servicios (presidido por la síndica María Esther Santos de Anda y con participación de ediles, consejeros ciudadanos, Tesorería, Dirección de Adquisiciones, Dirección General de Educación y Contraloría Municipal) desahogó el fallo de la licitación pública local presencial DGRMYSG-LPL-036/2026 en su primera convocatoria, correspondiente a pintura e impermeabilizante para escuelas a cargo de la Dirección General de Educación.",
+      "Durante la exposición técnica, la Dirección General de Educación y personal de Adquisiciones reconocieron que las pruebas de laboratorio presentadas por los dos proveedores en análisis arrojaban lecturas cercanas a 91.2 y 92.3 (superiores al límite de 60% de brillo a 60° solicitado conforme a lineamientos escolares de confort visual), y que el anexo técnico de las bases había omitido especificar un rango normativo de unidades de brillo (50 a 60 UB conforme a NOM), originando una interpretación técnica equivocada en el análisis previo.",
+      "Tras un debate intenso en el que las regidoras Vanessa Montes de Oca y Norma Patricia López Zúñiga —así como la propia presidencia del Comité— exigieron deslindar responsabilidades y revisar compras previas de pintura ante un posible daño al erario que habría superado $600,000 MXN de haberse adjudicado al licitante más caro, el representante de la Contraloría Municipal tomó nota formal para iniciar la revisión documental del procedimiento.",
+      "Al someterse a votación el fallo definitivo, el Comité aprobó por mayoría (9 votos a favor y 1 en contra) adjudicar la partida de impermeabilizante al proveedor Prevalgon, S.A. de C.V. por $997,495.60 MXN con IVA (con una economía reportada de $540,745.60 MXN), y aprobó por unanimidad cancelar las dos partidas de pintura (2490100207 y 2490100215) por un monto total de $6,471,129.60 MXN conforme a los artículos 38 fracción XIII y 63 fracción IV del Reglamento municipal para replantear la ficha técnica."
+    ]
+  },
+  "ordenDelDia": [
+    {
+      "numero": 1,
+      "titulo": "Aprobación del orden del día",
+      "inicioSegundos": 0,
+      "resumen": "Votación nominal del orden del día con aprobación por unanimidad al inicio de la transmisión.",
+      "estatus": "Aprobado por unanimidad"
+    },
+    {
+      "numero": 2,
+      "titulo": "Presentación del expediente y explicación técnica de la licitación DGRMYSG-LPL-036/2026 (pinturas e impermeabilizante para Educación)",
+      "inicioSegundos": 25,
+      "resumen": "Antecedentes del procedimiento (6 compradores de bases, 4 propuestas, 1 desechada), exposición técnica de Educación sobre el límite de brillo escolar (60% a 60°) y propuesta inicial de cancelar las dos partidas de pintura.",
+      "estatus": "Desahogado"
+    },
+    {
+      "numero": 3,
+      "titulo": "Debate del Comité, revisión de ficha técnica (NOM / rango de unidades de brillo) y vista formal a la Contraloría Municipal",
+      "inicioSegundos": 530,
+      "resumen": "Intervenciones de regidoras, síndicos, consejero ciudadano, Tesorería, Adquisiciones, Educación y Contraloría sobre fallas en la ficha técnica, error en la lectura de laboratorios, revisión de compras anteriores de pintura y llamado a rigor técnico.",
+      "estatus": "Turnado a revisión de Contraloría"
+    },
+    {
+      "numero": 4,
+      "titulo": "Votación 1: Adjudicación de partida de impermeabilizante a Prevalgon, S.A. de C.V.",
+      "inicioSegundos": 2629,
+      "resumen": "Adjudicación por $997,495.60 MXN (IVA incluido), reportando una economía de $540,745.60 MXN.",
+      "estatus": "Aprobado por mayoría (9–1)"
+    },
+    {
+      "numero": 5,
+      "titulo": "Votación 2: Cancelación de las dos partidas de pintura ($6,471,129.60 MXN) y clausura",
+      "inicioSegundos": 2835,
+      "resumen": "Cancelación unánime de las partidas de pintura vinílica y esmalte acrílico base agua para replantear la ficha técnica; clausura a las 8:58 horas.",
+      "estatus": "Aprobado por unanimidad"
+    }
+  ],
+  "asuntosImportantes": [
+    {
+      "id": "adq-20261210-01",
+      "titulo": "Cancelación unánime de 2 partidas de pintura escolar ($6,471,129.60 MXN) en la licitación DGRMYSG-LPL-036/2026",
+      "ejeTematico": "Adquisiciones y Contraloría",
+      "relevancia": "Alta",
+      "impactoImplan": false,
+      "resolucion": "Aprobado por unanimidad",
+      "inicioSegundos": 460,
+      "porQueImporta": "Frena la adjudicación de más de $6.47 millones de pesos en pintura escolar tras comprobarse que la ficha técnica carecía de rango normativo de unidades de brillo y que ningún licitante cumplía el parámetro originalmente interpretado.",
+      "detalleTecnico": "Dentro de la licitación pública local presencial DGRMYSG-LPL-036/2026 (convocada el 27 de octubre de 2026; 6 empresas compraron bases, 4 presentaron propuesta y se desechó a Soluciones Daxa, S.A. de C.V. por omitir carta de precios firmes), el Comité acordó cancelar con fundamento en los artículos 38 fracción XIII y 63 fracción IV del Reglamento (posible daño o perjuicio al municipio si se continuaba):\n• Partida 2490100207: Pintura vinílica color blanco para exteriores, cubeta de 19 litros.\n• Partida 2490100215: Pintura esmalte acrílico base agua color blanco, cubeta de 19 litros.\nLa Dirección de Adquisiciones (C.P. Mario) y el consejero ciudadano René Solano confirmaron que las bases pidieron únicamente 'brillo máximo a 60' sin establecer el rango de unidades de brillo (50 a 60 UB conforme a NOM / NOM-025-STPS y NOM-035) ni el método estandarizado de laboratorio, mientras los dos informes de laboratorio marcaban ~91.2 y 92.3.",
+      "debateYPosturas": "Amplio consenso para cancelar las partidas de pintura y devolverlas a la Dirección General de Educación para replantear el anexo técnico (el síndico Román Cifuentes propuso pedir opinión técnica al área estatal de infraestructura educativa, antes INIFEG). El consejero ciudadano René Solano señaló inicialmente que, al ser productos equivalentes, también habría cabido adjudicar al más económico, pero respaldó la votación final de cancelación.",
+      "votacionDetalle": "Aprobado por unanimidad de votos (9/10 integrantes presentes y voto en chat).",
+      "cifrasYMontos": [
+        "Monto total cancelado (2 partidas de pintura): $6,471,129.60 MXN",
+        "Lecturas de laboratorio observadas: ~91.2 y 92.3 frente al límite de 60% de brillo a 60°",
+        "Diferencia señalada entre licitantes en sesión previa: >$600,000 MXN"
+      ],
+      "dependencias": ["Dirección de Adquisiciones (DGRMYSG)", "Dirección General de Educación", "Tesorería Municipal", "Contraloría Municipal"],
+      "zonasOProyectos": ["Licitación pública local DGRMYSG-LPL-036/2026", "Artículos 38 fracc. XIII y 63 fracc. IV del Reglamento de Adquisiciones", "Art. 134 Constitucional"],
+      "seguimiento": "Devolución a la Dirección General de Educación para elaborar nuevo anexo técnico con rango normativo claro y emitir nueva convocatoria."
+    },
+    {
+      "id": "adq-20261210-02",
+      "titulo": "Vista formal a Contraloría Municipal para investigar fallas en ficha técnica y revisar compras previas de pintura",
+      "ejeTematico": "Adquisiciones y Contraloría",
+      "relevancia": "Alta",
+      "impactoImplan": false,
+      "resolucion": "Remitido a Contraloría",
+      "inicioSegundos": 552,
+      "porQueImporta": "Activa la revisión de la Contraloría Municipal no solo sobre esta licitación de $6.47M, sino también sobre adjudicaciones anteriores de pintura escolar, además de establecer un llamado formal de la presidencia a todas las dependencias.",
+      "detalleTecnico": "La regidora Vanessa Montes de Oca expuso que gracias a su señalamiento en el comité previo se evitó adjudicar al proveedor más caro (con diferencia superior a $600,000 MXN) pese a incumplimiento técnico, cuestionó las validaciones firmadas por Educación, Adquisiciones y Dirección Jurídica (señalando posible conflicto de interés) y solicitó número de investigación. La regidora Norma Patricia López Zúñiga pidió formalmente ampliar la revisión hacia compras anteriores de pintura. La Tesorera Municipal precisó que el área jurídica revisa la legalidad del procedimiento pero no el dictamen técnico.",
+      "debateYPosturas": "La presidenta del Comité, síndica María Esther Santos de Anda, reconoció la observación oportuna, instruyó formalmente a la Contraloría dar seguimiento y deslindar responsabilidades sin prejuicios anticipados, y realizó un llamado de atención institucional para que las áreas elaboren fichas técnicas rigurosas y garanticen la presencia de sus titulares en los fallos. El representante de la Contraloría (Lic. Miguel) tomó nota para iniciar la revisión documental.",
+      "votacionDetalle": "Acuerdo de seguimiento administrativo asumido por la Presidencia del Comité y el representante de Contraloría Municipal.",
+      "cifrasYMontos": ["Revisión de DGRMYSG-LPL-036/2026 y compras anteriores de pintura escolar"],
+      "dependencias": ["Contraloría Municipal", "Tesorería Municipal", "Dirección General de Educación", "Dirección de Adquisiciones"],
+      "zonasOProyectos": ["Artículo 134 de la Constitución Política de los Estados Unidos Mexicanos"],
+      "seguimiento": "Inicio de revisión documental por parte de Contraloría Municipal e informe posterior al Comité de Adquisiciones."
+    },
+    {
+      "id": "adq-20261210-03",
+      "titulo": "Adjudicación de partida de impermeabilizante escolar a Prevalgon, S.A. de C.V. ($997,495.60 MXN)",
+      "ejeTematico": "Educación, Cultura y Salud",
+      "relevancia": "Media",
+      "impactoImplan": false,
+      "resolucion": "Aprobado por mayoría",
+      "inicioSegundos": 2629,
+      "porQueImporta": "Asegura el suministro de impermeabilizante para planteles educativos dentro de la misma licitación, cumpliendo requisitos legales, técnicos y económicos con un ahorro reportado superior a medio millón de pesos.",
+      "detalleTecnico": "El Director de Adquisiciones (C.P. Carlos Alfredo Carrillo Contreras) presentó la propuesta de fallo para adjudicar la partida de impermeabilizante de la licitación DGRMYSG-LPL-036/2026 al participante Prevalgon, S.A. de C.V. por un monto total de $997,495.60 MXN (incluyendo IVA), conforme al artículo 90 del Reglamento de la materia, generando una economía de $540,745.60 MXN respecto al techo presupuestal.",
+      "debateYPosturas": "Sin objeciones técnicas específicas sobre el impermeabilizante; la regidora Vanessa Montes de Oca votó en contra en consistencia con sus observaciones generales al procedimiento.",
+      "votacionDetalle": "Aprobado por mayoría: 9 votos a favor (incluyendo voto en chat tras rectificación de conteo) y 1 voto en contra (Regidora Vanessa Montes de Oca Mayagoitia).",
+      "cifrasYMontos": [
+        "Monto adjudicado: $997,495.60 MXN (IVA incluido)",
+        "Economía reportada: $540,745.60 MXN"
+      ],
+      "dependencias": ["Dirección de Adquisiciones", "Dirección General de Educación", "Tesorería Municipal"],
+      "zonasOProyectos": ["Licitación DGRMYSG-LPL-036/2026 — Partida de impermeabilizante", "Proveedor adjudicado: Prevalgon, S.A. de C.V."],
+      "seguimiento": "Formalización del contrato con Prevalgon, S.A. de C.V. y elaboración del acta con apoyo de la DGRMYSG."
+    }
+  ],
+  "transcripcionBloques": [
+    {
+      "id": "b1",
+      "inicioSegundos": 0,
+      "finSegundos": 529,
+      "tema": "Orden del día, antecedentes de DGRMYSG-LPL-036/2026 y exposición técnica de Educación",
+      "participantes": ["Síndica María Esther Santos de Anda", "C.P. Carlos Alfredo Carrillo Contreras (Adquisiciones)", "Director General de Educación"],
+      "texto": "Se aprueba por unanimidad el orden del día y se presenta el fallo de la licitación pública local presencial DGRMYSG-LPL-036/2026 para pinturas e impermeabilizante de la Dirección General de Educación (publicada el 27 de octubre de 2026; 6 empresas compraron bases, 4 presentaron propuestas y se desechó a Soluciones Daxa por omitir carta de precios firmes). El director de Educación explica la exigencia de acabado mate/semimate (brillo máximo 60% a 60° conforme a normatividad escolar) y que las pruebas de dos laboratorios muestran ~91.2 y 92.3, por lo que ninguno cumple. La presidencia propone cancelar las dos partidas de pintura (2490100207 y 2490100215) para replantear la ficha técnica."
+    },
+    {
+      "id": "b2",
+      "inicioSegundos": 530,
+      "finSegundos": 2628,
+      "tema": "Debate sobre errores en ficha técnica, pruebas de laboratorio, responsabilidades y vista a Contraloría",
+      "participantes": ["Regidora Vanessa Montes de Oca", "Regidora Norma Patricia López Zúñiga", "Regidor Hildeberto Moreno Faba", "Ing. René Solano Urban", "Síndico Román Cifuentes", "C.P. Mario (Adquisiciones)", "Tesorera Municipal", "Lic. Miguel (Contraloría)", "Síndica María Esther Santos de Anda"],
+      "texto": "Las regidoras Vanessa Montes de Oca y Norma Patricia López Zúñiga cuestionan cómo las áreas validaron inicialmente adjudicar al proveedor más caro (más de $600,000 MXN arriba) cuando ninguno cumplía, exigiendo investigar responsabilidades y revisar compras previas de pintura. El ingeniero René Solano y el contador Mario explican que la ficha técnica pidió 'brillo máximo a 60' sin definir rango en unidades de brillo (50–60 UB conforme a NOM). El síndico Román Cifuentes propone consultar al área estatal de infraestructura educativa (antes INIFEG). La Tesorera aclara los alcances de revisión jurídica frente a la técnica; el representante de Contraloría toma nota para iniciar revisión documental; y la presidenta exhorta a todas las dependencias a actuar con rigor técnico y asegurar la asistencia de directores a los fallos."
+    },
+    {
+      "id": "b3",
+      "inicioSegundos": 2629,
+      "finSegundos": 2955,
+      "tema": "Fallo definitivo: adjudicación de impermeabilizante (9–1), cancelación de pinturas (unanimidad) y clausura",
+      "participantes": ["C.P. Carlos Alfredo Carrillo Contreras", "Tesorera Municipal", "Síndica María Esther Santos de Anda", "Integrantes del Comité"],
+      "texto": "Se presentan las cifras finales del fallo y se someten a votación por separado: primero se aprueba por mayoría (9 votos a favor y 1 en contra de la regidora Vanessa Montes de Oca) adjudicar la partida de impermeabilizante a Prevalgon, S.A. de C.V. por $997,495.60 MXN con IVA (economía de $540,745.60 MXN); enseguida se aprueba por unanimidad cancelar las dos partidas de pintura por $6,471,129.60 MXN conforme a los artículos 38 fracción XIII y 63 fracción IV del Reglamento. Se instruye a la DGRMYSG apoyar en la redacción del acta y se clausura la sesión a las 8:58 horas."
+    }
+  ]
+}

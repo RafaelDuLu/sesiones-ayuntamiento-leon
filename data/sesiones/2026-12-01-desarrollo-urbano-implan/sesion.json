@@ -1,0 +1,264 @@
+{
+  "slug": "2026-12-01-desarrollo-urbano-implan",
+  "videoId": "WmVnzw4lcWM",
+  "url": "https://www.youtube.com/watch?v=WmVnzw4lcWM",
+  "titulo": "Comisión de Desarrollo Urbano, Ordenamiento Ecológico y Territorial, IMPLAN y Obra Pública | 1 de diciembre de 2026",
+  "tituloOriginal": "Comisión de Desarrollo Urbano | 1 de diciembre de 2026",
+  "fecha": "2026-12-01",
+  "tipoSesion": "Sesión Ordinaria",
+  "duracionSegundos": 8790,
+  "organoPrincipalId": "desarrollo-urbano-implan",
+  "comisionesIds": ["desarrollo-urbano-implan"],
+  "fuenteTranscripcion": "Transcripción automática en español de YouTube (3,734 segmentos), depurada y estructurada con glosario institucional de León.",
+  "resumenIntegral": {
+    "resumenCorto": "En la última sesión ordinaria de 2026 (2 h 26 min), la Comisión aprobó por unanimidad la asignación de uso de suelo I-2 en Santa Ana del Conde (5,835.41 m²), reservó para mesa técnica integral con SAMA la asignación H-8 de 47.25 ha en La Laborcita (Galeana, 1,141 lotes) por el tema ambiental de ladrilleras, aprobó las 569 propuestas ciudadanas COPLADEM 2026, conoció cinco expedientes de traza de Desarrollo Urbano (incluyendo 50 Doctors, Punta Dorada, Lugano y Capellanía), recibió los informes del 3T 2026 de Obra Pública y FIDOC (cartera vencida ~$190M) y aprobó armonizar las facultades fiscales del FIDOC.",
+    "parrafos": [
+      "Con quórum completo de sus ocho integrantes (presidida por el regidor Hildeberto Moreno Faba y con el regidor Luis Gerardo González García en la secretaría), la Comisión de Desarrollo Urbano, Ordenamiento Ecológico y Territorial, IMPLAN y Obra Pública desahogó una agenda extensa de cierre anual abarcando asuntos de IMPLAN, Dirección General de Desarrollo Urbano (DGDU), Dirección General de Obra Pública (DGOP) y el Fideicomiso de Obras por Cooperación (FIDOC).",
+      "En el bloque del IMPLAN (Arq. Rafael Pérez y Lic. Primo García) se registraron tres resoluciones relevantes: se aprobó por unanimidad la asignación de uso de suelo RC a Industria de Intensidad Media (I-2) para un predio de 5,835.41 m² en Blvd. Santa Ana del Conde (agregando precisión de flujo vial/estacionamientos y un acuerdo paralelo para estudio y mesa de trabajo de infraestructura y descargas en la zona); se acordó reservar para mesa técnica integral con SAMA, IMUVI y Secretaría del Ayuntamiento la asignación H-8 de 472,520.05 m² en La Laborcita (desarrollo Galeana, 1,141 lotes) ante observaciones sobre emisiones de hornos ladrilleros y CONAGUA; y se aprobó la cartera anual de 569 propuestas ciudadanas derivadas de la consulta institucional COPLADEM 2026.",
+      "La Dirección General de Desarrollo Urbano presentó para conocimiento cinco expedientes técnicos: el informe de modificaciones de traza de octubre 2026 (Tosa, Lombardía V y Tracia), la aprobación de traza del desarrollo vertical 50 Doctores León (hospital con 187 consultorios y 19 locales en 3,596.01 m²) y las modificaciones de traza de los fraccionamientos Punta Dorada (8,516 viviendas), Lugano (486 viviendas) y Capellanía (1,657 viviendas), verificando el cumplimiento del artículo 429 del Código Territorial.",
+      "Finalmente, la Dirección General de Obra Pública rindió su informe julio–septiembre 2026 (destacando 100% de proyectos ejecutivos León 450, 3,579 luminarias LED, 10.5 km de banquetas, 32.90 km de ciclovías rehabilitadas, 1.28 millones de m² de bacheo, avance de los cinco parques metropolitanos y un esquema de contraflujo más tercer carril proyectado en Hermanos Aldama), mientras que el FIDOC reportó 101 obras contratadas por $324.85M, saldo en bancos de $222.66M, cartera vencida cercana a $190M con campaña de 75% de descuento en recargos, y obtuvo aprobación unánime para homologar sus facultades fiscales de ejecución con la Ley Hacendaria Municipal."
+    ]
+  },
+  "ordenDelDia": [
+    {
+      "numero": 1,
+      "titulo": "Apertura, quórum, aprobación del orden del día y acta del 17 de noviembre de 2026",
+      "inicioSegundos": 62,
+      "resumen": "Inicio a las 9:31 horas con asistencia completa de 8 integrantes; aprobación unánime del orden del día y del acta previa, sin asuntos generales.",
+      "estatus": "Aprobado por unanimidad"
+    },
+    {
+      "numero": 2,
+      "titulo": "IMPLAN (4.1): Asignación de uso de suelo RC a I-2 en Blvd. Santa Ana del Conde (5,835.41 m²)",
+      "inicioSegundos": 545,
+      "resumen": "Proyecto de 4 naves industriales y 10 locales comerciales en San Isidro de los López (El Chorizo). Se incorporó precisión de flujo vial/estacionamientos y acuerdo de estudio integral de la zona (SAPAL, PAOT/SAMA e iluminación).",
+      "estatus": "Aprobado por unanimidad"
+    },
+    {
+      "numero": 3,
+      "titulo": "IMPLAN (4.2): Asignación de uso de suelo RC a H-8 en La Laborcita / La Valenciana (472,520.05 m², Galeana)",
+      "inicioSegundos": 2178,
+      "resumen": "Desarrollo de 1,141 lotes con 4 equipamientos y conectividad a Blvd. La Luz y Eje Metropolitano. Tras debate sobre hornos ladrilleros, sufijo A y CONAGUA, se reservó para mesa técnica con SAMA, IMUVI y Secretaría del Ayuntamiento.",
+      "estatus": "Reservado a mesa técnica"
+    },
+    {
+      "numero": 4,
+      "titulo": "IMPLAN (4.3): Propuestas ciudadanas de la consulta institucional COPLADEM 2026",
+      "inicioSegundos": 4590,
+      "resumen": "Cartera anual de 569 estudios, obras, programas y proyectos (467 urbanos, 28 de alcance municipal y rurales), útil también como banco alterno de Presupuesto Participativo.",
+      "estatus": "Aprobado (8 votos a favor)"
+    },
+    {
+      "numero": 5,
+      "titulo": "DGDU (5.1 a 5.5): Informe de trazas octubre 2026 y expedientes 50 Doctores León, Punta Dorada, Lugano y Capellanía",
+      "inicioSegundos": 4985,
+      "resumen": "Presentación para conocimiento de adecuaciones de lotificación (Tosa, Lombardía V, Tracia), traza vertical 50 Doctores León (187 consultorios) y modificaciones de traza de Punta Dorada, Lugano y Capellanía.",
+      "estatus": "Conocimiento"
+    },
+    {
+      "numero": 6,
+      "titulo": "DGOP (6.1): Informe trimestral julio–septiembre 2026 de la Dirección General de Obra Pública",
+      "inicioSegundos": 6400,
+      "resumen": "Reporte de alumbrado LED, panteones, cartera León 450, banquetas, ciclovías, bacheo, soluciones viales, parques metropolitanos (aclaración sobre El Potrero) y contraflujo/tercer carril en Hermanos Aldama.",
+      "estatus": "Conocimiento / Turnado al Pleno"
+    },
+    {
+      "numero": 7,
+      "titulo": "FIDOC (7.1): Informe trimestral julio–septiembre 2026 y estatus de cartera vencida",
+      "inicioSegundos": 7960,
+      "resumen": "101 obras contratadas ($324.85M), saldo bancario $222.66M, recaudación 3T $15.41M, cartera vencida cercana a $190M, campaña de 75% de descuento en recargos y esquema 20% vecinos / 80% gobierno.",
+      "estatus": "Conocimiento / Turnado al Pleno"
+    },
+    {
+      "numero": 8,
+      "titulo": "FIDOC (7.2): Modificación del acuerdo de delegación de facultades fiscales (16 dic 2025) y clausura",
+      "inicioSegundos": 8515,
+      "resumen": "Homologación normativa con la Ley Hacendaria Municipal vigente tras la abrogación en julio 2026 de la Ley de Hacienda municipal, blindando el PAE. Clausura a las 11:55 horas.",
+      "estatus": "Aprobado por unanimidad"
+    }
+  ],
+  "asuntosImportantes": [
+    {
+      "id": "du-20261201-01",
+      "titulo": "Reserva a mesa técnica de asignación de uso de suelo H-8 en La Laborcita (Galeana, 47.25 ha / 1,141 lotes) por tema ambiental de ladrilleras",
+      "ejeTematico": "Planeación Urbana e IMPLAN",
+      "relevancia": "Alta",
+      "impactoImplan": true,
+      "resolucion": "Reservado a mesa técnica",
+      "inicioSegundos": 2178,
+      "porQueImporta": "Es un desarrollo de gran escala al oriente de León (472,520.05 m² para 1,141 lotes) ubicado en zona colindante con la problemática ambiental de hornos ladrilleros (sufijo A), que quedó pospuesto para revisión integral con autoridades estatales antes de votarse.",
+      "detalleTecnico": "El IMPLAN (Arq. Rafael Pérez y Lic. Primo García) presentó el proyecto Galeana (47.25 ha solicitadas de un polígono de 60 ha, preservando zona forestal al norte), originalmente planteado para 3,000 viviendas y reducido a 1,141 lotes en venta por etapas. Contempla factibilidad positiva de SAPAL (nov 2026), directrices SEMARNAT (oficio GTO 131.2/429/2023), mejoramiento vial hacia Blvd. La Luz, Blvd. Duarte y Eje Metropolitano, continuidad del camino a la presa San Juan de Otates, y donación/construcción de 4 equipamientos: subcentro de fortalecimiento familiar, subdelegación municipal, módulo de policía de proximidad y parque urbano.",
+      "debateYPosturas": "La regidora Norma Patricia López Zúñiga pidió bajar el punto señalando pendientes de CONAGUA, concentraciones PM10 ≥ 50 µg/m³, que los hornos tecnificados de SAMA aún no están operando y que ese mismo día hubo cierre del Eje Metropolitano por ladrilleros. El Arq. Rafael Pérez precisó que SAMA emitió oficio indicando que >40 ha quedan fuera de los polígonos de contaminación (salvo ~5.5 ha), que IMUVI atiende el Plan Maestro y que avanzan 12–15 hornos tecnificados. Los regidores Guillermo Medina y Luis Gerardo pidieron celeridad (enero) para no frenar inversión ni propiciar asentamientos irregulares. La presidencia propuso y consensuó reservar el dictamen hasta celebrar mesa técnica con IMPLAN, SAMA, Secretaría del Ayuntamiento, IMUVI y Medio Ambiente.",
+      "votacionDetalle": "Consenso unánime para reservar y posponer la votación hasta realizar mesa técnica integral.",
+      "cifrasYMontos": [
+        "Superficie solicitada: 472,520.05 m² (47.25 ha de un predio total de 60 ha)",
+        "Alcance del proyecto Galeana: 1,141 lotes (reducido desde 3,000 previstos inicialmente)",
+        "4 equipamientos comprometidos: subcentro familiar, subdelegación, módulo de policía y parque urbano"
+      ],
+      "dependencias": ["IMPLAN", "SAMA (Estatal)", "Dirección General de Medio Ambiente", "IMUVI", "Secretaría del H. Ayuntamiento", "SAPAL"],
+      "zonasOProyectos": ["Predio rústico La Valenciana / La Laborcita (Galeana)", "Blvd. La Luz · Blvd. Duarte · Eje Metropolitano", "Sufijo A / Zona ladrillera"],
+      "seguimiento": "Convocar mesa técnica interinstitucional con SAMA, Secretaría del Ayuntamiento, IMUVI e IMPLAN para resolver estatus ambiental y subir nuevamente el punto en próxima sesión."
+    },
+    {
+      "id": "du-20261201-02",
+      "titulo": "Aprobación de cartera anual COPLADEM 2026: 569 estudios, obras, programas y proyectos ciudadanos",
+      "ejeTematico": "Planeación Urbana e IMPLAN",
+      "relevancia": "Alta",
+      "impactoImplan": true,
+      "resolucion": "Aprobado por unanimidad",
+      "inicioSegundos": 4590,
+      "porQueImporta": "Valida oficialmente la cartera anual de iniciativas ciudadanas compilada por el IMPLAN con todas las dependencias municipales, insumo obligatorio para el Programa de Gobierno, futuros instrumentos de planeación y banco alterno de Presupuesto Participativo.",
+      "detalleTecnico": "El Arq. Rafael Pérez expuso la consulta institucional anual 2026 ya aprobada por el Consejo del COPLADEM: integra 569 propuestas (467 de ámbito urbano, 28 de alcance para todo el municipio y el resto rurales), con clave individual, ubicación, costos aproximados y plazos estimados, predominando infraestructura y equipamiento, seguridad, salud/asistencia, deporte/recreación y mayor impulso en educación y cultura.",
+      "debateYPosturas": "La presidencia reconoció la labor del IMPLAN y la atención a consejeros; no hubo reservas ni votos en contra.",
+      "votacionDetalle": "8 votos nominales a favor de los 8 integrantes presentes (aprobado por unanimidad nominal).",
+      "cifrasYMontos": [
+        "Total cartera COPLADEM 2026: 569 estudios, obras, programas y proyectos",
+        "Desglose mencionado: 467 ámbito urbano · 28 alcance municipal completo · resto ámbito rural"
+      ],
+      "dependencias": ["IMPLAN (Secretario Técnico del COPLADEM)", "Consejo de Planeación de Desarrollo Municipal (COPLADEM)", "Dependencias centralizadas y paramunicipales"],
+      "zonasOProyectos": ["Consulta institucional anual COPLADEM 2026", "Vinculación con Programa de Gobierno y Presupuesto Participativo"],
+      "seguimiento": "Turnado al Pleno del H. Ayuntamiento para aprobación definitiva."
+    },
+    {
+      "id": "du-20261201-03",
+      "titulo": "Asignación de uso de suelo I-2 en Blvd. Santa Ana del Conde (5,835.41 m²) y acuerdo de estudio integral de descargas e iluminación en la zona",
+      "ejeTematico": "Planeación Urbana e IMPLAN",
+      "relevancia": "Alta",
+      "impactoImplan": true,
+      "resolucion": "Aprobado por unanimidad",
+      "inicioSegundos": 545,
+      "porQueImporta": "Autoriza suelo industrial de intensidad media (4 bodegas y 10 locales) en el corredor oriente cercano a PILBA, reforzando exigencias de flujo vial/estacionamientos y detonando un estudio interinstitucional sobre descargas residuales y seguridad vial en Santa Ana del Conde.",
+      "detalleTecnico": "Predio de 5,835.41 m² en Blvd. Santa Ana del Conde (predio El Chorizo / San Isidro de los López), con constancia de factibilidad DGDU (jun 2026) y SAPAL (19 oct 2026). Condicionantes clave: urbanizar el frente del bulevar (tramo estatal), maniobras 100% al interior sin obstruir carriles, preservar derecho de vía de ducto de gas natural y vegetación al fondo, impacto vial/ambiental y protección civil. A petición de la síndica María Esther Santos de Anda, se agregó precisión explícita para garantizar fluidez vehicular y cumplimiento normativo de cajones de estacionamiento.",
+      "debateYPosturas": "Los regidores Ramón Hernández, Norma López Zúñiga, Guillermo Medina y Desirée Ángel denunciaron descargas/aguas negras en la zona cercana a PILBA/Leche León (con denuncias ciudadanas sin respuesta ante PAOT) y falta de alumbrado/desviaciones peligrosas en Santa Ana del Conde. El Arq. Rafael Pérez aclaró que el predio está en el tramo urbanizado con factibilidad propia de SAPAL y que SAPAL ya ejecuta grandes colectores hacia la planta de tratamiento La Guaracha. Se acordó que IMPLAN y Secretaría de Infraestructura integren estudio de la zona para mesa de trabajo y oficios a instancias estatales y federales.",
+      "votacionDetalle": "Aprobado por unanimidad (8 votos a favor).",
+      "cifrasYMontos": ["Superficie: 5,835.41 m² (4 naves/bodegas + 10 locales comerciales)"],
+      "dependencias": ["IMPLAN", "DGDU", "SAPAL", "Secretaría de Infraestructura", "Dirección General de Medio Ambiente", "PAOT / SAMA (oficios acordados)"],
+      "zonasOProyectos": ["Blvd. Santa Ana del Conde (corredor oriente / PILBA)", "Colectores de SAPAL hacia PTAR La Guaracha"],
+      "seguimiento": "Dictamen turnado al Pleno; integración del estudio zonal por IMPLAN y Secretaría de Infraestructura para mesa de trabajo."
+    },
+    {
+      "id": "du-20261201-04",
+      "titulo": "Trazas urbanas relevantes conocidas: 50 Doctores León (hospital vertical) y modificaciones en Punta Dorada, Capellanía y Lugano",
+      "ejeTematico": "Planeación Urbana e IMPLAN",
+      "relevancia": "Media",
+      "impactoImplan": true,
+      "resolucion": "Conocimiento",
+      "inicioSegundos": 5169,
+      "porQueImporta": "Documenta la autorización técnica de un nuevo desarrollo hospitalario vertical de gran escala y ajustes habitacionales que suman más de 10,600 viviendas acumuladas en tres fraccionamientos de la ciudad.",
+      "detalleTecnico": "Expedientes presentados por el Director General de Desarrollo Urbano (cumpliendo donaciones, densidades y art. 429 del Código Territorial):\n• 50 Doctores León (fase dictaminación, H6-EB / S-3 entre Ignacio Zaragoza y 13 de Septiembre, 3,596.01 m²): hospital vertical con 187 consultorios y 19 locales comerciales, 224.84 m² de donación (5%), 2,484.88 m² de áreas verdes/uso común y 198 árboles.\n• Punta Dorada (H8, 1,039,766.01 m²): modificación de secciones 8ª y 11ª; pasa de 8,628 a 8,516 viviendas (286.26 hab/ha vs 900 máx.), donación total 136,706.27 m².\n• Capellanía (H8, 316,804.50 m²): ajusta 5ª sección y crea 7ª sección (43,856.46 m²); sube de 1,306 a 1,657 viviendas (203.98 hab/ha), donación 44,815.66 m².\n• Lugano (H6–H7, interés social, 93,767.04 m², 486 viviendas): ajuste de áreas de servicio AS01 y AS11 y eliminación de calle Baud.\n• Adecuaciones de lotificación de octubre 2026: Tosa, Lombardía V y Tracia.",
+      "debateYPosturas": "Puntos de presentación para conocimiento; no se registraron observaciones de las y los integrantes.",
+      "votacionDetalle": "Puntos de conocimiento (sin votación).",
+      "cifrasYMontos": [
+        "50 Doctores León: 3,596.01 m² · 187 consultorios + 19 locales · 198 árboles",
+        "Punta Dorada: 8,516 viviendas totales (103.98 ha)",
+        "Capellanía: 1,657 viviendas totales (31.68 ha)",
+        "Lugano: 486 viviendas totales (9.38 ha)"
+      ],
+      "dependencias": ["Dirección General de Desarrollo Urbano (DGDU)"],
+      "zonasOProyectos": ["50 Doctores León", "Punta Dorada", "Capellanía", "Lugano", "Artículo 260 CODUT y Artículo 429 Código Territorial"],
+      "seguimiento": "Continuidad de trámites de urbanización y licencias ante la DGDU."
+    },
+    {
+      "id": "du-20261201-05",
+      "titulo": "Informe 3T 2026 de Obra Pública: metas urbanas, avance de parques metropolitanos y solución vial en Hermanos Aldama",
+      "ejeTematico": "Obra Pública e Infraestructura",
+      "relevancia": "Alta",
+      "impactoImplan": true,
+      "resolucion": "Conocimiento",
+      "inicioSegundos": 6400,
+      "porQueImporta": "Presenta el pulso oficial de ejecución de obra pública al cierre del tercer trimestre (alumbrado, ciclovías, bacheo, parques metropolitanos) y confirma un esquema de contraflujo en horas pico más proyecto de tercer carril en Hermanos Aldama trabajado junto con IMPLAN.",
+      "detalleTecnico": "Principales cifras acumuladas reportadas por la Directora Laura Becerra (julio–septiembre 2026):\n• Alumbrado y servicios: 98.60% atención en telegestión (4,076/4,134 reportes en 3–5 días); 3,579 luminarias LED en 51 comunidades y 27 entornos seguros; 285 gavetas + 465 osarios en 7 panteones (100% anual).\n• Cartera León 450: 100% de proyectos ejecutivos concluidos (en obra Mini Deportiva Malecón y Comandancia Cañada Real).\n• Movilidad y vialidades: 10.5 km de banquetas; 32.90 km de ciclovías rehabilitadas y 9.03 km construidas; 7 puentes peatonales rehabilitados; 44.90 km de señalética; 1,288,386.77 m² de bacheo acumulado; 32 calles contratadas; reencarpetado del Malecón del Río concluido; ampliación de carril en Blvd. López Mateos y rehabilitación de Paseo del Moral.\n• Parques Metropolitanos: Norte 37.21%, La Reserva 44.78%, El Potrero 36.24%, Parque de la Vida 37.5%, Sur 36%.",
+      "debateYPosturas": "La regidora Norma López Zúñiga cuestionó el 36% de El Potrero frente a la fecha anunciada en febrero; la directora explicó que los parques nuevos reciben etapas progresivas, que el parque lineal ya está 100% abierto al público y las canchas concluidas (faltando oficinas de guardaparques). A pregunta del regidor Ramón Hernández sobre el congestionamiento en Hermanos Aldama y Timoteo Lozano, la directora anunció la puesta en marcha de un carril de contraflujo en horas pico (coordinado con IMPLAN, Movilidad y Policía Vial) y el proyecto ejecutivo de un tercer carril en zona poniente para ejecutarse el próximo año.",
+      "votacionDetalle": "Informe de conocimiento; se instruyó a la DGAFE turnarlo al resto del H. Ayuntamiento.",
+      "cifrasYMontos": [
+        "1,288,386.77 m² de bacheo acumulado anual",
+        "3,579 luminarias LED en 51 comunidades · 27 entornos seguros",
+        "32.90 km ciclovías rehabilitadas + 9.03 km nuevas · 10.5 km banquetas",
+        "Parques Metropolitanos: La Reserva 44.78% · Parque de la Vida 37.5% · Norte 37.21% · El Potrero 36.24% · Sur 36%"
+      ],
+      "dependencias": ["Dirección General de Obra Pública (DGOP)", "IMPLAN", "Dirección General de Movilidad", "Policía Vial"],
+      "zonasOProyectos": ["Blvd. Hermanos Aldama y Timoteo Lozano (contraflujo + 3er carril)", "Blvd. López Mateos", "Malecón del Río", "Sistema de Parques Metropolitanos"],
+      "seguimiento": "Operación del contraflujo en Hermanos Aldama, conclusión de oficinas de guardaparques en El Potrero y ejecución del tercer carril el próximo ejercicio."
+    },
+    {
+      "id": "du-20261201-06",
+      "titulo": "Informe 3T 2026 de FIDOC (cartera vencida ~$190M) y aprobación de reforma a sus facultades fiscales de ejecución",
+      "ejeTematico": "Hacienda y Presupuesto",
+      "relevancia": "Alta",
+      "impactoImplan": false,
+      "resolucion": "Aprobado por unanimidad",
+      "inicioSegundos": 7960,
+      "porQueImporta": "Expone la situación financiera real del Fideicomiso de Obras por Cooperación (101 obras por $324.85M, saldo bancario $222.66M y cartera vencida cercana a $190M) y blinda jurídicamente su procedimiento de cobro (PAE) tras la abrogación de la antigua Ley de Hacienda municipal.",
+      "detalleTecnico": "Informe 3T 2026 (Lic. Érika Quiroz Rocha): 101 obras contratadas por $324,852,761.96 MXN en las 7 delegaciones; 329 calles en promoción (80 plazo vigente, 249 vencido) y 118 en factibilidad; $175,419,070 recaudados y 249 proyectos ejecutivos ($46,304,303.39); ingresos del 3T por $15,410,128; saldo en bancos al 30 sep 2026 de $222,662,603 MXN (+$3,586,587 neto). En el punto 7.2, se aprobó homologar los artículos del acuerdo de Ayuntamiento del 16 de diciembre de 2025 con la Ley Hacendaria Municipal vigente (tras abrogarse en julio 2026 la anterior Ley de Hacienda) para evitar excepciones de nulidad en el Procedimiento Administrativo de Ejecución (PAE).",
+      "debateYPosturas": "A pregunta del regidor Ramón Hernández sobre cartera vencida y esquemas de aportación, la directora informó que la cartera vencida total asciende a casi $190 millones de pesos (poco más de $18M por ajustes/inversiones del fideicomiso), que opera un despacho de notificaciones para PAE, que el 1 de diciembre inició una campaña de 75% de descuento en recargos, y que el esquema predominante actual es 20% vecinos y 80% gobierno (incluyendo proyecto, obra y 6% gastos administrativos). El dictamen de facultades fiscales se aprobó sin reservas.",
+      "votacionDetalle": "Informe de conocimiento turnado al Pleno; dictamen de homologación fiscal aprobado por unanimidad (8 votos a favor).",
+      "cifrasYMontos": [
+        "101 obras contratadas por $324,852,761.96 MXN",
+        "Saldo total en inversión/bancos al 30 sep 2026: $222,662,603 MXN",
+        "Cartera vencida total reportada: ~$190,000,000 MXN (campaña 75% descuento en recargos desde 1 dic 2026)",
+        "Esquema predominante de pavimentación: 20% vecinos / 80% gobierno"
+      ],
+      "dependencias": ["FIDOC", "Tesorería Municipal", "DGAFE"],
+      "zonasOProyectos": ["Programa trianual de pavimentación en las 7 delegaciones", "Ley Hacendaria Municipal para el Estado de Guanajuato (PAE)"],
+      "seguimiento": "Turnado al Pleno del H. Ayuntamiento (aprobado posteriormente en la sesión del 8 de diciembre de 2026)."
+    }
+  ],
+  "transcripcionBloques": [
+    {
+      "id": "b1",
+      "inicioSegundos": 62,
+      "finSegundos": 544,
+      "tema": "Apertura, quórum completo, aprobación del orden del día y acta del 17 de noviembre",
+      "participantes": ["Regidor Hildeberto Moreno Faba (Presidente)", "Regidor Luis Gerardo González García (Secretario)", "Integrantes de la Comisión"],
+      "texto": "A las 9:31 horas del 1 de diciembre de 2026 inicia la última sesión ordinaria anual de la Comisión de Desarrollo Urbano, Ordenamiento Ecológico y Territorial, IMPLAN y Obra Pública. Con asistencia de sus ocho integrantes se declara quórum legal, se aprueba por unanimidad el orden del día de ocho bloques, no se registran asuntos generales y se aprueba por unanimidad el acta del 17 de noviembre de 2026."
+    },
+    {
+      "id": "b2",
+      "inicioSegundos": 545,
+      "finSegundos": 2177,
+      "tema": "IMPLAN (4.1): Asignación de uso de suelo I-2 en Santa Ana del Conde y acuerdo de estudio zonal",
+      "participantes": ["Arq. Rafael Pérez (IMPLAN)", "Lic. Primo García (IMPLAN)", "Síndica María Esther Santos de Anda", "Regidores Ramón Hernández, Norma López Zúñiga, Guillermo Medina, Desirée Ángel y Hildeberto Moreno"],
+      "texto": "El IMPLAN expone la solicitud de asignación de uso de suelo RC a I-2 en 5,835.41 m² sobre Blvd. Santa Ana del Conde (4 naves industriales y 10 locales comerciales). La síndica María Esther pide explicitar fluidez vehicular y cumplimiento normativo de cajones de estacionamiento. Varios ediles plantean la problemática de aguas residuales cerca de PILBA/Leche León, denuncias ante PAOT y falta de iluminación y desviaciones en la carretera; el Arq. Rafael Pérez explica los grandes colectores de SAPAL hacia la planta La Guaracha y acuerda integrar con Secretaría de Infraestructura un estudio zonal para mesa de trabajo. El dictamen se aprueba por unanimidad (8 votos)."
+    },
+    {
+      "id": "b3",
+      "inicioSegundos": 2178,
+      "finSegundos": 4589,
+      "tema": "IMPLAN (4.2): Debate ambiental (ladrilleras/SAMA) y reserva del proyecto Galeana (La Laborcita, 47.25 ha)",
+      "participantes": ["Arq. Rafael Pérez (IMPLAN)", "Lic. Primo García (IMPLAN)", "Regidora Norma Patricia López Zúñiga", "Regidores Guillermo Medina, Luis Gerardo González y Hildeberto Moreno"],
+      "texto": "El IMPLAN presenta la asignación RC a H-8 en 472,520.05 m² en La Laborcita (desarrollo Galeana, 1,141 lotes, conservación forestal al norte, conectividad a Blvd. La Luz/Duarte y 4 equipamientos). La regidora Norma López Zúñiga expone reservas por emisiones de hornos ladrilleros, pendientes de CONAGUA y el cierre del Eje Metropolitano ocurrido ese día, solicitando bajar el punto. El Arq. Rafael Pérez aclara la opinión técnica de SAMA (más de 40 ha fuera del polígono de contaminación salvo ~5.5 ha), el Plan Maestro con IMUVI y el avance de 12–15 hornos tecnificados. Tras intervenciones de los regidores Guillermo Medina y Luis Gerardo sobre certidumbre a la inversión y calidad del aire, la comisión acuerda por consenso reservar el dictamen hasta celebrar mesa técnica integral con SAMA, IMUVI, Secretaría del Ayuntamiento y Medio Ambiente."
+    },
+    {
+      "id": "b4",
+      "inicioSegundos": 4590,
+      "finSegundos": 4984,
+      "tema": "IMPLAN (4.3): Aprobación de cartera anual COPLADEM 2026 (569 propuestas ciudadanas)",
+      "participantes": ["Arq. Rafael Pérez (IMPLAN)", "Integrantes de la Comisión"],
+      "texto": "El Arq. Rafael Pérez presenta los resultados de la consulta institucional anual COPLADEM 2026: 569 estudios, obras, programas y proyectos (467 urbanos, 28 de alcance municipal y rurales), estructurados por delegación y comisiones del consejo como insumo del Programa de Gobierno y cartera alterna de Presupuesto Participativo. Se aprueba con los 8 votos nominales a favor de los presentes."
+    },
+    {
+      "id": "b5",
+      "inicioSegundos": 4985,
+      "finSegundos": 6399,
+      "tema": "DGDU (5.1 a 5.5): Trazas de octubre 2026, 50 Doctores León, Punta Dorada, Lugano y Capellanía",
+      "participantes": ["Director General de Desarrollo Urbano (Hugo)", "Regidor Hildeberto Moreno Faba"],
+      "texto": "La DGDU presenta para conocimiento el informe de adecuaciones de lotificación de octubre 2026 (Tosa, Lombardía V y Tracia), la aprobación de traza en fase de dictaminación del hospital vertical 50 Doctores León (3,596.01 m², 187 consultorios, 19 locales y 198 árboles), y las modificaciones de traza de Punta Dorada (8,516 viviendas), Lugano (486 viviendas) y Capellanía (1,657 viviendas), verificando el cumplimiento de densidades, donaciones y del artículo 429 del Código Territorial."
+    },
+    {
+      "id": "b6",
+      "inicioSegundos": 6400,
+      "finSegundos": 7959,
+      "tema": "DGOP (6.1): Informe trimestral julio–septiembre 2026, parques metropolitanos y contraflujo en Hermanos Aldama",
+      "participantes": ["Ing. Laura Becerra (DGOP)", "Regidora Norma Patricia López Zúñiga", "Regidor J. Ramón Hernández", "Regidor Hildeberto Moreno Faba"],
+      "texto": "La directora de Obra Pública presenta el informe 3T 2026: telegestión de alumbrado (98.60%), 3,579 luminarias LED en 51 comunidades, 285 gavetas y 465 osarios, 100% de proyectos ejecutivos León 450, 10.5 km de banquetas, 32.90 km de ciclovías rehabilitadas y 9.03 km construidas, 7 puentes peatonales, 1,288,386.77 m² de bacheo, Malecón del Río concluido y avances de los cinco parques metropolitanos (36% a 44.78%). Aclara a la regidora Norma que el parque lineal de El Potrero ya está 100% abierto al público faltando oficinas de guardaparques, y responde al regidor Ramón que en Hermanos Aldama y Timoteo Lozano se opera un carril de contraflujo en horas pico (con IMPLAN, Movilidad y Policía Vial) mientras concluye el proyecto de un tercer carril poniente para el próximo año."
+    },
+    {
+      "id": "b7",
+      "inicioSegundos": 7960,
+      "finSegundos": 8770,
+      "tema": "FIDOC (7.1 y 7.2): Informe 3T 2026, cartera vencida (~$190M), homologación fiscal y clausura",
+      "participantes": ["Lic. Érika Quiroz Rocha (FIDOC)", "Área Financiera FIDOC", "Regidor J. Ramón Hernández", "Integrantes de la Comisión"],
+      "texto": "FIDOC reporta 101 obras contratadas por $324.85M en las 7 delegaciones, 329 calles en promoción, ingresos del 3T por $15.41M y saldo bancario de $222.66M al 30 de septiembre de 2026. A pregunta del regidor Ramón Hernández, la directora precisa que la cartera vencida total ronda $190 millones, que inició campaña de 75% de descuento en recargos y que predomina el esquema 20% vecinos / 80% gobierno. Enseguida se aprueba por unanimidad (8 votos) homologar el acuerdo de delegación de facultades fiscales del 16 de diciembre de 2025 con la Ley Hacendaria Municipal vigente para respaldar jurídicamente el PAE. Se clausura la sesión a las 11:55 horas."
+    }
+  ]
+}
