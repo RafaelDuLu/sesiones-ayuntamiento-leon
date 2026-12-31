@@ -1,0 +1,88 @@
+{
+  "slug": "2026-11-19-salud-deporte",
+  "videoId": "VtynRj0ybjY",
+  "url": "https://www.youtube.com/watch?v=VtynRj0ybjY",
+  "titulo": "Comisión de Salud, Deporte y Recreación | 19 de noviembre de 2026",
+  "tituloOriginal": "Comisión de Salud | 19 de diciembre de 2026",
+  "fecha": "2026-11-19",
+  "tipoSesion": "Sesión Extraordinaria",
+  "duracionSegundos": 1260,
+  "organoPrincipalId": "salud-deporte",
+  "comisionesIds": ["salud-deporte"],
+  "fuenteTranscripcion": "Transcripción automática en español de YouTube (523 segmentos), depurada y estructurada con glosario institucional de León. Nota oficial de fecha y tipo de sesión: el título publicado en YouTube indica erróneamente «19 de diciembre de 2026», pero en la apertura oficial (00:08) la presidencia declara formalmente la Sesión Extraordinaria el 19 de noviembre de 2026 a las 13:01 h (consistente con la carga del video el 20 de noviembre).",
+  "resumenIntegral": {
+    "resumenCorto": "En sesión extraordinaria (21 min, de 13:01 a 13:20 h del 19 de noviembre de 2026), la Comisión conoció la solicitud de suficiencia presupuestal por $584,406 MXN presentada por la Dirección General de Salud para elaborar el proyecto ejecutivo de un crematorio municipal en el Panteón San Nicolás —planteando una tarifa social estimada de $4,000 MXN frente a $10,000–$18,000 en servicios privados— y la presidencia solicitó cuidar el análisis de costos operativos directos e indirectos antes de instruir la continuidad del trámite ante Tesorería Municipal.",
+    "parrafos": [
+      "Con quórum legal de tres integrantes presentes —regidor Luis Gerardo González García (presidente), regidora María Valeria Aurelio Vázquez (secretaria) y regidor Gabriel Durán Ortiz, anunciándose la incorporación posterior del síndico Román Cifuentes Negrete y la regidora Luz Karen Irazú Anguiano Gutiérrez—, la Comisión de Salud, Deporte y Recreación celebró sesión extraordinaria el 19 de noviembre de 2026 (mislabeled en el título de YouTube como 19 de diciembre) y aprobó por unanimidad el orden del día de tema único.",
+      "El Dr. Juan José de Jesús Bustamante Noriega, Director General de Salud, expuso la solicitud de modificación y suficiencia presupuestal por $584,406 MXN para desarrollar el proyecto ejecutivo (estudios técnicos, arquitectónicos, de ingeniería y presupuesto de obra) que determine la viabilidad de construir un crematorio municipal en el Panteón San Nicolás, fundamentando la atribución en el artículo 115 constitucional, la Ley para el Gobierno y Administración de los Municipios y el Reglamento de Panteones, en alineación con el Programa de Gobierno 2024–2027.",
+      "Como diagnóstico, señaló que León cuenta con nueve panteones municipales (Norte, San Nicolás y siete rurales) con disponibilidad finita de terreno, habiéndose invertido $8.8 millones de pesos durante 2024 y 2025 en gavetas y osarios (a un costo aproximado de $10,079 MXN por gaveta), frente a un registro histórico cercano a 9,688 permisos de cremación (~139 mensuales) atendidos hoy exclusivamente por privados. Planteó una tarifa estimada de $4,000 MXN (solo servicio de cremación) frente a $10,000–$18,000 MXN en privados y una proyección preliminar de 60 servicios mensuales (2 diarios, con ingreso anual estimado de $2,633,000 MXN destinado a cubrir gasto de operación sin fines de lucro).",
+      "Al concluir la exposición, el presidente Luis Gerardo González respaldó el valor social del equipamiento y el ahorro para las familias, pero pidió integrar un comparativo riguroso de costos directos e indirectos (combustible —gas o electricidad—, depreciación de equipos, mantenimiento, insumos y nómina de operación) frente a la tarifa propuesta para evitar déficits presupuestarios recurrentes. Con dicha observación, se instruyó a la Dirección General de Salud continuar el trámite ante la Tesorería Municipal y se clausuró la sesión a las 13:20 horas."
+    ]
+  },
+  "ordenDelDia": [
+    {
+      "numero": 1,
+      "titulo": "Apertura, pase de lista, declaración de quórum (3 de 5) y aprobación del orden del día",
+      "inicioSegundos": 8,
+      "resumen": "Apertura oficial de sesión extraordinaria a las 13:01 h del 19 de noviembre de 2026; aprobación por unanimidad de los 3 integrantes presentes del orden del día.",
+      "estatus": "Aprobado por unanimidad"
+    },
+    {
+      "numero": 2,
+      "titulo": "Punto 3.1: Solicitud de suficiencia presupuestal ($584,406 MXN) para proyecto ejecutivo de crematorio municipal en Panteón San Nicolás y clausura",
+      "inicioSegundos": 155,
+      "resumen": "Exposición jurídica, diagnóstica y financiera de la Dirección General de Salud; recomendación de la presidencia sobre análisis de costos operativos y trámite ante Tesorería Municipal. Clausura a las 13:20 h.",
+      "estatus": "Conocimiento / Turnado a Tesorería"
+    }
+  ],
+  "asuntosImportantes": [
+    {
+      "id": "sd-20261119-01",
+      "titulo": "Solicitud de suficiencia presupuestal de $584,406 MXN para proyecto ejecutivo de crematorio municipal en el Panteón San Nicolás",
+      "ejeTematico": "Salud Pública, Panteones e Infraestructura Municipal",
+      "relevancia": "Alta",
+      "impactoImplan": false,
+      "resolucion": "Conocimiento / Turnado a Tesorería",
+      "inicioSegundos": 155,
+      "porQueImporta": "Inicia la evaluación técnica y financiera para dotar a León de su primer crematorio público municipal —reduciendo la presión de suelo en panteones y ofreciendo una tarifa estimada de $4,000 MXN frente a $10,000–$18,000 en el mercado privado— sujeto a validar su sostenibilidad operativa.",
+      "detalleTecnico": "Exposición del Dr. Juan José de Jesús Bustamante Noriega (Director General de Salud):\n• Fundamento jurídico y planeación: artículo 115 fracc. III de la CPEUM, artículo 115 de la Constitución de Guanajuato, artículo 193 de la Ley para el Gobierno y Administración de los Municipios, artículo 198 fracc. V del Reglamento Interior de la Administración Pública Municipal y artículos 7, 17 y 79 del Reglamento para la Prestación de los Servicios Públicos de Panteones; vinculado al proyecto de buenas prácticas del Programa de Gobierno 2024–2027.\n• Diagnóstico de panteones: León opera 9 panteones municipales (2 urbanos: Norte y San Nicolás; y 7 rurales) con terreno limitado. Entre 2024 y 2025 se destinaron $8.8 millones de pesos a construir gavetas y osarios (costo aproximado de $10,079 MXN por gaveta). El registro de demanda de cremación suma cerca de 9,688 permisos (~139 mensuales), hoy atendidos exclusivamente por oferta privada.\n• Proyección social y operativa: tarifa municipal tentativa de $4,000 MXN (únicamente servicio de cremación) frente a $10,000–$18,000 MXN en privados (diferencia mínima de ~$6,000 MXN); proyección preliminar de 60 cremaciones mensuales (2 diarias; ciclos de 2 a 4 horas por horno) con ingreso anual proyectado de $2,633,000 MXN orientado exclusivamente a cubrir gasto de operación y mantenimiento, sin finalidad de lucro, con posibilidad de esquemas de apoyo a familias vulnerables.\n• Recurso solicitado: suficiencia presupuestal de $584,406 MXN para contratar y elaborar el proyecto ejecutivo (estudios técnicos, arquitectónicos, de ingeniería y presupuesto de obra) que determine la viabilidad real y el costo de inversión.",
+      "debateYPosturas": "Sin intervenciones de los demás ediles, el presidente Luis Gerardo González García avaló la pertinencia social del equipamiento frente a las tarifas privadas, pero pidió realizar un estudio estricto de costos directos e indirectos (consumo de gas o electricidad, depreciación de equipos, mantenimiento, insumos y personal operativo) frente a la tarifa propuesta de $4,000 MXN para garantizar equilibrio financiero y evitar futuros déficits presupuestarios. Instruyó a la Dirección General de Salud continuar el trámite ante Tesorería Municipal.",
+      "votacionDetalle": "Punto presentado para conocimiento; la presidencia instruyó a la Dirección General de Salud continuar el trámite correspondiente ante la Tesorería Municipal.",
+      "cifrasYMontos": [
+        "Suficiencia presupuestal solicitada para proyecto ejecutivo: $584,406 MXN",
+        "Inversión municipal en gavetas y osarios (2024–2025): $8,800,000 MXN (costo aproximado por gaveta: $10,079 MXN)",
+        "Tarifa municipal estimada: ~$4,000 MXN vs. $10,000–$18,000 MXN en crematorios privados (ahorro mínimo ~$6,000)",
+        "Proyección operativa preliminar: 60 cremaciones/mes (2 diarias) · ingreso operativo anual estimado $2,633,000 MXN · antecedente de ~9,688 permisos (~139/mes)"
+      ],
+      "dependencias": ["Dirección General de Salud", "Dirección de Atención contra Riesgos Sanitarios", "Tesorería Municipal"],
+      "zonasOProyectos": ["Panteón Municipal San Nicolás (proyecto de crematorio municipal)", "Red de 9 panteones municipales de León (2 urbanos y 7 rurales)"],
+      "seguimiento": "Trámite de la suficiencia de $584,406 MXN ante Tesorería Municipal y entrega de comparativo de costos operativos directos e indirectos frente a la tarifa estimada."
+    }
+  ],
+  "transcripcionBloques": [
+    {
+      "id": "b1",
+      "inicioSegundos": 8,
+      "finSegundos": 154,
+      "tema": "Apertura de sesión extraordinaria (19 nov 2026), quórum legal y aprobación del orden del día",
+      "participantes": ["Regidor Luis Gerardo González García (Presidente)", "Regidora María Valeria Aurelio Vázquez (Secretaria)", "Regidor Gabriel Durán Ortiz"],
+      "texto": "A las 13:01 horas del 19 de noviembre de 2026 se declara abierta la sesión extraordinaria de la Comisión de Salud, Deporte y Recreación con tres de sus cinco integrantes presentes (anunciándose la incorporación posterior del síndico Román Cifuentes y la regidora Irazú Anguiano). Se aprueba por unanimidad de los presentes el orden del día con el punto único relativo a la Dirección General de Salud."
+    },
+    {
+      "id": "b2",
+      "inicioSegundos": 155,
+      "finSegundos": 1099,
+      "tema": "Punto 3.1: Exposición del proyecto ejecutivo para crematorio municipal en Panteón San Nicolás ($584,406 MXN)",
+      "participantes": ["Dr. Juan José de Jesús Bustamante Noriega (Director General de Salud)"],
+      "texto": "El Director General de Salud fundamenta jurídicamente el servicio municipal de panteones y expone la presión de espacio en los 9 panteones municipales ($8.8M invertidos en gavetas y osarios en 2024–2025 a ~$10,079 por gaveta) frente a ~9,688 permisos de cremación (~139/mes) hoy atendidos solo por privados ($10,000–$18,000). Propone evaluar un crematorio municipal en San Nicolás con tarifa aproximada de $4,000 MXN, proyección de 60 servicios mensuales e ingreso operativo de $2,633,000 anuales sin fines de lucro, solicitando suficiencia presupuestal de $584,406 MXN para elaborar el proyecto ejecutivo."
+    },
+    {
+      "id": "b3",
+      "inicioSegundos": 1100,
+      "finSegundos": 1255,
+      "tema": "Observación sobre costos operativos directos e indirectos, trámite ante Tesorería y clausura",
+      "participantes": ["Regidor Luis Gerardo González García (Presidente)"],
+      "texto": "El presidente de la Comisión respalda el enfoque social del proyecto, pero solicita cuidar el comparativo integral de costos directos e indirectos (gas o electricidad, depreciación de equipos, mantenimiento, insumos y personal) frente a la tarifa propuesta para evitar déficits presupuestarios futuros. Instruye a la Dirección General de Salud continuar el trámite ante la Tesorería Municipal y clausura la sesión a las 13:20 horas."
+    }
+  ]
+}
